@@ -1,0 +1,109 @@
+{
+  "_nota": "Precios de referencia en Colombia (COP) para decidir SIN internet. VALORES ESTIMADOS: reemplazar por la mediana real de Mercado Libre/Dafiti/Falabella. 'n' = cuántas publicaciones respaldan el valor.",
+  "actualizado": "2026-11-22",
+  "categorias": {
+    "camiseta": {
+      "peso_lb": 0.4
+    },
+    "polo": {
+      "peso_lb": 0.5
+    },
+    "sudadera": {
+      "peso_lb": 1.2
+    },
+    "chaqueta": {
+      "peso_lb": 2.0
+    },
+    "pantaloneta": {
+      "peso_lb": 0.4
+    },
+    "pantalon": {
+      "peso_lb": 0.9
+    },
+    "jean": {
+      "peso_lb": 1.5
+    },
+    "tenis": {
+      "peso_lb": 2.0,
+      "caja_in": [
+        14,
+        10,
+        5
+      ]
+    }
+  },
+  "precios": {
+    "Nike": {
+      "tenis": 499900,
+      "camiseta": 129900,
+      "sudadera": 289900,
+      "pantaloneta": 149900,
+      "chaqueta": 399900,
+      "pantalon": 229900
+    },
+    "Jordan": {
+      "tenis": 699900,
+      "camiseta": 159900,
+      "sudadera": 349900
+    },
+    "Adidas": {
+      "tenis": 459900,
+      "camiseta": 119900,
+      "sudadera": 269900,
+      "pantaloneta": 139900,
+      "chaqueta": 359900,
+      "pantalon": 219900
+    },
+    "Puma": {
+      "tenis": 349900,
+      "camiseta": 99900,
+      "sudadera": 219900
+    },
+    "New Balance": {
+      "tenis": 449900
+    },
+    "Under Armour": {
+      "camiseta": 129900,
+      "sudadera": 259900,
+      "pantaloneta": 129900
+    },
+    "Calvin Klein": {
+      "jean": 299900,
+      "camiseta": 149900,
+      "polo": 199900,
+      "sudadera": 279900
+    },
+    "Tommy Hilfiger": {
+      "polo": 179900,
+      "camiseta": 149900,
+      "jean": 299900,
+      "chaqueta": 449900
+    },
+    "Ralph Lauren": {
+      "polo": 299900,
+      "camiseta": 179900
+    },
+    "Levi's": {
+      "jean": 249900,
+      "camiseta": 99900
+    },
+    "Columbia": {
+      "chaqueta": 459900
+    },
+    "Guess": {
+      "camiseta": 149900,
+      "jean": 279900
+    },
+    "Fear of God Essentials": {
+      "sudadera": 449900,
+      "camiseta": 229900,
+      "pantalon": 389900,
+      "pantaloneta": 249900
+    }
+  },
+  "n_por_defecto": 3,
+  "alias": {
+    "FEAR OF GOD": "Fear of God Essentials",
+    "LEVIS": "Levi's"
+  }
+}

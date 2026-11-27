@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hay icono">
+<defs><filter id="kfi" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="4"/>
+<feColorMatrix values="0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .1  0 0 0 .45 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
+<rect width="512" height="512" rx="110" fill="#c99a5e"/><rect width="512" height="512" rx="110" fill="#c99a5e" filter="url(#kfi)"/>
+<text x="256" y="318" font-family="'Permanent Marker'" font-size="200" text-anchor="middle" fill="#151515" transform="rotate(-5 256 280)">HAY</text>
+<path d="M92 360 C190 344 300 352 420 336" stroke="#e11d2a" stroke-width="22" fill="none" stroke-linecap="round" transform="rotate(-5 256 280)"/>
+</svg>

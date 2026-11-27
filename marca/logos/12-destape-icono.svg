@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Destape icono"><rect width="400" height="400" rx="88" fill="#2f6bff"/><g transform="translate(0 20)">
+  <path d="M172 308 V346 M228 308 V346" stroke="#1d1a24" stroke-width="12" stroke-linecap="round"/>
+  <path d="M130 366 Q130 344 152 344 L170 344 Q178 356 200 358 Q208 360 208 370 L208 374 L130 374Z" fill="#fff" stroke="#1d1a24" stroke-width="5" stroke-linejoin="round"/><rect x="130" y="372" width="78" height="10" rx="4" fill="#ff5a3c" stroke="#1d1a24" stroke-width="4"/><path d="M198 366 Q198 344 220 344 L238 344 Q246 356 268 358 Q276 360 276 370 L276 374 L198 374Z" fill="#fff" stroke="#1d1a24" stroke-width="5" stroke-linejoin="round"/><rect x="198" y="372" width="78" height="10" rx="4" fill="#ff5a3c" stroke="#1d1a24" stroke-width="4"/>
+  <path d="M110 230 Q76 240 70 270 M290 230 Q330 220 338 182" stroke="#1d1a24" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <polygon points="290,140 326,116 326,284 290,312" fill="#a8743f" stroke="#1d1a24" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="110,140 146,116 326,116 290,140" fill="#e8b878" stroke="#1d1a24" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="110,140 58,112 96,84 146,116" fill="#e8b878" stroke="#1d1a24" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="326,116 372,92 344,64 290,92" fill="#e8b878" stroke="#1d1a24" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="110" y="140" width="180" height="172" rx="6" fill="#d39a5c" stroke="#1d1a24" stroke-width="6"/>
+  <rect x="184" y="143" width="32" height="40" fill="#efe0bd"/>
+  <circle cx="146" cy="248" r="12" fill="#ff6f6f" opacity=".35"/><circle cx="254" cy="248" r="12" fill="#ff6f6f" opacity=".35"/>
+  <circle cx="168" cy="220" r="11" fill="#1d1a24"/><circle cx="232" cy="220" r="11" fill="#1d1a24"/><path d="M168 252 Q200 286 232 252Z" fill="#1d1a24"/>
+  <text x="276" y="300" font-family="Menlo,monospace" font-size="13" text-anchor="end" fill="#a8743f">FRÁGIL ↑</text></g></svg>

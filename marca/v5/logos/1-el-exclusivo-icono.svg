@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="El Exclusivo icono">
+<defs><radialGradient id="cone" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2a2a33"/><stop offset=".7" stop-color="#0b0b0f"/><stop offset="1" stop-color="#3a3a46"/></radialGradient>
+<linearGradient id="chI" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbd0"/><stop offset=".45" stop-color="#ffe500"/><stop offset=".55" stop-color="#ffb300"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs>
+<rect width="512" height="512" rx="110" fill="#0b0b0f"/>
+<circle cx="256" cy="256" r="214" fill="none" stroke="#ff2bd6" stroke-width="20"/>
+<circle cx="256" cy="256" r="186" fill="url(#cone)" stroke="#00e5ff" stroke-width="6" stroke-dasharray="4 12" stroke-linecap="round"/>
+<circle cx="256" cy="256" r="150" fill="none" stroke="#2c2c38" stroke-width="10"/>
+<text x="256" y="332" font-family="Bungee" font-size="230" text-anchor="middle" stroke="#ff2bd6" stroke-width="22" stroke-linejoin="round" fill="none">E</text>
+<text x="256" y="332" font-family="Bungee" font-size="230" text-anchor="middle" stroke="#0b0b0f" stroke-width="6" fill="url(#chI)">E</text>
+</svg>

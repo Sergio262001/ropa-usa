@@ -1,0 +1,8 @@
+{
+  "_nota": "Tiendas oficiales que vigila el radar (negocio 2). Envío dentro de EE. UU. hasta el casillero: VERIFICAR en cada web; cambian seguido.",
+  "tiendas": {
+    "nike":   {"nombre": "nike.com",   "alias": ["nike", "nike.com", "jordan"],                "envio_usd": 7.0, "gratis_desde_usd": 50},
+    "adidas": {"nombre": "adidas.com", "alias": ["adidas", "adidas.com", "adidas us"],          "envio_usd": 7.0, "gratis_desde_usd": 50}
+  },
+  "sales_tax_casillero": 0.07
+}

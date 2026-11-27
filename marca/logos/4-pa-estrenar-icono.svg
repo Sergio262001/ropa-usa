@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa' Estrenar icono">
+  <rect width="512" height="512" rx="112" fill="#d6203a"/>
+  <g transform="rotate(-12 256 270)">
+    <path d="M120 270 L200 120 H400 Q424 120 424 144 V396 Q424 420 400 420 H200 Z" fill="#fff3df"/>
+    <circle cx="206" cy="170" r="17" fill="#d6203a"/>
+    <text x="316" y="378" font-family="Georgia, serif" font-weight="700" font-style="italic" font-size="250" text-anchor="middle" fill="#0f5b45">e</text>
+  </g>
+  <path d="M404 78 Q404 112 438 112 Q404 112 404 146 Q404 112 370 112 Q404 112 404 78Z" fill="#f2b134"/><path d="M448 160 Q448 176 464 176 Q448 176 448 192 Q448 176 432 176 Q448 176 448 160Z" fill="#f2b134"/>
+</svg>

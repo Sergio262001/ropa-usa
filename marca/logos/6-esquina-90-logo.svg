@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Esquina 90">
+  <rect x="26" y="40" width="680" height="290" rx="30" fill="#0a1f44" opacity=".3"/>
+  <rect x="14" y="26" width="680" height="290" rx="30" fill="#0b4fa8"/>
+  <rect x="34" y="46" width="640" height="250" rx="18" fill="none" stroke="#ffffff" stroke-width="7"/>
+  <circle cx="54" cy="66" r="6" fill="#ffffff"/><circle cx="654" cy="66" r="6" fill="#ffffff"/><circle cx="54" cy="276" r="6" fill="#ffffff"/><circle cx="654" cy="276" r="6" fill="#ffffff"/>
+  <text x="62" y="150" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="30" letter-spacing="12" fill="#ffc928">TENIS · ROPA</text>
+  <text x="62" y="248" font-family="'Arial Black', Impact, sans-serif" font-size="86" letter-spacing="0" fill="#ffffff">ESQUINA</text>
+  <circle cx="582" cy="150" r="78" fill="#ffc928" stroke="#0a1f44" stroke-width="8"/>
+  <text x="582" y="188" font-family="'Arial Black', Impact, sans-serif" font-size="100" text-anchor="middle" fill="#d92b2b" letter-spacing="-4">90</text>
+  <path d="M62 274 H300" stroke="#ffc928" stroke-width="5" stroke-linecap="round"/>
+  <text x="582" y="274" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="18" letter-spacing="6" text-anchor="middle" fill="#ffffff">ORIGINAL</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-label="Pa' Estrenar">
+  <path d="M110 188 C70 150 40 90 96 64 C150 40 190 120 130 178" fill="none" stroke="#f2b134" stroke-width="7" stroke-linecap="round"/>
+  <path d="M78 205 L150 92 H650 Q674 92 674 116 V294 Q674 318 650 318 H150 Z" fill="#d6203a" transform="translate(9 9)" opacity=".28"/>
+  <path d="M78 205 L150 92 H650 Q674 92 674 116 V294 Q674 318 650 318 H150 Z" fill="#fff3df" stroke="#d6203a" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="148" cy="205" r="17" fill="#0f5b45" stroke="#d6203a" stroke-width="7"/>
+  <path d="M190 128 H636" stroke="#0f5b45" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <text x="414" y="168" font-family="Georgia, serif" font-weight="700" font-size="25" letter-spacing="9" text-anchor="middle" fill="#0f5b45">ALGO NUEVO</text>
+  <text x="414" y="250" font-family="Georgia, serif" font-weight="700" font-style="italic" font-size="82" text-anchor="middle" fill="#d6203a" letter-spacing="-1">pa' estrenar</text>
+  <path d="M190 292 H636" stroke="#0f5b45" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <path d="M640 54 Q640 76 662 76 Q640 76 640 98 Q640 76 618 76 Q640 76 640 54Z" fill="#f2b134"/><path d="M682 116 Q682 128 694 128 Q682 128 682 140 Q682 128 670 128 Q682 128 682 116Z" fill="#f2b134"/><path d="M60 284 Q60 300 76 300 Q60 300 60 316 Q60 300 44 300 Q60 300 60 284Z" fill="#f2b134"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sin Cuento icono">
+  <rect width="512" height="512" rx="112" fill="#1a8a4a"/>
+  <path d="M136 70 H376 V400 L361.0 420 L346.0 400 L331.0 420 L316.0 400 L301.0 420 L286.0 400 L271.0 420 L256.0 400 L241.0 420 L226.0 400 L211.0 420 L196.0 400 L181.0 420 L166.0 400 L151.0 420 L136.0 400 Z" fill="#fbfaf5"/>
+  <path d="M170 130 H342 M170 175 H310 M170 220 H330" stroke="#1b1b1b" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="256" cy="316" r="62" fill="none" stroke="#1a8a4a" stroke-width="12"/>
+  <path d="M226 318 l20 20 l38 -40" fill="none" stroke="#1a8a4a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

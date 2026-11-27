@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ojo Comprador">
+  <rect width="512" height="512" rx="112" fill="#0f172a"/>
+  <path d="M56 256c46-76 106-114 200-114s154 38 200 114c-46 76-106 114-200 114S102 332 56 256z" fill="#f8fafc"/>
+  <circle cx="256" cy="256" r="84" fill="#16a34a"/>
+  <path d="M232 214h58l26 26v50a14 14 0 0 1-14 14h-70a14 14 0 0 1-14-14v-62a14 14 0 0 1 14-14z" fill="#f8fafc"/>
+  <circle cx="296" cy="236" r="8" fill="#16a34a"/>
+  <path d="M236 280l40-30" stroke="#16a34a" stroke-width="12" stroke-linecap="round"/>
+</svg>

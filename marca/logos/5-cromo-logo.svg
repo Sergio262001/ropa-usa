@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 700" role="img" aria-label="Cromo">
+  <defs>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2d87"/><stop offset=".35" stop-color="#ffd400"/><stop offset=".65" stop-color="#2ee6c5"/><stop offset="1" stop-color="#2338ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="44" y="44" width="480" height="630" rx="34" fill="#0b0b2b" transform="translate(0 0)" opacity=".25"/>
+  <rect x="28" y="28" width="480" height="630" rx="34" fill="url(#foil)"/>
+  <rect x="52" y="52" width="432" height="582" rx="20" fill="#ffffff"/>
+  <rect x="76" y="76" width="384" height="360" rx="12" fill="#2338ff"/>
+  <g stroke="#ffffff" stroke-opacity=".16" stroke-width="3">
+    <path d="M76 140 L460 76M76 220 L460 140M76 300 L460 204M76 380 L460 268M76 436 L460 332"/>
+  </g>
+  <g transform="skewX(-8) translate(44 0)">
+    <text x="258" y="300" font-family="'Arial Black', Impact, sans-serif" font-size="98" text-anchor="middle" fill="#0b0b2b" transform="translate(6 6)">CROMO</text>
+    <text x="258" y="300" font-family="'Arial Black', Impact, sans-serif" font-size="98" text-anchor="middle" fill="#ffd400">CROMO</text>
+  </g>
+  <rect x="76" y="352" width="384" height="46" fill="#ff2d87"/>
+  <text x="268" y="386" font-family="'Arial Black', Impact, sans-serif" font-size="22" letter-spacing="4" text-anchor="middle" fill="#ffffff">PARES ORIGINALES</text>
+  <circle cx="404" cy="124" r="40" fill="#ffd400" stroke="#0b0b2b" stroke-width="6"/>
+  <path d="M404 96 L412 116 L433 117 L417 130 L422 151 L404 139 L386 151 L391 130 L375 117 L396 116Z" fill="#ff2d87"/>
+  <text x="96" y="124" font-family="'Arial Black', Impact, sans-serif" font-size="30" fill="#ffffff">N.º 001</text>
+  <text x="268" y="500" font-family="'Arial Black', Impact, sans-serif" font-size="33" text-anchor="middle" fill="#0b0b2b">PEGA, COLECCIONA,</text>
+  <text x="268" y="548" font-family="'Arial Black', Impact, sans-serif" font-size="40" text-anchor="middle" fill="#ff2d87">ESTRÉNALO</text>
+  <path d="M96 590 H440" stroke="#0b0b2b" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <text x="268" y="618" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="18" letter-spacing="6" text-anchor="middle" fill="#0b0b2b">EDICIÓN NUMERADA</text>
+</svg>

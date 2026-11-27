@@ -1,0 +1,41 @@
+# Radar de ofertas cada 6 horas → Discord. Secretos en Settings › Secrets › Actions:
+#   SERPAPI_KEY, DISCORD_WEBHOOK_URL (opcional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
+name: radar
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch: {}
+concurrency: radar
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pruebas
+        run: python -m unittest discover -s tests
+      - name: Recuperar historial de precios
+        uses: actions/cache/restore@v4
+        with:
+          path: backend/radar.db
+          key: radar-db-${{ github.run_id }}
+          restore-keys: radar-db-
+      - name: Radar
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m radar.run
+      - name: Guardar historial
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: backend/radar.db
+          key: radar-db-${{ github.run_id }}

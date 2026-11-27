@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg>

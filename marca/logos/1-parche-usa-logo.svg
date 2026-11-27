@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Parche USA">
+  <defs>
+    <path id="top" d="M 76 300 A 224 224 0 0 1 524 300"/>
+    <path id="bot" d="M 38 300 A 262 262 0 0 0 562 300"/>
+  </defs>
+  <circle cx="300" cy="300" r="292" fill="#14284b"/>
+  <circle cx="300" cy="300" r="276" fill="none" stroke="#f4ead2" stroke-width="6" stroke-dasharray="16 11"/>
+  <circle cx="300" cy="300" r="212" fill="none" stroke="#f4ead2" stroke-width="3"/>
+  <text font-family="Rockwell, Georgia, serif" font-weight="700" font-size="46" letter-spacing="9" fill="#f4ead2" text-anchor="middle">
+    <textPath href="#top" startOffset="50%">PARCHE ORIGINAL</textPath></text>
+  <text font-family="Rockwell, Georgia, serif" font-weight="700" font-size="40" letter-spacing="8" fill="#e8a317" text-anchor="middle">
+    <textPath href="#bot" startOffset="50%">★ DEL NORTE AL PARCHE ★</textPath></text>
+  <circle cx="300" cy="300" r="196" fill="#f4ead2"/>
+  <text x="300" y="400" font-family="Rockwell, Georgia, serif" font-weight="800" font-size="330" text-anchor="middle"
+        fill="#c8102e" stroke="#14284b" stroke-width="10" paint-order="stroke">P</text>
+  <g transform="rotate(-9 300 410)">
+    <rect x="170" y="372" width="260" height="62" fill="#14284b"/>
+    <rect x="178" y="380" width="244" height="46" fill="none" stroke="#f4ead2" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="300" y="418" font-family="Rockwell, Georgia, serif" font-weight="800" font-size="44" letter-spacing="14" text-anchor="middle" fill="#f4ead2">USA</text>
+  </g>
+</svg>

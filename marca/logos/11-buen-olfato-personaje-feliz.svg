@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Tobi">
+  <path d="M90 400 Q100 296 200 296 Q300 296 310 400Z" fill="#b0703a"/>
+  <rect x="140" y="292" width="120" height="24" rx="12" fill="#f4b400"/><circle cx="200" cy="330" r="16" fill="#f4b400" stroke="#1d1a24" stroke-width="4"/>
+  <ellipse cx="112" cy="222" rx="40" ry="96" fill="#6e3d17" transform="rotate(14 112 222)"/>
+  <ellipse cx="288" cy="222" rx="40" ry="96" fill="#6e3d17" transform="rotate(-14 288 222)"/>
+  <ellipse cx="200" cy="196" rx="102" ry="108" fill="#b0703a"/>
+  <ellipse cx="200" cy="258" rx="70" ry="52" fill="#f3dcb8"/>
+  <path d="M100 154 Q106 66 200 64 Q294 66 300 154 Q200 126 100 154Z" fill="#e63b2e"/>
+  <path d="M100 154 Q200 126 300 154 L330 158 Q300 170 290 160 Q200 140 106 164Z" fill="#b82a20"/>
+  <circle cx="200" cy="66" r="9" fill="#b82a20"/>
+  <path d="M148 196 Q165 180 182 196 M218 196 Q235 180 252 196" stroke="#1d1a24" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <ellipse cx="200" cy="234" rx="28" ry="19" fill="#1d1a24"/><ellipse cx="192" cy="228" rx="8" ry="5" fill="#fff" opacity=".6"/>
+  <path d="M200 252 V266 M200 266 Q182 284 166 270 M200 266 Q218 284 234 270" stroke="#1d1a24" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M188 272 Q200 314 214 272Z" fill="#ff7a8a" stroke="#1d1a24" stroke-width="4"/></svg>

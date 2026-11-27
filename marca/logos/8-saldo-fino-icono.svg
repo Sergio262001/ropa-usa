@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Saldo Fino icono">
+  <rect width="512" height="512" rx="112" fill="#111111"/>
+  <text x="256" y="338" font-family="Didot, 'Bodoni 72', Georgia, serif" font-style="italic" font-size="250" text-anchor="middle" fill="#f5efe3">Sf</text>
+  <rect x="120" y="390" width="272" height="16" fill="#e0262b"/>
+</svg>

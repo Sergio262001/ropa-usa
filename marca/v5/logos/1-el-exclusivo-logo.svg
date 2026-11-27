@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-label="El Exclusivo">
+<defs><linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbd0"/><stop offset=".42" stop-color="#ffe500"/><stop offset=".5" stop-color="#ffb300"/><stop offset="1" stop-color="#ff6a00"/></linearGradient>
+<linearGradient id="chr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#9ff6ff"/><stop offset=".52" stop-color="#00e5ff"/><stop offset="1" stop-color="#0077ff"/></linearGradient></defs>
+<g transform="rotate(-5 600 92)"><rect x="500" y="40" width="200" height="98" rx="16" fill="#0b0b0f" stroke="#ff2bd6" stroke-width="8"/>
+<text x="600" y="120" font-family="Bungee" font-size="80" text-anchor="middle" fill="url(#chr2)" stroke="#0b0b0f" stroke-width="3">EL</text></g>
+<g font-family="Bungee" font-size="150" text-anchor="middle" stroke-linejoin="round">
+<text x="600" y="300" transform="translate(16 16)" stroke="#0b0b0f" stroke-width="34" fill="#0b0b0f">EXCLUSIVO</text>
+<text x="600" y="300" transform="translate(1.6 1.6)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(3.2 3.2)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(4.8 4.8)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(6.4 6.4)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(8.0 8.0)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(9.6 9.6)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(11.2 11.2)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(12.8 12.8)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(14.4 14.4)" fill="#5c0050">EXCLUSIVO</text><text x="600" y="300" transform="translate(16.0 16.0)" fill="#5c0050">EXCLUSIVO</text>
+<text x="600" y="300" stroke="#0b0b0f" stroke-width="30" fill="none">EXCLUSIVO</text>
+<text x="600" y="300" stroke="#ff2bd6" stroke-width="18" fill="none">EXCLUSIVO</text>
+<text x="600" y="300" stroke="#0b0b0f" stroke-width="6" fill="url(#chrome)">EXCLUSIVO</text>
+</g>
+<path d="M120 352 H1080 L1050 384 L1080 416 H120 L150 384Z" fill="#0b0b0f" stroke="#00e5ff" stroke-width="5"/>
+<text x="600" y="398" font-family="Bungee" font-size="34" text-anchor="middle" fill="#00e5ff" letter-spacing="4">★ ORIGINALES · EL Nº 1 ★</text>
+<path d="M60 170 L100 170 L80 210 L112 210 L56 290 L70 226 L44 226Z" fill="#ffe500" stroke="#0b0b0f" stroke-width="5"/>
+<path d="M1140 170 L1100 170 L1120 210 L1088 210 L1144 290 L1130 226 L1156 226Z" fill="#ffe500" stroke="#0b0b0f" stroke-width="5"/>
+</svg>

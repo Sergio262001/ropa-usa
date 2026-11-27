@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 640" role="img" aria-label="Sin Cuento">
+  <path d="M70 40 H450 V560 L436.4 582 L422.9 560 L409.3 582 L395.7 560 L382.1 582 L368.6 560 L355.0 582 L341.4 560 L327.9 582 L314.3 560 L300.7 582 L287.1 560 L273.6 582 L260.0 560 L246.4 582 L232.9 560 L219.3 582 L205.7 560 L192.1 582 L178.6 560 L165.0 582 L151.4 560 L137.9 582 L124.3 560 L110.7 582 L97.1 560 L83.6 582 L70.0 560 Z" fill="#1b1b1b" opacity=".18" transform="translate(12 12)"/>
+  <path d="M70 40 H450 V560 L436.4 582 L422.9 560 L409.3 582 L395.7 560 L382.1 582 L368.6 560 L355.0 582 L341.4 560 L327.9 582 L314.3 560 L300.7 582 L287.1 560 L273.6 582 L260.0 560 L246.4 582 L232.9 560 L219.3 582 L205.7 560 L192.1 582 L178.6 560 L165.0 582 L151.4 560 L137.9 582 L124.3 560 L110.7 582 L97.1 560 L83.6 582 L70.0 560 Z" fill="#fbfaf5" stroke="#1b1b1b" stroke-width="5" stroke-linejoin="round"/>
+  <text x="260" y="104" font-family="Menlo, Courier, monospace" font-size="20" letter-spacing="3" text-anchor="middle" fill="#1b1b1b">*** TENIS Y ROPA ***</text>
+  <text x="260" y="200" font-family="'Arial Black', Impact, sans-serif" font-size="74" text-anchor="middle" fill="#1b1b1b">SIN</text>
+  <text x="260" y="276" font-family="'Arial Black', Impact, sans-serif" font-size="74" text-anchor="middle" fill="#1b1b1b">CUENTO</text>
+  <path d="M100 306 H420" stroke="#1b1b1b" stroke-width="3" stroke-dasharray="6 6"/>
+  <g font-family="Menlo, Courier, monospace" font-size="21" fill="#1b1b1b">
+    <text x="104" y="350">ORIGINAL ..... SÍ</text>
+    <text x="104" y="386">FACTURA ...... SÍ</text>
+    <text x="104" y="422">DESCUENTO .... SÍ</text>
+    <text x="104" y="458">CUENTO ....... NO</text>
+  </g>
+  <path d="M100 484 H420" stroke="#1b1b1b" stroke-width="3" stroke-dasharray="6 6"/>
+  <text x="260" y="526" font-family="Menlo, Courier, monospace" font-size="18" letter-spacing="2" text-anchor="middle" fill="#1b1b1b">GRACIAS POR NO COMER CUENTO</text>
+  <g transform="rotate(-14 440 470)">
+    <circle cx="440" cy="470" r="62" fill="none" stroke="#1a8a4a" stroke-width="7"/>
+    <circle cx="440" cy="470" r="50" fill="none" stroke="#1a8a4a" stroke-width="2.5"/>
+    <text x="440" y="460" font-family="'Arial Black', Impact, sans-serif" font-size="14" letter-spacing="1" text-anchor="middle" fill="#1a8a4a">VERIFICADO</text>
+    <path d="M420 476 l14 14 l28 -28" fill="none" stroke="#1a8a4a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

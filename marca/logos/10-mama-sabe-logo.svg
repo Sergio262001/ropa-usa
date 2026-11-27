@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 510" role="img" aria-label="Mamá Sabe"><g transform="translate(160 0) scale(.7)"><circle cx="200" cy="200" r="196" fill="#f2b134"/>
+      <clipPath id="cl10-mama-sabe"><circle cx="200" cy="200" r="190"/></clipPath><g clip-path="url(#cl10-mama-sabe)">
+  <circle cx="200" cy="188" r="122" fill="#2a1712"/><circle cx="200" cy="60" r="46" fill="#2a1712"/>
+  <rect x="168" y="70" width="64" height="12" rx="6" fill="#e6337a"/>
+  <path d="M76 400 Q76 296 200 296 Q324 296 324 400Z" fill="#13897a"/>
+  <path d="M160 296 L200 336 L240 296" fill="#fff4e6"/>
+  <rect x="176" y="250" width="48" height="56" fill="#c3825a"/>
+  <ellipse cx="200" cy="200" rx="92" ry="102" fill="#c3825a"/>
+  <path d="M106 176 Q122 92 200 94 Q278 92 294 176 Q252 128 200 140 Q148 128 106 176Z" fill="#2a1712"/>
+  <circle cx="108" cy="238" r="17" fill="none" stroke="#f2b134" stroke-width="7"/><circle cx="292" cy="238" r="17" fill="none" stroke="#f2b134" stroke-width="7"/>
+  <circle cx="136" cy="238" r="14" fill="#ff6f8a" opacity=".35"/><circle cx="264" cy="238" r="14" fill="#ff6f8a" opacity=".35"/>
+  <circle cx="160" cy="204" r="10" fill="#1d1a24"/><circle cx="240" cy="204" r="10" fill="#1d1a24"/>
+  <circle cx="160" cy="204" r="35" fill="#fff" fill-opacity=".25" stroke="#e6337a" stroke-width="10"/>
+  <circle cx="240" cy="204" r="35" fill="#fff" fill-opacity=".25" stroke="#e6337a" stroke-width="10"/>
+  <path d="M195 200 Q200 192 205 200" stroke="#e6337a" stroke-width="8" fill="none"/>
+  <path d="M134 154 Q160 142 186 154 M214 154 Q240 142 266 154" stroke="#2a1712" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M166 250 Q200 294 234 250 Z" fill="#1d1a24"/><path d="M180 270 Q200 282 220 270" fill="#ff8a9a"/></g></g>
+      <g transform="translate(0 290)"><text x="300" y="96" font-family="Futura,'Avenir Next',sans-serif" font-weight="700" font-size="104" text-anchor="middle" fill="#1d1a24" letter-spacing="-2">mamá</text><text x="300" y="196" font-family="Georgia,serif" font-weight="700" font-style="italic" font-size="110" text-anchor="middle" fill="#e6337a">sabe.</text></g></svg>

@@ -1,0 +1,208 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Pa'l Norte: propuesta de marca</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{width:210mm;color:#1a1a1a;background:#fff;font-size:13px;line-height:1.45}
+.p{width:210mm;height:297mm;padding:16mm 15mm;page-break-after:always;overflow:hidden;position:relative}
+.p:last-child{page-break-after:auto}
+.cover{display:flex;flex-direction:column;justify-content:space-between}
+.cover .top{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.cover .logo{flex:1;display:flex;align-items:center;justify-content:center;padding:6mm 0}
+.cover .logo svg{max-width:150mm;max-height:150mm;width:100%;height:auto}
+.cover .tg{font-size:30px;line-height:1.1;text-align:center;margin-bottom:6mm}
+.cover .sub{text-align:center;letter-spacing:.2em;text-transform:uppercase;font-size:12px;opacity:.85}
+h2.sec{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#777;margin:7mm 0 3mm;border-bottom:1px solid #ddd;padding-bottom:2mm}
+h2.sec:first-child{margin-top:0}
+.story{font-size:15px;line-height:1.5}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm}
+ul.l{list-style:none} ul.l li{padding:1.4mm 0 1.4mm 5mm;position:relative} ul.l li::before{content:"";position:absolute;left:0;top:3.4mm;width:2mm;height:2mm;border-radius:50%;background:var(--c)}
+ul.x li::before{background:#999;border-radius:0;transform:rotate(45deg)}
+.sw{display:flex;gap:3mm}
+.sw div{flex:1;border-radius:3mm;padding:14mm 3mm 3mm;font-size:11px;font-weight:700;border:1px solid rgba(0,0,0,.12)}
+.sw span{display:block;font-weight:400;font-size:10px;opacity:.8}
+.font{border:1px solid #e3e3e3;border-radius:3mm;padding:4mm 5mm;margin-bottom:3mm}
+.font .n{font-size:10px;color:#888;letter-spacing:.1em;text-transform:uppercase}
+.font .s{font-size:26px;line-height:1.1;margin-top:1.5mm}
+.icons{display:flex;align-items:flex-end;gap:5mm}
+.icons svg{display:block}
+.taglines{display:flex;flex-wrap:wrap;gap:2.5mm}
+.taglines span{border:1.5px solid var(--a);border-radius:20px;padding:1.5mm 4mm;font-size:12px}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;font-size:12px}
+.meta div{background:#f6f6f6;border-radius:3mm;padding:3mm 4mm}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:9mm;align-items:start}
+.tag{width:58mm;padding:5mm 5mm 6mm;position:relative;margin:4mm auto}
+.tag::before{content:"";position:absolute;top:2.5mm;left:50%;margin-left:-2mm;width:4mm;height:4mm;border-radius:50%;background:#fff;border:1.5px solid currentColor}
+.tag .ic{width:20mm;margin:6mm auto 2mm;display:block}
+.tag .it{text-align:center;font-size:11px}
+.tag .price{text-align:center;margin-top:2mm}
+.tag .orig{text-align:center;font-size:9px;letter-spacing:.14em;margin-top:1mm}
+.post{width:78mm;height:78mm;padding:6mm;display:flex;flex-direction:column;justify-content:space-between;border-radius:2mm}
+.post .row{display:flex;justify-content:space-between;align-items:center}
+.post .pill{display:inline-block;padding:1mm 3mm;border-radius:20px;font-size:10px}
+.post img,.post svg.lg{width:11mm;height:11mm}
+.chat{background:#2b2d31;color:#dbdee1;border-radius:3mm;padding:4mm;font-family:"Helvetica Neue",Arial,sans-serif;font-size:11px;width:100%}
+.chat .r{display:flex;gap:3mm;align-items:flex-start}
+.chat .av{width:11mm;height:11mm;border-radius:50%;overflow:hidden;flex:none}
+.chat .nm{color:#fff;font-weight:700}.chat .bot{background:#5865f2;color:#fff;font-size:8px;padding:0 1.2mm;border-radius:1mm;margin-left:1.5mm;vertical-align:1px}
+.chat .em{background:#1e1f22;border-left:1.2mm solid var(--c);border-radius:1mm;padding:2.5mm;margin-top:1.5mm}
+.chat .em b{color:#fff}
+.av3{display:flex;gap:4mm;align-items:center;margin-top:4mm}
+.av3 .c{border-radius:50%;overflow:hidden}
+.note{font-size:10px;color:#999;margin-top:6mm}
+
+:root{--a:#2d1b69;--b:#fff6e5;--c:#ff6b6b;--d:#00b3a4;}
+.cover{background:linear-gradient(180deg,#fff6e5 0%,#ffe2c9 55%,#ffc2b4 100%);color:#2d1b69}
+.h{font-family:Futura,"Avenir Next",sans-serif;font-weight:700;letter-spacing:-.01em}
+.body{font-family:"Avenir Next","Helvetica Neue",sans-serif}
+.chip{background:#2d1b69;color:#fff6e5}
+.acc{color:#ff6b6b}
+.tag{background:#fff6e5;color:#2d1b69;border:3px solid #2d1b69;border-radius:14px;box-shadow:6px 6px 0 #00b3a4}
+.tag .price{font-family:Futura,sans-serif;font-weight:700;font-size:34px;color:#ff6b6b}
+.post{background:linear-gradient(180deg,#ffd23f,#ff6b6b 55%,#2d1b69);color:#fff6e5}
+.post .big{font-family:Futura,sans-serif;font-weight:700;font-size:48px;line-height:1.02}
+.post .pill{background:#fff6e5;color:#2d1b69;font-weight:700}
+</style><body class="body">
+
+<section class="p cover">
+  <div class="top"><span>Propuesta 03</span><span>Concepto: Viaje</span></div>
+  <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -26 700 486" role="img" aria-label="Pa'l Norte">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset=".55" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient>
+  </defs>
+  <g opacity=".95">
+    <polygon points="70,60 110,60 90,98" fill="#00b3a4"/>
+    <circle cx="610" cy="70" r="16" fill="#ff6b6b"/>
+    <path d="M560 250 q14 -22 28 0 t28 0 t28 0" fill="none" stroke="#00b3a4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M60 250 q14 -22 28 0 t28 0" fill="none" stroke="#ffd23f" stroke-width="8" stroke-linecap="round"/>
+    <rect x="600" y="140" width="34" height="34" fill="none" stroke="#2d1b69" stroke-width="7" transform="rotate(18 617 157)"/>
+    <circle cx="90" cy="170" r="12" fill="none" stroke="#ff6b6b" stroke-width="7"/>
+  </g>
+  <circle cx="350" cy="150" r="128" fill="#fff6e5" stroke="#2d1b69" stroke-width="10"/>
+  <circle cx="350" cy="150" r="104" fill="none" stroke="#00b3a4" stroke-width="5" stroke-dasharray="3 10" stroke-linecap="round"/>
+  <path d="M350 20 L380 120 L480 150 L380 180 L350 280 L320 180 L220 150 L320 120 Z" fill="url(#sun)" stroke="#2d1b69" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="350" cy="150" r="14" fill="#fff6e5" stroke="#2d1b69" stroke-width="6"/>
+  <text x="350" y="10" font-family="Futura, 'Avenir Next', sans-serif" font-weight="700" font-size="30" text-anchor="middle" fill="#2d1b69">N</text>
+  <text x="350" y="388" font-family="Futura, 'Avenir Next', sans-serif" font-weight="700" font-size="124" text-anchor="middle" fill="#ff6b6b" transform="translate(6 6)" letter-spacing="-3">pa'l norte</text>
+  <text x="350" y="388" font-family="Futura, 'Avenir Next', sans-serif" font-weight="700" font-size="124" text-anchor="middle" fill="#2d1b69" letter-spacing="-3">pa'l norte</text>
+  <path d="M168 418 q18 -18 36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0" fill="none" stroke="#00b3a4" stroke-width="7" stroke-linecap="round"/>
+  <text x="350" y="452" font-family="Futura, 'Avenir Next', sans-serif" font-weight="700" font-size="22" letter-spacing="9" text-anchor="middle" fill="#2d1b69">ORIGINALES DE EE. UU.</text>
+</svg></div>
+  <div class="tg h">Del norte, original.</div>
+  <div class="sub">Viaje · Miami retro · 90s</div>
+</section>
+
+<section class="p">
+  <h2 class="sec">La idea</h2>
+  <p class="story"><b>«Pa'l norte»</b> es como se dice ir a EE. UU. La marca cuenta la historia real del negocio: alguien viaja al norte y trae lo original. Como el tío que volvía de Miami con la maleta llena. Es optimista, cálida y un poco nostálgica, con la ilusión del viaje.</p>
+  <div class="meta" style="margin-top:5mm"><div>Mejor para: toda la tienda (tenis y ropa)</div><div>Se siente: cálido, aspiracional, nostálgico</div><div>Cuidado: no pasarse de colorido para no verse infantil</div></div>
+
+  <h2 class="sec">Referencias</h2>
+  <ul class="l "><li>Catálogos y centros comerciales de Miami, años 90</li><li>Formas Memphis: triángulos, ondas, confeti</li><li>Atardecer en degradado (amarillo → coral → morado) y estrella de brújula</li></ul>
+
+  <h2 class="sec">Frases (tagline)</h2>
+  <div class="taglines"><span class="h" style="background:var(--a);color:var(--b);border-color:var(--a)">Del norte, original.</span><span>Lo traje del norte.</span><span>Viajó pa' ti.</span><span>Maleta del norte, llena de originales.</span></div>
+
+  <h2 class="sec">Paleta</h2>
+  <div class="sw"><div style="background:#2d1b69;color:#fff">Morado noche<span>#2D1B69 · Texto, contornos</span></div><div style="background:#fff6e5;color:#111">Crema<span>#FFF6E5 · Fondo</span></div><div style="background:#ff6b6b;color:#111">Coral<span>#FF6B6B · Acento, precio</span></div><div style="background:#00b3a4;color:#fff">Verde agua<span>#00B3A4 · Detalles</span></div><div style="background:#ffd23f;color:#111">Sol<span>#FFD23F · Degradado</span></div></div>
+
+  <h2 class="sec">Tipografía</h2>
+  <div class="font"><div class="n">Títulos · Futura Bold (minúsculas)</div><div class="s" style="font-family:Futura,sans-serif;font-weight:700">pa'l norte</div></div><div class="font"><div class="n">Texto · Avenir Next</div><div class="s" style="font-family:"Avenir Next",sans-serif">Lo original viajó pa' que tú lo estrenes.</div></div>
+
+  <h2 class="sec">Icono (app, Discord, Instagram)</h2>
+  <div class="icons"><div style="width:120px;height:120px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div><div style="width:64px;height:64px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div><div style="width:36px;height:36px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div></div>
+
+</section>
+
+<section class="p">
+  <h2 class="sec">Cómo hablar</h2>
+  <div class="two"><div><b>Sí</b><ul class="l "><li>Contar el viaje: «recién llegado del norte»</li><li>Minúsculas y tono cálido</li><li>Una sola forma Memphis por pieza, no todas</li></ul></div><div><b>No</b><ul class="l x"><li>Banderas ni símbolos nacionales de EE. UU.</li><li>Llenar de confeti</li><li>Promesas de «el mejor precio» sin respaldo</li></ul></div></div>
+
+  <h2 class="sec">En uso (maqueta)</h2>
+  <div class="apps">
+    <div>
+      <div class="note" style="margin:0 0 2mm">Etiqueta colgante</div>
+      <div class="tag"><div class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div>
+        <div class="it">Nike Air Force 1 · US 9</div>
+        <div class="price">$289.900</div>
+        <div class="orig">100 % ORIGINAL · EE. UU.</div></div>
+    </div>
+    <div>
+      <div class="note" style="margin:0 0 2mm">Publicación de Instagram</div>
+      <div class="post"><div class="row"><div style="width:11mm;height:11mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div><span class="pill">NUEVO</span></div>
+        <div><div class="big">recién llegado del norte</div><div class="sub" style="font-size:11px;margin-top:2mm">Nike Air Force 1 · US 9 · original</div></div>
+        <div class="row"><span class="pill">Quedan 3 pares</span><span style="font-size:10px">@palnorte</span></div></div>
+    </div>
+  </div>
+
+  <h2 class="sec" style="margin-top:9mm">Alertas en Discord (el radar de ofertas)</h2>
+  <div class="chat"><div class="r"><div class="av" style="background:#2d1b69"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div>
+    <div><span class="nm">Pa'l Norte · Radar</span><span class="bot">APP</span>
+    <div class="em"><b>🟢 COMPRAR · Air Jordan 1 Low</b><br>US$55 (antes US$115, −52 %) · envío gratis<br>Ganancia estimada $143.182 COP (35 %)</div></div></div></div>
+
+  <h2 class="sec" style="margin-top:9mm">Avatares</h2>
+  <div class="av3">
+    <div class="c" style="width:22mm;height:22mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div>
+    <div class="c" style="width:14mm;height:14mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div>
+    <div class="c" style="width:9mm;height:9mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pa'l Norte icono">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#2d1b69"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#00b3a4" stroke-width="9" stroke-dasharray="3 22" stroke-linecap="round"/>
+  <path d="M256 70 L287 215 L432 256 L287 297 L256 442 L225 297 L80 256 L225 215 Z" fill="#fff6e5"/>
+  <circle cx="256" cy="256" r="22" fill="#ffd23f"/>
+</svg></div>
+    <div style="font-size:11px;color:#777;margin-left:3mm">Se recorta en círculo para Instagram, WhatsApp y Discord.</div>
+  </div>
+
+  <p class="note">Propuesta inicial en vectores, hecha para elegir dirección: no es arte final. Antes de usar el nombre en público, revisar el registro de marcas (SIC), el usuario de Instagram y el dominio. No copia símbolos de marcas existentes.</p>
+</section>
+</body></html>

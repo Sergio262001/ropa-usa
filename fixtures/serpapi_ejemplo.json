@@ -1,0 +1,13 @@
+{
+  "_nota": "Ejemplo con la forma de respuesta de SerpApi google_shopping (datos inventados) para probar sin internet.",
+  "shopping_results": [
+    {"product_id": "a1", "title": "Air Jordan 1 Low Men's Shoes", "source": "Nike", "price": "$55.00", "extracted_price": 55.0, "old_price": "$115.00", "extracted_old_price": 115.0, "product_link": "https://www.nike.com/t/air-jordan-1-low", "thumbnail": "https://example.com/aj1.jpg"},
+    {"product_id": "a2", "title": "adidas Essentials Fleece Hoodie", "source": "adidas", "price": "$20.00", "extracted_price": 20.0, "old_price": "$65.00", "extracted_old_price": 65.0, "product_link": "https://www.adidas.com/us/hoodie"},
+    {"product_id": "a3", "title": "Nike Air Force 1 '07 Men's Shoes", "source": "Nike", "price": "$59.97", "extracted_price": 59.97, "old_price": "$115.00", "extracted_old_price": 115.0, "product_link": "https://www.nike.com/t/af1"},
+    {"product_id": "a4", "title": "Nike Sportswear Club T-Shirt", "source": "Macy's", "price": "$12.97", "extracted_price": 12.97, "old_price": "$30.00", "extracted_old_price": 30.0},
+    {"product_id": "a5", "title": "adidas Tiro 24 Pants", "source": "adidas", "price": "$25.00", "extracted_price": 25.0, "old_price": "$40.00", "extracted_old_price": 40.0},
+    {"product_id": "a6", "title": "PUMA Suede Classic Sneakers", "source": "PUMA", "price": "$30.00", "extracted_price": 30.0, "old_price": "$75.00", "extracted_old_price": 75.0},
+    {"product_id": "a7", "title": "Nike Dunk Low Retro", "source": "Foot Locker", "price": "$70.00", "extracted_price": 70.0},
+    {"title": "Gift card", "source": "Nike", "price": "Free"}
+  ]
+}
