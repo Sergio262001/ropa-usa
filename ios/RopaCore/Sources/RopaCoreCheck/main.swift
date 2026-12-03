@@ -26,9 +26,11 @@ for c in casos {
         if let v = o["customs_mode"] as? String { cfg.customsMode = CustomsMode(rawValue: v)! }
     }
     let item = Item(priceUSD: i["price_usd"] as! Double, weightLb: i["weight_lb"] as! Double,
-                    trm: i["trm"] as! Double, salePriceCOP: i["sale_price_cop"] as! Double,
+                    trm: i["trm"] as! Double, salePriceCOP: i["sale_price_cop"] as? Double ?? 0,
                     comparables: i["comparables"] as? Int ?? 0, dimsIn: i["dims_in"] as? [Double],
-                    usShippingUSD: i["us_shipping_usd"] as? Double ?? 0)
+                    usShippingUSD: i["us_shipping_usd"] as? Double ?? 0,
+                    officialPriceCOP: i["official_price_cop"] as? Double,
+                    discountVsOfficial: i["discount_vs_official"] as? Double)
     let ev = Engine.evaluate(item, cfg)!
     if let v = c["veredicto"] as? String { check(ev.verdict.rawValue == v, "\(name): \(ev.verdict.rawValue)") }
     if let v = c["costo_usd"] as? Double { check(abs(ev.landedCostUSD - v) < 0.006, "\(name): costo USD \(ev.landedCostUSD)") }
@@ -41,13 +43,16 @@ check(Engine.evaluate(Item(priceUSD: 0, weightLb: 1, trm: 4000, salePriceCOP: 1)
 check(Engine.marketMedian([100, 110, 120, 5, 900]) == 110, "mediana sin atípicos")
 check(Engine.packageLevel([80, 90]) == .cerca && Engine.packageLevel([120, 90]) == .excedido, "aviso paquete USD 200")
 
-// 3. Lector de etiquetas
-let ross = TagParser.parse(["ROSS", "NIKE", "MENS TEE", "SIZE L", "COMPARE AT $35.00", "$12.99", "0 12345 67890 5"])
+// 3. Lector especializado de etiquetas Ross
+let ross = TagParser.parse(["ROSS", "NIKE", "MENS TEE", "SIZE L", "COMPARE AT $35.00", "$12.99", "400258143902", "0 12345 67890 5"])
 check(ross.priceUSD == 12.99 && ross.compareAtUSD == 35, "Ross: precio vs compare at")
-check(ross.upc == "012345678905", "UPC válido con espacios")
+check(ross.rossSKU == "400258143902", "Ross: código interno 400... aislado en rossSKU")
+check(ross.upc == "012345678905", "UPC fabricante válido con espacios")
 check(ross.brand == "Nike" && ross.size == "L", "marca y talla")
-let burl = TagParser.parse(["Calvin Klein", "32X30", "$49.99", "$19.99"])
-check(burl.priceUSD == 19.99 && burl.compareAtUSD == 49.99 && burl.size == "32X30", "Burlington sin 'compare': dos precios")
+let rossClearance = TagParser.parse(["ROSS", "NIKE", "COMPARE AT $110.00", "$49.99", "REDUCED $34.99", "CW2288-111"])
+check(rossClearance.priceUSD == 34.99 && rossClearance.isClearance && rossClearance.styleCode == "CW2288-111", "Ross rebaja roja + styleCode")
+let twoPrices = TagParser.parse(["Calvin Klein", "32X30", "$49.99", "$19.99"])
+check(twoPrices.priceUSD == 19.99 && twoPrices.compareAtUSD == 49.99 && twoPrices.size == "32X30", "Dos precios sin 'compare'")
 check(TagParser.parse(["012345678901"]).upc == nil, "UPC con dígito de control malo se rechaza")
 check(TagParser.validCheckDigit("4006381333931"), "EAN-13 válido")
 check(TagParser.parse(["$1?.?9"]).priceUSD == nil, "precio a medio leer no cuenta")
@@ -56,13 +61,17 @@ check(blurry.needsSecondPhoto && blurry.confidence < 0.5, "sin precio pide segun
 
 check(TagParser.parse(["FEAR OF GOD", "ESSENTIALS HOODIE", "$29.99"]).brand == "Fear of God Essentials", "alias Fear of God")
 
-// 4. Catálogo + flujo rápido de la mamá
+// 4. Catálogo + flujo de compradora hacia Bandeja de Aprobación
 let catPath = (path as NSString).deletingLastPathComponent + "/catalogo_co.json"
 let catalog = try! Catalog.load(FileManager.default.contents(atPath: catPath)!)
 check(catalog.categories(for: "Nike").contains("tenis"), "catálogo cargado")
-if case .decided(let ev, let toTeam) = QuickScan.run(tag: burl, category: "jean", catalog: catalog, trm: 4100) {
-    check(ev.verdict == .comprar && !toTeam, "jean CK US$19.99 → COMPRAR")
+check(catalog.officialPrice(brand: "Nike", category: "tenis", title: "Nike Vaporfly 3") == 1_249_900, "modelo oficial CO Vaporfly 3")
+if case .decided(let ev, let toTeam) = QuickScan.run(tag: twoPrices, category: "jean", catalog: catalog, trm: 3950) {
+    check(ev.verdict == .comprar && toTeam, "jean CK US$19.99 → COMPRAR y entra a Bandeja de Aprobación")
 } else { check(false, "jean CK decidido") }
+if let band = catalog.priceBand(brand: "Calvin Klein", category: "jean", priceUSD: 19.99, trm: 3950) {
+    check(band.minViablePriceCOP < band.officialStorePriceCOP ?? 0, "banda competitiva válida")
+} else { check(false, "banda CK calculada") }
 if case .needPricePhoto = QuickScan.run(tag: blurry, category: "camiseta", catalog: catalog, trm: 4100) { check(true, "sin precio → otra foto") } else { check(false, "sin precio → otra foto") }
 if case .needCategory = QuickScan.run(tag: ross, category: nil, catalog: catalog, trm: 4100) { check(true, "sin categoría → preguntar") } else { check(false, "sin categoría → preguntar") }
 if case .unknownBrand = QuickScan.run(tag: TagReading(priceUSD: 9.99), category: "camiseta", catalog: catalog, trm: 4100) { check(true, "marca desconocida → equipo") } else { check(false, "marca desconocida → equipo") }

@@ -1,5 +1,7 @@
-# Radar de ofertas cada 6 horas → Discord. Secretos en Settings › Secrets › Actions:
-#   SERPAPI_KEY, DISCORD_WEBHOOK_URL (opcional: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)
+# Radar sano de tenis (Nike / Jordan / Adidas oficiales) cada 6 horas → Bot Discord.
+# Secretos en Settings › Secrets › Actions:
+#   DISCORD_WEBHOOK_URL (obligatorio)
+#   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (opcionales)
 name: radar
 on:
   schedule:
@@ -26,9 +28,8 @@ jobs:
           path: backend/radar.db
           key: radar-db-${{ github.run_id }}
           restore-keys: radar-db-
-      - name: Radar
+      - name: Radar sano de tenis
         env:
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

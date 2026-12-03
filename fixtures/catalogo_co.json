@@ -1,6 +1,6 @@
 {
-  "_nota": "Precios de referencia en Colombia (COP) para decidir SIN internet. VALORES ESTIMADOS: reemplazar por la mediana real de Mercado Libre/Dafiti/Falabella. 'n' = cuántas publicaciones respaldan el valor.",
-  "actualizado": "2026-11-22",
+  "_nota": "Precios de referencia en Colombia (COP) para decidir SIN internet + tabla de modelos oficiales para tenis Nike/Jordan/Adidas. Valores de modelos oficiales basados en referencia nike.com.co / adidas.co.",
+  "actualizado": "2026-11-29",
   "categorias": {
     "camiseta": {
       "peso_lb": 0.4
@@ -34,25 +34,25 @@
   },
   "precios": {
     "Nike": {
-      "tenis": 499900,
-      "camiseta": 129900,
-      "sudadera": 289900,
+      "tenis": 549900,
+      "camiseta": 139900,
+      "sudadera": 299900,
       "pantaloneta": 149900,
-      "chaqueta": 399900,
-      "pantalon": 229900
+      "chaqueta": 419900,
+      "pantalon": 239900
     },
     "Jordan": {
-      "tenis": 699900,
-      "camiseta": 159900,
-      "sudadera": 349900
+      "tenis": 749900,
+      "camiseta": 169900,
+      "sudadera": 369900
     },
     "Adidas": {
-      "tenis": 459900,
-      "camiseta": 119900,
-      "sudadera": 269900,
+      "tenis": 499900,
+      "camiseta": 129900,
+      "sudadera": 279900,
       "pantaloneta": 139900,
-      "chaqueta": 359900,
-      "pantalon": 219900
+      "chaqueta": 369900,
+      "pantalon": 229900
     },
     "Puma": {
       "tenis": 349900,
@@ -99,6 +99,57 @@
       "camiseta": 229900,
       "pantalon": 389900,
       "pantaloneta": 249900
+    }
+  },
+  "modelos_oficiales_co": {
+    "Jordan": {
+      "air jordan 11": 1149900,
+      "air jordan 4": 1099900,
+      "air jordan 3": 1049900,
+      "air jordan 1 high": 949900,
+      "air jordan 1 retro": 949900,
+      "jordan spizike": 849900,
+      "air jordan 1 mid": 749900,
+      "jordan stadium 90": 729900,
+      "air jordan 1 low": 679900,
+      "jordan max aura": 629900,
+      "jordan stay loyal": 629900
+    },
+    "Nike": {
+      "vaporfly": 1249900,
+      "air max plus": 949900,
+      "invincible": 949900,
+      "air max 97": 929900,
+      "air max 270": 829900,
+      "vomero": 829900,
+      "air max 90": 749900,
+      "metcon": 729900,
+      "pegasus": 699900,
+      "dunk high": 699900,
+      "air force 1": 629900,
+      "dunk low": 629900,
+      "blazer": 579900,
+      "killshot": 529900,
+      "cortez": 529900,
+      "court vision": 419900,
+      "revolution": 349900
+    },
+    "Adidas": {
+      "ultraboost": 899900,
+      "adizero": 899900,
+      "supernova": 699900,
+      "campus 00s": 599900,
+      "campus": 579900,
+      "samba": 599900,
+      "spezial": 599900,
+      "gazelle": 579900,
+      "superstar": 549900,
+      "forum low": 549900,
+      "rivalry": 549900,
+      "stan smith": 529900,
+      "response": 449900,
+      "grand court": 379900,
+      "duramo": 369900
     }
   },
   "n_por_defecto": 3,

@@ -1,7 +1,7 @@
 """Historial de precios y alertas enviadas (SQLite local; luego Supabase)."""
 import sqlite3
 import time
-from typing import Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 DAY = 86400
 
@@ -40,3 +40,15 @@ class Store:
     def mark_alerted(self, key: str, price: float, now: Optional[float] = None) -> None:
         self.db.execute("INSERT OR REPLACE INTO alerts VALUES (?,?,?)", (key, price, now or time.time()))
         self.db.commit()
+
+    def list_alerts(self, limit: int = 30) -> List[Dict[str, Any]]:
+        rows = self.db.execute(
+            "SELECT key, price, ts FROM alerts ORDER BY ts DESC LIMIT ?",
+            (int(limit),),
+        ).fetchall()
+        return [{"key": r[0], "price_usd": float(r[1]), "ts": float(r[2])} for r in rows]
+
+    def clear_alerts(self) -> int:
+        cur = self.db.execute("DELETE FROM alerts")
+        self.db.commit()
+        return int(cur.rowcount or 0)

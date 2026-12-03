@@ -1,0 +1,89 @@
+{
+  "_nota": "Muestra realista de ofertas de tenis (formato unificado del scraper sano) para pruebas locales --from-file sin internet. Incluye ofertas 100% rentables (≥ $120.000 COP libres) y ofertas que el filtro descarta.",
+  "ofertas": [
+    {
+      "key": "nike:DV4129-102",
+      "sku": "DV4129-102",
+      "title": "Nike Vaporfly 3 Men's Road Racing Shoes",
+      "store": "nike.com",
+      "official": "nike",
+      "category": "tenis",
+      "gender": "men",
+      "available_sizes_us": ["8", "8.5", "9", "10"],
+      "price_usd": 95.00,
+      "old_price_usd": 260.00,
+      "link": "https://www.nike.com/t/vaporfly-3-road-racing-shoes-dv4129-102",
+      "thumbnail": "https://static.nike.com/a/images/t_PDP_864_v1/f_auto,b_rgb:f5f5f5/vaporfly-3.png"
+    },
+    {
+      "key": "adidas:JH6789",
+      "sku": "JH6789",
+      "title": "adidas Ultraboost Light Women's Running Shoes",
+      "store": "adidas.com",
+      "official": "adidas",
+      "category": "tenis",
+      "gender": "women",
+      "available_sizes_us": ["6", "6.5", "7", "8"],
+      "price_usd": 54.00,
+      "old_price_usd": 190.00,
+      "link": "https://www.adidas.com/us/ultraboost-light/JH6789.html",
+      "thumbnail": "https://assets.adidas.com/images/w_600,f_auto,q_auto/ultraboost.jpg"
+    },
+    {
+      "key": "nike:604133-050",
+      "sku": "604133-050",
+      "title": "Nike Air Max Plus Men's Shoes",
+      "store": "nike.com",
+      "official": "nike",
+      "category": "tenis",
+      "gender": "men",
+      "available_sizes_us": ["8.5", "9.5", "10.5"],
+      "price_usd": 59.00,
+      "old_price_usd": 180.00,
+      "link": "https://www.nike.com/t/air-max-plus-mens-shoes-604133-050",
+      "thumbnail": "https://static.nike.com/a/images/t_PDP_864_v1/f_auto,b_rgb:f5f5f5/air-max-plus.png"
+    },
+    {
+      "key": "nike:553558-161",
+      "sku": "553558-161",
+      "title": "Air Jordan 1 Low Men's Shoes",
+      "store": "nike.com",
+      "official": "nike",
+      "category": "tenis",
+      "gender": "men",
+      "available_sizes_us": ["9", "10"],
+      "price_usd": 55.00,
+      "old_price_usd": 115.00,
+      "link": "https://www.nike.com/t/air-jordan-1-low-553558-161",
+      "thumbnail": "https://static.nike.com/a/images/t_PDP_864_v1/f_auto,b_rgb:f5f5f5/air-jordan-1-low.png"
+    },
+    {
+      "key": "adidas:IF1234",
+      "sku": "IF1234",
+      "title": "adidas Duramo SL Running Shoes",
+      "store": "adidas.com",
+      "official": "adidas",
+      "category": "tenis",
+      "gender": "unisex",
+      "available_sizes_us": ["8.5", "6.5"],
+      "price_usd": 38.00,
+      "old_price_usd": 70.00,
+      "link": "https://www.adidas.com/us/duramo-sl/IF1234.html",
+      "thumbnail": "https://assets.adidas.com/images/w_600,f_auto,q_auto/duramo.jpg"
+    },
+    {
+      "key": "nike:CW2288-111",
+      "sku": "CW2288-111",
+      "title": "Nike Air Force 1 '07 Men's Shoes",
+      "store": "nike.com",
+      "official": "nike",
+      "category": "tenis",
+      "gender": "men",
+      "available_sizes_us": ["8.5", "9"],
+      "price_usd": 82.00,
+      "old_price_usd": 115.00,
+      "link": "https://www.nike.com/t/air-force-1-07-cw2288-111",
+      "thumbnail": "https://static.nike.com/a/images/t_PDP_864_v1/f_auto,b_rgb:f5f5f5/af1.png"
+    }
+  ]
+}

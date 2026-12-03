@@ -1,15 +1,16 @@
--- Esquema Supabase (PostgreSQL 15). Dos negocios, un mismo casillero:
---   1. Saldos en tienda (Ross/Burlington): la mamá escanea → scans → (amarillo) reviews → orders
---   2. Caza ofertas online (nike.com/adidas.com): el radar avisa en Discord → el equipo compra → orders
+-- Esquema Supabase (PostgreSQL 15). Dos canales separados, una bodega en Anna, TX (75409):
+--   1. Saldos en tienda (Ross/Burlington): la compradora escanea → escaneos (todos entran a Bandeja de Aprobación) → revisiones (admins ajustan precio bajo oficial CO) → pedidos
+--   2. Caza ofertas tenis (nike.com/adidas.com): el scraper sano avisa en Discord si es 100% rentable → si los admins compran, lo registran en pedidos ('+ Registrar compra online') para controlar el paquete de Anna, TX (US$200)
 -- SIN PROBAR todavía contra una instancia real: correr en un proyecto de prueba primero.
 
 create type rol as enum ('mama', 'equipo');
 create type origen as enum ('tienda', 'online');
+create type estado_aprobacion as enum ('pendiente', 'aprobado', 'rechazado');
 create type estado_pedido as enum ('comprado', 'en_casillero', 'enviado', 'en_colombia', 'vendido', 'devuelto');
 create type estado_paquete as enum ('abierto', 'enviado', 'recibido');
 create type veredicto as enum ('COMPRAR', 'PENSARLO', 'NO COMPRAR', 'PREGUNTAR');
 
--- Los 3 usuarios (se crean al iniciar sesión con Apple)
+-- Los 3 usuarios: 1 compradora ('mama') + 2 admins ('equipo')
 create table perfiles (
   id uuid primary key references auth.users on delete cascade,
   nombre text not null,
@@ -21,7 +22,7 @@ language sql stable security definer set search_path = public as $$
   select exists (select 1 from perfiles where id = auth.uid())
 $$;
 
--- Negocio 1: cada escaneo en tienda (se sube cuando hay señal)
+-- Canal 1: cada escaneo en tienda física (Ross/Burlington) entra a la Bandeja de Aprobación
 create table escaneos (
   id uuid primary key,                       -- lo genera el iPhone (funciona sin señal)
   creado_por uuid not null references perfiles default auth.uid(),
@@ -31,54 +32,76 @@ create table escaneos (
   precio_usd numeric(8,2) not null check (precio_usd > 0),
   compare_at_usd numeric(8,2),
   veredicto veredicto not null,
-  ganancia_cop numeric(12,0), margen numeric(6,4),
+  estado_aprobacion estado_aprobacion not null default 'pendiente',
+  precio_oficial_co_cop numeric(12,0),
+  descuento_vs_oficial numeric(5,4),
+  precio_venta_aprobado_cop numeric(12,0),
+  embalaje_cop numeric(12,0) not null default 5000,
+  comision_vendedor_cop numeric(12,0),
+  ganancia_neta_cop numeric(12,0),
+  ganancia_cop numeric(12,0),
+  margen numeric(6,4),
   foto_etiqueta text, foto_prenda text,      -- rutas en Storage (bucket 'fotos')
-  necesita_revision boolean generated always as (veredicto in ('PENSARLO', 'PREGUNTAR')) stored
+  necesita_revision boolean generated always as (estado_aprobacion = 'pendiente') stored
 );
 
 create table revisiones (
   escaneo_id uuid primary key references escaneos on delete cascade,
   respuesta veredicto not null check (respuesta in ('COMPRAR', 'NO COMPRAR')),
+  precio_oficial_co_cop numeric(12,0),
+  descuento_vs_oficial numeric(5,4),
+  precio_venta_aprobado_cop numeric(12,0),
+  comision_vendedor_cop numeric(12,0),
+  ganancia_neta_cop numeric(12,0),
   respondido_por uuid not null references perfiles default auth.uid(),
   respondido_en timestamptz not null default now()
 );
 
--- Paquetes que salen del casillero a Colombia (límite de aviso US$200)
+-- Paquetes que salen de la bodega en Anna, TX (75409) hacia Colombia (límite de aviso US$200)
 create table paquetes (
   id bigint generated always as identity primary key,
+  ciudad_origen text not null default 'Anna, TX',
+  codigo_postal text not null default '75409',
   estado estado_paquete not null default 'abierto',
-  casillero text,
-  costo_envio_usd numeric(8,2),              -- lo que cobró de verdad el casillero
+  casillero text default 'Bodega Anna TX',
+  costo_envio_usd numeric(8,2),              -- lo que cobró de verdad el flete Anna TX → Colombia
   impuestos_cop numeric(12,0),               -- lo que cobró de verdad la aduana
   enviado_en timestamptz, recibido_en timestamptz
 );
 
--- Ambos negocios terminan aquí
+-- Pedidos consolidados en Anna, TX (aprobados de tienda física + tenis comprados de Discord)
 create table pedidos (
   id uuid primary key default gen_random_uuid(),
   origen origen not null,
-  escaneo_id uuid references escaneos,        -- negocio 1
-  oferta_url text,                            -- negocio 2
-  tienda text not null,                       -- Ross / nike.com / adidas.com …
+  escaneo_id uuid references escaneos,        -- Canal 1: escaneo aprobado de tienda
+  oferta_url text,                            -- Canal 2: link oficial si se registró compra de Discord
+  sku text,
+  tienda text not null,                       -- Ross / Burlington / nike.com / adidas.com
   marca text not null, categoria text, talla text,
   precio_usd numeric(8,2) not null check (precio_usd > 0),
   envio_eeuu_usd numeric(8,2) not null default 0,
+  precio_oficial_co_cop numeric(12,0),
+  precio_venta_objetivo_cop numeric(12,0),
+  embalaje_cop numeric(12,0) not null default 5000,
+  comision_vendedor_cop numeric(12,0),
   ganancia_estimada_cop numeric(12,0),
   estado estado_pedido not null default 'comprado',
   paquete_id bigint references paquetes,
-  precio_venta_cop numeric(12,0),             -- al venderse: para recalibrar el semáforo
+  precio_venta_cop numeric(12,0),             -- al venderse: para recalibrar márgenes
   creado_por uuid not null references perfiles default auth.uid(),
   creado_en timestamptz not null default now(),
   check ((origen = 'tienda') = (oferta_url is null))
 );
 
 create view totales_paquete with (security_invoker = true) as
-  select p.id, p.estado, count(x.id) as prendas, coalesce(sum(x.precio_usd), 0) as total_usd,
-         coalesce(sum(x.precio_usd), 0) >= 160 as cerca_limite, coalesce(sum(x.precio_usd), 0) >= 200 as excede_limite
+  select p.id, p.ciudad_origen, p.estado, count(x.id) as prendas,
+         coalesce(sum(x.precio_usd), 0) as total_usd,
+         coalesce(sum(x.precio_usd), 0) >= 160 as cerca_limite,
+         coalesce(sum(x.precio_usd), 0) >= 200 as excede_limite
   from paquetes p left join pedidos x on x.paquete_id = p.id
-  group by p.id, p.estado;
+  group by p.id, p.ciudad_origen, p.estado;
 
--- Catálogo de precios en Colombia (lo descarga el iPhone para decidir sin señal) y TRM diaria
+-- Catálogo de precios en Colombia (para decidir sin señal) y TRM diaria
 create table catalogo (
   marca text, categoria text, precio_cop numeric(12,0) not null, n int not null default 0,
   actualizado timestamptz not null default now(), primary key (marca, categoria)

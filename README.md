@@ -1,52 +1,42 @@
-# Ropa USA – escáner de gangas (MVP)
+# Ropa USA – Escáner de Tiendas y Bot Caza Ofertas (MVP)
 
-Dos negocios que terminan en el mismo casillero:
+Dos canales separados que consolidan mercancía en la misma bodega en **Anna, TX (75409)** antes de viajar a Colombia:
 
-1. **Saldos en tienda (Ross/Burlington):** la mamá toma foto del precio y de la prenda; la app dice COMPRAR / PENSARLO (va al equipo) / NO COMPRAR, sin internet.
-2. **Caza ofertas online (nike.com/adidas.com):** el radar avisa en Discord cuando la tienda oficial tiene ≥40 % de descuento real y deja margen; el equipo compra en la web y lo envía al casillero.
+1. **App Móvil (1 compradora + 2 admins) — Saldos en tienda física (Ross / Burlington):**
+   - La compradora toma foto del precio y de la prenda.
+   - **Todo candidato** entra a la **Bandeja de Aprobación del Equipo**, donde los 2 admins ven el precio oficial en Colombia (buscado automáticamente), ajustan el % competitivo por debajo de la tienda oficial en la **Banda de Precio Rentable**, revisan embalaje + comisión del vendedor + ganancia libre, y aprueban o rechazan la compra.
+2. **Bot de Discord Configurable — Caza Ofertas de Tenis (`nike.com` / `adidas.com` oficiales):**
+   - Para no saturar la bandeja de la app, las ofertas online llegan únicamente a un canal de **Discord**.
+   - Funciona con un **scraper sano y gratuito** (sin pagar APIs como SerpApi) que escanea descuentos reales en tenis **Nike, Jordan y Adidas** en tiendas oficiales, consulta el precio oficial del modelo en Colombia y filtra estrictamente los pares **100% rentables** (por defecto $\ge 35\%$ OFF en EE. UU. y $\ge \$120.000$ COP libres por par después de envío a Anna TX, envío a Colombia, embalaje y ganancia del vendedor).
+   - Si los admins compran un par visto en Discord, lo suman manualmente en la App desde **Anna TX → `+ Registrar tenis comprado en Discord`** para controlar el tope de US\$200 por paquete.
 
-Los dos comparten motor de costos (`engine.py` / `RopaCore`), catálogo de precios en Colombia y el control del paquete de US$200.
-
-## Estado
+## Estado actual de las piezas
 | Pieza | Estado |
 |---|---|
-| `preview/index.html` – maqueta clicable: vista Mamá (2 fotos → color) y vista Equipo (revisar, promos, paquete, ajustes) | Hecha; mismas fórmulas |
-| `fixtures/catalogo_co.json` – precios de referencia en Colombia por marca y prenda, para decidir sin internet | Valores **estimados**: reemplazar por medianas reales |
-| `ios/RopaCore` `Catalog` + `QuickScan` – flujo foto precio + foto prenda → COMPRAR / PENSARLO (va al equipo) / otra foto | Verificado con `RopaCoreCheck` |
-| `backend/radar` – negocio 2: solo tiendas oficiales (Google Shopping/SerpApi) → descuento ≥40 % y señales de descuento real (precio original, mínimo de 30 días) → margen con envío a casillero y TRM oficial → Discord | Probado con `fixtures/serpapi_ejemplo.json`; falta probar con la API real y el webhook |
-| `fixtures/tiendas_online.json` – envío nike.com/adidas.com al casillero y sales tax | Valores a verificar |
-| `supabase/schema.sql` – escaneos, revisiones, pedidos de ambos negocios, paquetes | Escrito, sin probar en una instancia real |
-| `.github/workflows/radar.yml` – radar cada 6 h sin servidor | Listo para activar (ver `docs/DESPLIEGUE.md`) |
-| `backend/app/engine.py` – costo puesto (peso volumétrico, colchón TRM, modo aduana), 3 escenarios, semáforo, mediana, control USD 200 | Pruebas pasan (`cd backend && python3 -m unittest discover -s tests`) |
-| `backend/app/main.py` – FastAPI (`/evaluate`, `/package`, `/health`) | Escrito, sin ejecutar (falta `pip install -r requirements.txt`) |
-| `ios/RopaCore` – mismo motor + lector de etiquetas (precio vs. compare at, UPC con dígito de control, talla, marca) | Verificado: `cd ios/RopaCore && swift run RopaCoreCheck ../../fixtures/casos.json` |
-| `fixtures/casos.json` – casos que Python y Swift deben resolver igual | En uso por ambos |
-| App SwiftUI, cámara, Vision/Live Text, almacenamiento local, sync, Supabase | Pendiente (este equipo solo tiene Command Line Tools, no Xcode) |
-| Comparador colombiano (Mercado Libre, Dafiti, Falabella) | Pendiente, después del MVP móvil |
+| `backend/app/engine.py` & `ios/RopaCore/Engine.swift` | Actualizados: tramos separados (Anna TX 8.25% vs Colombia), embalaje (\$5.000 COP), ganancia del vendedor (% o fija), modo venta directa sin marketplace y banda competitiva `price_band()` |
+| `backend/app/colombia_market.py` | Nuevo: buscador sano y gratuito en MercadoLibre Colombia (`api.mercadolibre.com/sites/MCO/search`) con caché SQLite 24h y respaldo en `modelos_oficiales_co` de `fixtures/catalogo_co.json` |
+| `backend/radar/official_scrapers.py` | Nuevo: scraper sano sin APIs de pago para rebajas de tenis en `nike.com` y `adidas.com` (con pausas y deduplicación) |
+| `fixtures/radar_config.json` | Nuevo: configuración del Bot de Discord (filtros $\ge 35\%$ OFF, $\ge \$120.000$ COP libres, Bodega Anna TX, embalaje, comisión vendedor) |
+| `backend/radar/evaluate.py`, `notify.py`, `run.py` | Actualizados: filtro 100% rentable y tarjeta Discord completa con foto grande, link directo, SKU, precio puesto en Anna TX, precio puesto en Colombia, Oficial CO vs Nuestro precio y ganancia libre + vendedor |
+| `backend/app/main.py` | Actualizado: `/evaluate` (con banda de precios y búsqueda automática CO), `/market-price`, `/package`, `/health` |
+| `supabase/schema.sql` | Actualizado: Bandeja de Aprobación unificada (`estado_aprobacion`), precio oficial CO, comisión vendedor, embalaje y bodega Anna TX |
+| `preview/index.html` | Refactorizada: App Compradora, Bandeja de Aprobación con slider bajo tienda oficial, Paquete Anna TX y simulador separado del Bot Discord |
+| `.github/workflows/radar.yml` | Actualizado para correr el scraper sano gratuito cada 6 h sin requerir `SERPAPI_KEY` |
+| App SwiftUI (Xcode) | Pendiente compilar en Mac importando `ios/RopaCore` (cámara VisionKit + SwiftData + Supabase) |
 
-## Supuestos provisionales (en `Config`)
-Sales tax 7 %, flete USD 6/lb sobre max(peso real, volumétrico ÷166), seguro 2 %, colchón TRM +1.5 %, arancel 15 %, IVA 19 % (modo `exento` solo si se confirma), comisión 12 %, pasarela 3.5 %, retención 1.5 %, reserva 3 %, envío nacional $12.000 COP.
-Margen = ganancia / costo puesto. Verde ≥ 20 %, amarillo 15–20 %, rojo < 15 %. Se baja de COMPRAR a PENSARLO si el escenario conservador pierde dinero o hay menos de 3 precios comparables.
-**Ninguno está validado.** Arancel, IVA y el tratamiento de USD 200 los debe confirmar un agente aduanero o contador antes de usar el cálculo.
+## Supuestos provisionales Etapa 1 (en `Config` y `fixtures/radar_config.json`)
+- **Bodega EE. UU.:** Anna, TX (75409) · Sales tax `8.25%` · Envío tienda→Anna TX según tienda (`nike.com` / `adidas.com` gratis $\ge$ US\$50, si no US\$7).
+- **Importación a Colombia:** Flete US\$6/lb sobre `max(peso real, volumétrico ÷166)`, seguro `2%`, colchón TRM `+1.5%`, arancel `15%`, IVA `19%` (modo `exento` solo si un agente aduanero lo confirma).
+- **Venta directa en Colombia (sin Marketplace):** Embalaje `\$5.000 COP`, ganancia del vendedor `10%` sobre precio final (o monto fijo configurable), envío nacional `\$12.000 COP`. Gastos de marketplace (`12%` plataforma, `3.5%` pasarela, etc.) desactivados por defecto hasta que exista marketplace.
+- **Filtro Bot Discord Tenis:** Descuento en EE. UU. $\ge 35\%$, precio nuestro `-20%` por debajo de tienda oficial en Colombia y ganancia neta libre $\ge \$120.000\text{ COP}$ por par.
 
-El PDF propone verde desde 35 %; se mantiene 20 % del documento consolidado, ajustable en `Config`.
-
-## Radar de promos
-```
+## Radar de tenis (Bot Discord)
+```bash
 cd backend
-python3 -m radar.run --from-file ../fixtures/serpapi_ejemplo.json --dry-run   # prueba sin internet
-SERPAPI_KEY=... DISCORD_WEBHOOK_URL=... python3 -m radar.run   # real; TRM oficial automática
+python -m unittest discover -s tests
+python -m radar.run --from-file ../fixtures/ofertas_tenis_ejemplo.json --dry-run
+DISCORD_WEBHOOK_URL=... python -m radar.run
 ```
-Seis búsquedas por corrida (≈6 créditos de SerpApi). Cada 6 h ≈ 720 búsquedas al mes. Guarda historial en `radar.db` para detectar caídas frente al promedio de 30 días y no repite alertas (solo si baja otro 5 % o pasan 7 días).
 
 ## Fuera de alcance a propósito
-Proxies residenciales, Playwright Stealth, falsear huellas del navegador y buscar cupones "acumulados por error" (nivel 3 del PDF): evaden controles de las tiendas y van contra sus términos. El radar online se hará solo con APIs oficiales y afiliados.
-
-## Pendientes para afinar
-Costo real por libra y casillero, valor promedio de venta, modelo de iPhone/iOS, marcas frecuentes, tiendas locales a consultar, quién aprueba lo fiscal y canal de revisión.
-
-## Despliegue
-Ver [docs/DESPLIEGUE.md](docs/DESPLIEGUE.md).
-
-## Siguiente paso
-Crear el proyecto SwiftUI en Xcode que importe `ios/RopaCore`: pantalla de cámara, OCR de etiqueta (precio, marca, talla, UPC), corrección manual y semáforo.
+Proxies residenciales, Playwright Stealth, falsear huellas del navegador y bots de checkout automático: la compra final siempre la ejecutan manualmente la compradora en tienda o los admins en la web oficial tras validar los números.

@@ -4,6 +4,7 @@ __pycache__/
 .build/
 .DS_Store
 .swiftpm/
+backend/uploads/
 marca/build/png/
 marca/build/png2/
 marca/v5/png/

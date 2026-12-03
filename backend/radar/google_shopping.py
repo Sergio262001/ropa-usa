@@ -1,9 +1,4 @@
-"""Ofertas desde Google Shopping vía SerpApi (API de pago, sin raspar sitios de marcas).
-
-Google Shopping indexa los productos que publican nike.com y adidas.com; el radar
-se queda con esos (tienda oficial) y descarta revendedores.
-Requiere SERPAPI_KEY. Docs: https://serpapi.com/google-shopping-api
-"""
+"""Ofertas desde Google Shopping vía SerpApi (opcional) y modelo unificado Offer."""
 import json
 import os
 import urllib.parse
@@ -15,8 +10,7 @@ ENDPOINT = "https://serpapi.com/search.json"
 _STORES = os.path.join(os.path.dirname(__file__), "..", "..", "fixtures", "tiendas_online.json")
 
 DEFAULT_QUERIES = [
-    "Nike sale shoes", "Nike sale clothing", "Jordan sale",
-    "Adidas sale shoes", "Adidas sale clothing", "Adidas outlet",
+    "Nike sale shoes", "Jordan sale shoes", "Adidas sale shoes",
 ]
 
 
@@ -47,6 +41,10 @@ class Offer:
     link: str
     thumbnail: Optional[str]
     official: Optional[str] = None   # 'nike' / 'adidas' si lo vende la marca
+    sku: Optional[str] = None        # código de estilo (ej. CW2288-111, JH6789)
+    category: Optional[str] = None   # 'tenis' cuando viene de un feed exclusivo de calzado
+    gender: Optional[str] = None     # 'men' | 'women' | 'unisex' | 'kids'
+    available_sizes_us: Optional[List[str]] = None
 
     @property
     def is_official(self) -> bool:
@@ -61,7 +59,36 @@ def fetch(query: str, api_key: str, timeout: int = 30) -> dict:
 
 
 def parse(payload: dict) -> List[Offer]:
-    out = []
+    """Soporta tanto respuestas de Google Shopping ('shopping_results') como fixtures del scraper ('ofertas')."""
+    out: List[Offer] = []
+    if "ofertas" in payload:
+        for r in payload.get("ofertas", []):
+            price = r.get("price_usd")
+            if not isinstance(price, (int, float)) or price <= 0 or not r.get("title"):
+                continue
+            old = r.get("old_price_usd")
+            store = r.get("store", "")
+            official = r.get("official") or official_store(store)
+            out.append(Offer(
+                key=str(r.get("key") or r.get("sku") or r.get("link") or r["title"]),
+                title=r["title"],
+                price_usd=float(price),
+                old_price_usd=float(old) if isinstance(old, (int, float)) else None,
+                store=store,
+                link=r.get("link") or "",
+                thumbnail=r.get("thumbnail"),
+                official=official,
+                sku=r.get("sku"),
+                category=r.get("category"),
+                gender=r.get("gender"),
+                available_sizes_us=(
+                    [str(x) for x in r["available_sizes_us"]]
+                    if isinstance(r.get("available_sizes_us"), list)
+                    else None
+                ),
+            ))
+        return out
+
     for r in payload.get("shopping_results", []):
         price = r.get("extracted_price")
         if not isinstance(price, (int, float)) or price <= 0 or not r.get("title"):
@@ -70,8 +97,18 @@ def parse(payload: dict) -> List[Offer]:
         link = r.get("product_link") or r.get("link") or ""
         store = r.get("source", "")
         key = str(r.get("product_id") or link or (r["title"] + "|" + store))
-        out.append(Offer(key, r["title"], float(price), float(old) if isinstance(old, (int, float)) else None,
-                         store, link, r.get("thumbnail"), official_store(store)))
+        out.append(Offer(
+            key=key,
+            title=r["title"],
+            price_usd=float(price),
+            old_price_usd=float(old) if isinstance(old, (int, float)) else None,
+            store=store,
+            link=link,
+            thumbnail=r.get("thumbnail"),
+            official=official_store(store),
+            sku=r.get("sku"),
+            category=r.get("category"),
+        ))
     return out
 
 

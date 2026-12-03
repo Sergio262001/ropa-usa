@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ojo Comprador</title>
+<title>Ojo Comprador · 100% Ross Dress for Less · Bodega Anna, TX</title>
 <style>
 :root{
   --bg:#e9ebef; --phone:#f6f7f9; --card:#fff; --ink:#15171c; --muted:#6b7280; --line:#e3e5ea;
   --green:#15803d; --green-bg:#dcfce7; --yellow:#a16207; --yellow-bg:#fef3c7; --red:#b91c1c; --red-bg:#fee2e2;
-  --accent:#1d4ed8; --accent-ink:#fff; --cam:#111418; --tg:#e7eef6; --tg-bubble:#fff;
+  --accent:#1d4ed8; --accent-ink:#fff; --cam:#111418;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --bg:#0b0c0f; --phone:#14161b; --card:#1d2027; --ink:#f1f2f4; --muted:#9aa1ad; --line:#2b2f38;
     --green:#4ade80; --green-bg:#11331f; --yellow:#facc15; --yellow-bg:#3a2f0b; --red:#f87171; --red-bg:#3b1414;
-    --accent:#7aa2ff; --accent-ink:#0b0c0f; --cam:#000; --tg:#0f1720; --tg-bubble:#1d2733;
+    --accent:#7aa2ff; --accent-ink:#0b0c0f; --cam:#000;
   }
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
   display:flex;gap:32px;justify-content:center;align-items:flex-start;padding:28px 16px;min-height:100vh}
 button{font:inherit;color:inherit}
 .phone{width:390px;height:844px;background:var(--phone);border-radius:48px;border:10px solid #1b1d22;overflow:hidden;
@@ -27,96 +27,119 @@ button{font:inherit;color:inherit}
 .net{font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;background:var(--red-bg);color:var(--red);border:0;cursor:pointer}
 .net.on{background:var(--green-bg);color:var(--green)}
 main{flex:1;overflow-y:auto;padding:4px 18px 18px;display:flex;flex-direction:column}
-h1{font-size:30px;margin:6px 0 14px;letter-spacing:-.02em}
-h2{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:20px 0 8px;font-weight:600}
+h1{font-size:26px;margin:6px 0 10px;letter-spacing:-.02em}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:16px 0 8px;font-weight:600}
 .card{background:var(--card);border-radius:18px;padding:14px 16px;border:1px solid var(--line)}
-.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:0}
-.muted{color:var(--muted)} .small{font-size:13px}
+.muted{color:var(--muted)} .small{font-size:12.5px}
 .spacer{flex:1}
-.btn{width:100%;border:0;border-radius:16px;padding:17px;font-size:18px;font-weight:700;background:var(--accent);color:var(--accent-ink);cursor:pointer;margin-top:12px}
+.btn{width:100%;border:0;border-radius:16px;padding:14px;font-size:16px;font-weight:700;background:var(--accent);color:var(--accent-ink);cursor:pointer;margin-top:10px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
 .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line);font-weight:600}
-.btn.huge{padding:28px;font-size:22px;border-radius:24px;display:flex;flex-direction:column;align-items:center;gap:8px}
-.btn.huge svg{width:44px;height:44px}
-.link{background:none;border:0;color:var(--accent);cursor:pointer;padding:10px;font-size:15px;width:100%}
-/* cámara */
-.step{display:flex;gap:6px;margin-bottom:10px}
-.step i{flex:1;height:5px;border-radius:3px;background:var(--line)} .step i.on{background:var(--accent)}
-.cam{background:var(--cam);border-radius:24px;flex:1;min-height:340px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.frame{position:absolute;inset:36px 44px 110px;border:3px solid rgba(255,255,255,.85);border-radius:16px}
-.hint{position:absolute;top:12px;left:0;right:0;text-align:center;color:#fff;font-weight:600;font-size:15px;text-shadow:0 1px 4px #000}
-.shutter{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);width:74px;height:74px;border-radius:50%;border:5px solid #fff;background:rgba(255,255,255,.25);cursor:pointer}
-.shutter:active{background:#fff}
-.tag{background:#fdfcf7;color:#111;width:150px;padding:10px 12px;border-radius:6px;font:11px/1.35 ui-monospace,Menlo,monospace;transform:rotate(-3deg);box-shadow:0 6px 18px rgba(0,0,0,.5);margin-bottom:70px}
-.tag b{font-size:17px;display:block;margin-top:2px}
-.tag .bars{height:22px;margin-top:6px;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 3px,#111 3px 4px,transparent 4px 6px)}
-.tag.blur{filter:blur(2.2px)}
-.garment{margin-bottom:70px;color:#cfd6e4} .garment svg{width:170px;height:170px}
-.samples{display:flex;gap:6px;overflow-x:auto;padding:10px 0 0}
-.chip{flex-shrink:0;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:6px 11px;font-size:12px;cursor:pointer}
+.btn.huge{padding:24px;font-size:20px;border-radius:24px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.btn.huge svg{width:40px;height:40px}
+.link{background:none;border:0;color:var(--accent);cursor:pointer;padding:6px;font-size:13.5px;width:100%;text-align:center}
+.chip{flex-shrink:0;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:5px 11px;font-size:12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
 .chip.sel{background:var(--ink);color:var(--phone);border-color:var(--ink)}
-/* lectura */
-.read{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
-.read b{font-size:22px}
-.check{width:34px;height:34px;border-radius:50%;background:var(--green-bg);color:var(--green);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-weight:800}
-.check.bad{background:var(--yellow-bg);color:var(--yellow)}
-/* categorías */
-.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.cat{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 4px 10px;text-align:center;cursor:pointer;font-size:14px;font-weight:600}
-.cat svg{width:40px;height:40px;display:block;margin:0 auto 4px;color:var(--muted)}
-.cat.sel{border-color:var(--accent)} .cat.sel svg{color:var(--accent)}
-/* veredicto */
-.verdict{border-radius:28px;padding:34px 20px;text-align:center}
-.verdict.verde{background:var(--green-bg);color:var(--green)}
-.verdict.amarillo{background:var(--yellow-bg);color:var(--yellow)}
-.verdict.rojo{background:var(--red-bg);color:var(--red)}
-.verdict.gris{background:var(--line);color:var(--ink)}
-.verdict .big{font-size:42px;font-weight:900;letter-spacing:-.01em;line-height:1.05}
-.verdict .profit{font-size:24px;font-weight:700;margin-top:8px}
-.verdict p{margin:12px 0 0;color:var(--ink);font-size:16px}
-.verdict .who{font-size:15px;color:var(--ink);margin-top:14px;font-weight:600}
-.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.scen div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
-.scen b{display:block;font-size:16px}
-.bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin:10px 0 6px}
-.bar i{display:block;height:100%;border-radius:6px}
-.pill{font-size:12px;font-weight:700;padding:3px 9px;border-radius:10px;white-space:nowrap}
+.pill{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:10px;white-space:nowrap}
 .pill.verde{background:var(--green-bg);color:var(--green)} .pill.amarillo{background:var(--yellow-bg);color:var(--yellow)}
 .pill.rojo{background:var(--red-bg);color:var(--red)} .pill.gris{background:var(--line);color:var(--muted)}
 .field{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);gap:10px}
 .field:last-child{border-bottom:0}
-.field input,.field select{width:130px;text-align:right;border:0;background:transparent;color:var(--ink);font:inherit;font-weight:600;padding:4px}
-.field input:focus{outline:2px solid var(--accent);border-radius:6px}
+.field input,.field select{width:145px;text-align:right;border:0;background:transparent;color:var(--ink);font:inherit;font-weight:600;padding:4px}
+.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.photo-slot{background:var(--card);border:2px dashed var(--line);border-radius:16px;padding:10px;text-align:center;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:132px;position:relative;overflow:hidden}
+.photo-slot.filled{border-style:solid;border-color:var(--accent);padding:4px}
+.photo-slot img{width:100%;height:118px;object-fit:cover;border-radius:12px;display:block}
+.photo-slot input[type="file"]{display:none}
+.thumbs-row{display:flex;gap:8px;margin-bottom:8px}
+.real-thumb{width:76px;height:76px;border-radius:12px;object-fit:cover;border:1px solid var(--line);cursor:zoom-us;background:var(--cam)}
 .mini{display:flex;gap:8px;align-items:center}
-.thumb{width:54px;height:54px;border-radius:10px;background:var(--cam);display:flex;align-items:center;justify-content:center;color:#cfd6e4;flex-shrink:0;font:9px/1.2 ui-monospace,Menlo,monospace;overflow:hidden}
-.thumb svg{width:34px;height:34px}
-.thumb.tagthumb{background:#fdfcf7;color:#111;padding:4px;text-align:left;align-items:flex-start;justify-content:flex-start}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:8px} .two .btn{margin-top:0;padding:13px;font-size:16px}
+.thumb{width:50px;height:50px;border-radius:10px;background:var(--cam);display:flex;align-items:center;justify-content:center;color:#cfd6e4;flex-shrink:0;overflow:hidden}
+.thumb svg{width:30px;height:30px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px} .two .btn{margin-top:0;padding:12px;font-size:15px}
 .btn.green{background:var(--green);color:var(--phone)} .btn.red{background:var(--red);color:var(--phone)}
-/* telegram */
-.dc{background:#313338;color:#dbdee1;border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:12px;font-size:14px}
-.dc .chan{color:#949ba4;font-weight:600;font-size:13px;border-bottom:1px solid #3f4147;padding-bottom:8px}
+.band-box{background:var(--phone);border-radius:12px;padding:10px 12px;margin:10px 0;border:1px solid var(--line)}
+.band-metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.band-metrics div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 9px}
+.ref-links{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;border-radius:6px}
+.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.scen div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px;text-align:center}
+.scen b{display:block;font-size:15px}
+.banner{border-radius:12px;padding:8px 12px;font-size:12.5px;margin-bottom:8px;background:var(--yellow-bg);color:var(--yellow)}
+.banner.ok{background:var(--green-bg);color:var(--green)}
+.cand-card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px;cursor:pointer;text-align:left;width:100%}
+.cand-card.sel{border-color:var(--accent);background:var(--phone)}
+.ocr-box{background:var(--phone);border:1px solid var(--line);border-radius:12px;padding:8px 10px;font:11.5px/1.4 ui-monospace,Menlo,monospace;white-space:pre-wrap;margin-top:6px}
+/* asistente 3 pasos compradora + camara en vivo */
+.stepper{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
+.step-dot{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 4px;text-align:center;font-size:11.5px;font-weight:600;color:var(--muted)}
+.step-dot.on{border-color:var(--accent);color:var(--accent);background:var(--phone)}
+.step-dot.done{border-color:var(--green);color:var(--green)}
+.step-thumb-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px;margin-bottom:10px}
+.step-thumb-bar img{width:42px;height:42px;border-radius:8px;object-fit:cover}
+.cam-box{position:relative;width:100%;height:340px;background:#0d1016;border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.cam-box video{width:100%;height:100%;object-fit:cover;display:block}
+.cam-guide{position:absolute;inset:0;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.cam-frame{border:2.5px dashed rgba(255,255,255,.88);border-radius:16px;box-shadow:0 0 0 9999px rgba(0,0,0,.28)}
+.cam-frame.tag-guide{width:62%;height:74%}
+.cam-frame.garment-guide{width:82%;height:72%}
+.cam-hint{position:absolute;bottom:12px;left:12px;right:12px;text-align:center;color:#fff;font-size:12.5px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.9)}
+.shutter-wrap{display:flex;flex-direction:column;align-items:center;margin-top:12px;gap:6px}
+.shutter-btn{width:70px;height:70px;border-radius:50%;border:4px solid var(--accent);background:var(--card);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.shutter-btn::after{content:"";width:52px;height:52px;border-radius:50%;background:var(--accent);display:block}
+.shutter-btn:active::after{transform:scale(.92)}
+.cam-fallback{padding:20px;text-align:center;color:#e5e7eb;display:flex;flex-direction:column;align-items:center;gap:10px}
+.sub-links{display:flex;justify-content:center;gap:18px;margin-top:8px;flex-wrap:wrap}
+.link-inline{background:none;border:0;color:var(--accent);cursor:pointer;font-size:13px;font-weight:600;padding:4px 6px;text-decoration:underline;text-underline-offset:3px}
+.verdict-hero{border-radius:20px;padding:18px 16px;text-align:center;margin-bottom:12px;border:2px solid transparent}
+.verdict-hero.verde{background:var(--green-bg);color:var(--green);border-color:var(--green)}
+.verdict-hero.amarillo{background:var(--yellow-bg);color:var(--yellow);border-color:var(--yellow)}
+.verdict-hero.rojo{background:var(--red-bg);color:var(--red);border-color:var(--red)}
+.verdict-hero.gris{background:var(--line);color:var(--ink)}
+.verdict-hero b{display:block;font-size:24px;letter-spacing:-.02em;margin-bottom:4px}
+.verdict-hero span{font-size:13.5px;font-weight:500}
+.result-model{font-size:19px;font-weight:800;line-height:1.25;margin-top:2px}
+.price-row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.price-row:last-child{border-bottom:0}
+.price-big{font-size:22px;font-weight:800}
+.analyzing-card{text-align:center;padding:28px 16px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.spinner{width:36px;height:36px;border:3.5px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* modal foto */
+.modal{position:absolute;inset:0;background:rgba(0,0,0,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal img{max-width:100%;max-height:76%;border-radius:12px;object-fit:contain}
+.modal .actions{display:flex;gap:8px;margin-top:12px}
+/* discord */
+.dc{background:#313338;color:#dbdee1;border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:12px;font-size:13px}
+.dc .chan{color:#949ba4;font-weight:600;font-size:12.5px;border-bottom:1px solid #3f4147;padding-bottom:8px}
 .dc .who{display:flex;gap:8px;align-items:baseline} .dc .who b{color:#f2f3f5} .dc .who span{color:#949ba4;font-size:11px}
 .dc .bot{background:#5865f2;color:#fff;font-size:10px;font-weight:700;padding:1px 4px;border-radius:3px}
-.embed{background:#2b2d31;border-left:4px solid;border-radius:4px;padding:8px 12px;margin-top:4px}
-.embed .t{color:#00a8fc;font-weight:700;margin-bottom:6px}
-.embed .g{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}
-.embed .g div span{display:block;color:#f2f3f5;font-weight:700;font-size:12px}
-.embed .full{grid-column:1/-1}
+.embed{background:#2b2d31;border-left:4px solid;border-radius:6px;padding:10px 12px;margin-top:4px}
+.embed .t{color:#00a8fc;font-weight:700;margin-bottom:6px;font-size:13.5px}
+.embed .t a{color:inherit;text-decoration:none}
+.embed .t a:hover{text-decoration:underline}
+.embed .g{display:grid;grid-template-columns:1fr;gap:6px}
+.embed .g div span{display:block;color:#f2f3f5;font-weight:700;font-size:11.5px}
+.embed .shot{margin-top:8px;border-radius:8px;background:#1e1f22;padding:8px;display:flex;align-items:center;gap:10px;color:#cbd5e1;border:1px solid #3f4147}
+.embed .shot img{width:64px;height:64px;border-radius:6px;object-fit:cover;background:#fff;flex-shrink:0}
+.embed .shot a{color:#00a8fc;text-decoration:none;font-weight:600;font-size:12px}
 .embed .foot{color:#949ba4;font-size:11px;margin-top:8px}
-.dc .dim{opacity:.45}
+.dc .dim{opacity:.55}
 /* tabs */
 .tabs{display:flex;border-top:1px solid var(--line);background:var(--card);padding:8px 0 22px;flex-shrink:0}
 .tabs button{flex:1;background:none;border:0;color:var(--muted);font-size:11px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative}
 .tabs button.on{color:var(--accent)}
-.tabs svg{width:24px;height:24px}
+.tabs svg{width:23px;height:23px}
 .badge{position:absolute;top:-4px;left:calc(50% + 6px);background:var(--red);color:#fff;border-radius:9px;font-size:11px;padding:0 6px;font-weight:700}
-/* lateral */
-.note{max-width:330px;font-size:14px;color:var(--muted)}
+.note{max-width:360px;font-size:14px;color:var(--muted)}
 .note h3{color:var(--ink);margin:0 0 8px;font-size:18px}
 .note li{margin-bottom:6px}
-.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px;margin:12px 0 16px}
-.seg button{flex:1;border:0;background:none;padding:9px;border-radius:9px;cursor:pointer;font-weight:600;color:var(--muted)}
+.seg{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;margin:12px 0 14px;gap:4px}
+.seg button{border:0;background:none;padding:9px 10px;border-radius:9px;cursor:pointer;font-weight:600;color:var(--muted);text-align:left}
 .seg button.on{background:var(--accent);color:var(--accent-ink)}
 code{font-size:12px}
 @media (max-width:760px){
@@ -128,90 +151,89 @@ code{font-size:12px}
 </head>
 <body>
 <div class="phone">
-  <div class="status"><span>9:41</span><button class="net" id="net" title="Toca para simular señal">Sin señal</button></div>
+  <div class="status"><span>9:41</span><button class="net" id="net" title="Estado de conexión">Modo Local</button></div>
   <main id="screen"></main>
   <nav class="tabs" id="tabs"></nav>
+  <div id="modalMount"></div>
 </div>
 
 <aside class="note">
-  <h3>Vista previa de la app</h3>
-  <p style="margin:0 0 4px"><b style="color:var(--ink)">Dos negocios, un mismo casillero:</b></p>
+  <h3>Escáner 100% Ross · Anna, TX</h3>
+  <p style="margin:0 0 6px"><b style="color:var(--ink)">Dos canales independientes:</b></p>
   <ol style="margin:0 0 8px;padding-left:20px">
-    <li><b style="color:var(--ink)">Saldos en tienda</b>: la mamá escanea en Ross/Burlington.</li>
-    <li><b style="color:var(--ink)">Caza ofertas online</b>: el radar avisa cuando nike.com / adidas.com tienen descuento real; ustedes compran y lo mandan al casillero.</li>
+    <li><b style="color:var(--ink)">App Ross Dress for Less</b>: asistente guiado de 3 pasos con cámara en vivo (1. Etiqueta Ross → 2. Prenda/Zapato → 3. Veredicto claro para la compradora).</li>
+    <li><b style="color:var(--ink)">Bot Discord (Tenis Nike/Adidas/Jordan)</b>: scraper sano separado que solo publica tenis cerrados ≥ $50k COP libres con stock en talla comercial.</li>
   </ol>
   <div class="seg" id="role"></div>
   <p id="roleText"></p>
+  <div id="visionBadge" class="small muted"></div>
   <ul>
-    <li>Toca <b>Sin señal</b> (arriba a la derecha) para simular que vuelve el internet.</li>
-    <li>Los ejemplos debajo de la cámara cambian lo que "ve" la cámara.</li>
-    <li>Precios de Colombia y porcentajes son <b>estimados</b>. Arancel e IVA deben confirmarse con un agente aduanero.</li>
+    <li>La compradora solo ve <b>modelo detectado</b>, <b>precios de etiqueta</b> y <b>COMPRAR / PENSARLO / NO COMPRAR</b>.</li>
+    <li>En <b>Aprobación</b> los 2 admins ven las 2 fotos ampliables, candidatos IA, OCR, códigos y botones 1-clic a <b>Google Shopping CO</b>, <b>MercadoLibre CO</b> y <b>Google Lens</b>.</li>
   </ul>
-  <p class="small">Mismas fórmulas que <code>ios/RopaCore</code> y <code>backend/app/engine.py</code>; catálogo de <code>fixtures/catalogo_co.json</code>.</p>
 </aside>
 
 <script>
-// ================= Motor (espejo de RopaCore) =================
-const DEFAULT_CFG = {salesTax:.07, perLb:6, volDiv:166, insurance:.02, fxBuffer:.015, exento:false, duty:.15, vat:.19,
-  platform:.12, gateway:.035, withholding:.015, reserve:.03, nationalShip:12000, consF:.9, optF:1.1, consExtra:.03,
-  greenMin:.20, yellowMin:.15, minComp:3, limit:200, warnRatio:.8, trm:3462,
-  onlineTax:.07, onlineShip:7, freeShipFrom:50};
+const IS_HTTP = window.location.protocol.startsWith("http");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[m]));
+
+const DEFAULT_CFG = {
+  salesTax:.0825, perLb:6, volDiv:166, insurance:.02, fxBuffer:.015,
+  exento:true, duty:.15, vat:.19,
+  packaging:5000, sellerPct:.05, sellerFixed:0, nationalShip:12000,
+  useMarketplace:false, platform:.12, gateway:.035, withholding:.015, reserve:.03,
+  defaultDiscCO:.20, minProfitCop:50000, minDiscountUS:.20,
+  consF:.9, optF:1.1, consExtra:.03,
+  greenMin:.20, yellowMin:.15, minComp:3, limit:200, warnRatio:.8, trm:3950,
+  onlineTax:.0825, onlineShip:7, freeShipFrom:50
+};
 let cfg = {...DEFAULT_CFG};
 
 function billable(it){ return it.dims ? Math.max(it.weight, it.dims[0]*it.dims[1]*it.dims[2]/cfg.volDiv) : it.weight; }
 function breakdown(it){
-  const ship=billable(it)*cfg.perLb, ins=it.price*cfg.insurance, cif=it.price+ship+ins; // + envío EE. UU. abajo
-  const us=it.usShip||0, cif2=cif+us;
-  const duty=cfg.exento?0:cif2*cfg.duty, vat=cfg.exento?0:(cif2+duty)*cfg.vat, tax=it.price*(it.taxRate??cfg.salesTax);
-  return {"Precio":it.price, "Sales tax":tax, "Envío tienda → casillero":us, "Envío casillero → Colombia":ship, "Seguro":ins, "Arancel":duty, "IVA":vat, total:it.price+tax+us+ship+ins+duty+vat};
+  const tax=it.price*(it.taxRate??cfg.salesTax), us=it.usShip||0;
+  const annaTX=it.price+tax+us;
+  const ship=billable(it)*cfg.perLb, ins=it.price*cfg.insurance, cif=it.price+us+ship+ins;
+  const duty=cfg.exento?0:cif*cfg.duty, vat=cfg.exento?0:(cif+duty)*cfg.vat;
+  const colImport=ship+ins+duty+vat;
+  return {precio:it.price, tax, us, annaTX, ship, ins, duty, vat, colImport, total:annaTX+colImport};
 }
+function sellerComm(sale){ return cfg.sellerFixed>0 ? cfg.sellerFixed : sale*cfg.sellerPct; }
+function mktRate(){ return cfg.useMarketplace ? (cfg.platform+cfg.gateway+cfg.withholding+cfg.reserve) : 0; }
 function scenario(name, sale, cost, extra=0){
-  const fees=cfg.platform+cfg.gateway+cfg.withholding+cfg.reserve+extra, net=sale*(1-fees)-cfg.nationalShip, profit=net-cost;
-  return {name, sale, net, profit, margin: cost>0?profit/cost:0};
+  const comm=sellerComm(sale), net=sale - comm - sale*(mktRate()+extra) - cfg.nationalShip, profit=net-cost;
+  return {name, sale:Math.round(sale), comm:Math.round(comm), net:Math.round(net), profit:Math.round(profit), margin: cost>0?profit/cost:0};
 }
 function evaluate(it){
-  const b=breakdown(it), trm=cfg.trm*(1+cfg.fxBuffer), cost=b.total*trm;
-  const s=[scenario("Si baja",it.sale*cfg.consF,cost,cfg.consExtra), scenario("Normal",it.sale,cost), scenario("Si sube",it.sale*cfg.optF,cost)];
+  const b=breakdown(it), trm=cfg.trm*(1+cfg.fxBuffer), cost=Math.round(b.total*trm + cfg.packaging);
+  const annaTXCop=Math.round(b.annaTX*trm);
+  const disc=it.discCO ?? cfg.defaultDiscCO;
+  const sale = it.sale && it.sale>0 ? it.sale : Math.round(it.officialCO*(1-disc));
+  const s=[scenario("Si baja",sale*cfg.consF,cost,cfg.consExtra), scenario("Normal",sale,cost), scenario("Si sube",sale*cfg.optF,cost)];
   let v=s[1].margin>=cfg.greenMin?"COMPRAR":s[1].margin>=cfg.yellowMin?"PENSARLO":"NO COMPRAR";
-  let why = s[1].profit>=0 ? "Se vende bien en Colombia." : "El envío y los impuestos se comen la ganancia.";
-  if(v==="COMPRAR" && s[0].profit<0){ v="PENSARLO"; why="Si se vende un poco más barato, se pierde."; }
-  if(v==="PENSARLO" && s[1].profit>=0) why="La ganancia es poca. El equipo decide.";
-  return {b, trm, cost, s, verdict:v, color:{"COMPRAR":"verde","PENSARLO":"amarillo","NO COMPRAR":"rojo"}[v], why};
+  return {b, trm, cost, annaTXCop, sale, officialCO:it.officialCO||sale, discCO:1-(sale/(it.officialCO||sale)), s, verdict:v, color:{"COMPRAR":"verde","PENSARLO":"amarillo","NO COMPRAR":"rojo"}[v]};
+}
+function priceBand(it){
+  const b=breakdown(it), trm=cfg.trm*(1+cfg.fxBuffer), cost=Math.round(b.total*trm + cfg.packaging);
+  const varRate=(cfg.sellerFixed>0?0:cfg.sellerPct)+mktRate(), denom=Math.max(0.05,1-varRate);
+  const baseFixed=cost+cfg.nationalShip+(cfg.sellerFixed>0?cfg.sellerFixed:0);
+  const breakEven=Math.round(baseFixed/denom);
+  const minViable=Math.round((baseFixed + cost*cfg.greenMin)/denom);
+  const official=it.officialCO||minViable;
+  return {cost, breakEven, minViable, official};
 }
 
-// ================= Catálogo Colombia (copia de fixtures/catalogo_co.json) =================
 const CAT = {
   categorias:{camiseta:{peso_lb:.4},polo:{peso_lb:.5},sudadera:{peso_lb:1.2},chaqueta:{peso_lb:2},pantaloneta:{peso_lb:.4},pantalon:{peso_lb:.9},jean:{peso_lb:1.5},tenis:{peso_lb:2,caja_in:[14,10,5]}},
-  precios:{"Nike":{tenis:499900,camiseta:129900,sudadera:289900,pantaloneta:149900,chaqueta:399900,pantalon:229900},
-    "Jordan":{tenis:699900,camiseta:159900,sudadera:349900},
-    "Adidas":{tenis:459900,camiseta:119900,sudadera:269900,pantaloneta:139900,chaqueta:359900,pantalon:219900},
-    "Puma":{tenis:349900,camiseta:99900,sudadera:219900},"New Balance":{tenis:449900},
-    "Under Armour":{camiseta:129900,sudadera:259900,pantaloneta:129900},
+  precios:{"Nike":{tenis:549900,camiseta:139900,sudadera:299900,pantaloneta:149900,chaqueta:419900,pantalon:239900},
+    "Jordan":{tenis:749900,camiseta:169900,sudadera:369900},
+    "Adidas":{tenis:499900,camiseta:129900,sudadera:279900,pantaloneta:139900,chaqueta:369900,pantalon:229900},
     "Calvin Klein":{jean:299900,camiseta:149900,polo:199900,sudadera:279900},
     "Tommy Hilfiger":{polo:179900,camiseta:149900,jean:299900,chaqueta:449900},
-    "Ralph Lauren":{polo:299900,camiseta:179900},"Levi's":{jean:249900,camiseta:99900},
-    "Columbia":{chaqueta:459900},"Guess":{camiseta:149900,jean:279900},
-    "Fear of God Essentials":{sudadera:449900,camiseta:229900,pantalon:389900,pantaloneta:249900}},
-  alias:{"FEAR OF GOD":"Fear of God Essentials","LEVIS":"Levi's"},
-  n:3
+    "Fear of God Essentials":{sudadera:449900,camiseta:229900,pantalon:389900,pantaloneta:249900}}
 };
 const CAT_NAMES={camiseta:"Camiseta",polo:"Polo",jean:"Jean",sudadera:"Buzo",chaqueta:"Chaqueta",tenis:"Tenis",pantaloneta:"Pantaloneta",pantalon:"Pantalón"};
 
-// ================= Lector de etiqueta (espejo simplificado de TagParser) =================
-function parseTag(lines){
-  let prices=[],compare=[],size=null,brand=null;
-  for(const line of lines){
-    const U=line.toUpperCase(), found=[...line.matchAll(/\$\s?(\d{1,4}(?:[.,]\d{2})?)(?![\d?.,])/g)].map(m=>parseFloat(m[1].replace(",",".")));
-    (U.includes("COMPARE")?compare:prices).push(...found);
-    const sm=U.match(/(?:SIZE|SZ|TALLA)[:\s]*([A-Z0-9./]+)/)||U.match(/\b(\d{2}X\d{2})\b/); if(!size&&sm) size=sm[1];
-    if(!brand) brand=Object.keys(CAT.precios).find(b=>U.includes(b.toUpperCase()))
-      ||Object.entries(CAT.alias).find(([a])=>U.includes(a))?.[1]||null;
-  }
-  if(!compare.length&&prices.length>=2){ compare=[Math.max(...prices)]; prices=[Math.min(...prices)]; }
-  return {price:prices.length?Math.min(...prices):null, compareAt:compare.length?Math.max(...compare):null, size, brand};
-}
-
-// ================= Íconos =================
 const ICON={
   camiseta:'<path d="M8 3l-5 3 2 4 2-1v12h10V9l2 1 2-4-5-3c0 1.7-1.3 3-4 3S8 4.7 8 3z"/>',
   polo:'<path d="M8 3l-5 3 2 4 2-1v12h10V9l2 1 2-4-5-3-2 2v4M8 3l2 2v4"/>',
@@ -226,352 +248,1205 @@ const ICON={
 };
 const svg=(k,extra="")=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" ${extra}>${ICON[k]||ICON.otro}</svg>`;
 
-// ================= Ejemplos (lo que "ve" la cámara) =================
-const SAMPLES=[
-  {label:"Jean CK", store:"Ross", lines:["ROSS","CALVIN KLEIN","MENS JEAN","SIZE 32X30","COMPARE AT $69.50","$19.99"], guess:"jean"},
-  {label:"Polo Tommy", store:"Ross", lines:["ROSS","TOMMY HILFIGER","POLO","SIZE M","COMPARE AT $46.50","$15.49"], guess:"polo"},
-  {label:"Camiseta Nike", store:"Burlington", lines:["BURLINGTON","NIKE","DRI-FIT TEE","SIZE L","$30.00","$12.99"], guess:"camiseta"},
-  {label:"Tenis Adidas", store:"Burlington", lines:["BURLINGTON","ADIDAS","RUNNING","SIZE 9.5","COMPARE AT $90.00","$39.99"], guess:"tenis"},
-  {label:"Etiqueta borrosa", store:"Ross", lines:["ROSS","N?KE","S1ZE ?","$1?.?9"], guess:"camiseta", blur:true},
-  {label:"Essentials", store:"Burlington", lines:["BURLINGTON","FEAR OF GOD","ESSENTIALS HOODIE","SIZE M","COMPARE AT $90.00","$29.99"], guess:"sudadera"},
-  {label:"Marca rara", store:"Marshalls", lines:["MARSHALLS","OLD MILL CO.","HOODIE","SIZE XL","COMPARE AT $40.00","$9.99"], guess:"sudadera"},
+const ROSS_SAMPLES=[
+  {label:"Tenis Nike (Rebaja roja)", lines:["ROSS DRESS FOR LESS","D1052 C412","COMPARE AT $115.00","$49.99","REDUCED $34.99","400258143902","NIKE AIR MAX PLUS","CW2288-111"], barcode:"400258143902"},
+  {label:"Jean Calvin Klein", lines:["ROSS DRESS FOR LESS","CALVIN KLEIN","MENS JEAN","SIZE 32X30","COMPARE AT $69.50","$19.99","400991122334"], barcode:"400991122334"},
+  {label:"Buzo Essentials", lines:["ROSS DRESS FOR LESS","FEAR OF GOD ESSENTIALS","HOODIE","SIZE M","COMPARE AT $90.00","$29.99","400112233445"], barcode:"400112233445"},
 ];
 
-// ================= Estado =================
-const store={get(k,d){try{const v=localStorage.getItem("oc3."+k);return v?JSON.parse(v):d}catch(e){return d}},
-             set(k,v){try{localStorage.setItem("oc3."+k,JSON.stringify(v))}catch(e){}}};
-let S={role:"mama", tab:"inicio", flow:null, sample:0, online:false,
-       pkg:store.get("pkg",[]), queue:store.get("queue",[]), editing:false};
+const store={get(k,d){try{const v=localStorage.getItem("oc5."+k);return v?JSON.parse(v):d}catch(e){return d}},
+             set(k,v){try{localStorage.setItem("oc5."+k,JSON.stringify(v))}catch(e){}}};
+
+function emptyDraft(){
+  return {
+    step:1,
+    tagImg:null, garmentImg:null, tagUrl:null, garmentUrl:null,
+    barcode:"", ocrText:"", analyzing:false, analyzed:false,
+    ross_price_usd:"", compare_at_usd:"", is_clearance:false,
+    ross_internal_code:"", manufacturer_upc:"", style_code:"",
+    brand:"Nike", exact_model:"", category:"tenis", size:"",
+    official_co:"", links:null, analysis_mode:"manual_ross",
+    evaluation:null, verdict:null, sent:false, sentScanId:null, sending:false,
+    editingPrice:false, priceFixInput:"",
+    candidates:[], selectedCand:0, citations:[], ocrDetected:{tag:[], garment:[]},
+    needsModelConfirmation:false, visionError:null
+  };
+}
+
+let S={
+  role:"mama", tab:"inicio", draft:emptyDraft(), online:IS_HTTP, apiConnected:false,
+  visionStatus:{gemini_configured:false, model:"gemini-4-hydrogen", local_ocr_available:false},
+  discordStatus:{discord_configured:false, bot_username:"Caza Ofertas Tenis", alerts_sent_count:0, recent_alerts:[]},
+  botUsername:"Caza Ofertas Tenis", botMaxAlerts:15, botBrands:["Nike","Jordan","Adidas"],
+  botMenSizes:["8.5","9"], botWomenSizes:["6.5","7"], botAdultsOnly:true, botRequireStock:true,
+  radarRunning:false, lastRunReport:null,
+  notice:null, modalPhoto:null,
+  camStream:null, camError:null, camStarting:false,
+  pkg:store.get("pkg",[]),
+  queue:store.get("queue",[]),
+  apiScans:[], apiPkg:null, apiRadar:null, radarLive:false, addingOnline:false
+};
 const save=()=>{store.set("pkg",S.pkg);store.set("queue",S.queue);};
 
-const usd=n=>"US$"+n.toFixed(2);
-const cop=n=>"$"+Math.round(n).toLocaleString("es-CO");
-const pct=n=>Math.round(n*100)+"%";
-// Pedidos de ambos negocios. Los "abiertos" (comprado / en casillero) forman el próximo paquete.
+const usd=n=>"US$"+Number(n||0).toFixed(2);
+const cop=n=>"$"+Math.round(Number(n||0)).toLocaleString("es-CO");
+const pct=n=>Math.round(Number(n||0)*100)+"%";
 const STATUS=["comprado","en_casillero","enviado","en_colombia","vendido"];
-const STATUS_NAME={comprado:"Comprado",en_casillero:"En casillero",enviado:"En camino",en_colombia:"En Colombia",vendido:"Vendido"};
-const openOrders=()=>S.pkg.filter(x=>x.status==="comprado"||x.status==="en_casillero");
-const pkgTotal=()=>openOrders().reduce((a,x)=>a+x.price,0);
-function addOrder(o){ S.pkg.push({id:Date.now()+Math.random(), status:"comprado", ...o}); save(); }
+const STATUS_NAME={comprado:"Comprado",en_casillero:"En Anna, TX",enviado:"En camino CO",en_colombia:"En Colombia",vendido:"Vendido"};
 
-// ================= Flujo de la mamá =================
-function startScan(){ S.flow={step:"tag"}; S.editing=false; S.tab="escanear"; }
-function shootTag(){
-  const s=SAMPLES[S.sample], r=parseTag(s.lines);
-  S.flow={step:"tagread", sample:S.sample, store:s.store, lines:s.lines, blur:!!s.blur, ...r, category:null};
+async function api(method, path, body){
+  const opts={method, headers:{}};
+  if(body!==undefined){ opts.headers["Content-Type"]="application/json"; opts.body=JSON.stringify(body); }
+  const r=await fetch(path, opts);
+  const data=await r.json().catch(()=>({}));
+  if(!r.ok) throw new Error(data.detail || `Error HTTP ${r.status}`);
+  return data;
 }
-function shootGarment(){ S.flow.step="category"; S.flow.category=SAMPLES[S.flow.sample].guess; S.flow.guessed=true; }
-function decide(){
-  const f=S.flow, ref=f.brand&&CAT.precios[f.brand]?.[f.category];
-  if(!ref){ f.step="result"; f.result=null; return; }
-  const c=CAT.categorias[f.category];
-  f.item={price:f.price, weight:c.peso_lb, dims:c.caja_in||null, sale:ref, comparables:CAT.n};
-  f.result=evaluate(f.item); f.step="result";
+
+async function syncAll(){
+  if(!IS_HTTP){ S.apiConnected=false; render(); return; }
+  try{
+    const [rc, scansRes, pkgRes, radarRes, visRes, discRes] = await Promise.all([
+      api("GET", "/config/radar"),
+      api("GET", "/scans"),
+      api("GET", "/packages/current"),
+      api("POST", "/radar/preview", {trm: cfg.trm, live: S.radarLive, live_market: S.radarLive}),
+      api("GET", "/config/vision-status"),
+      api("GET", "/config/discord-status")
+    ]);
+    cfg.salesTax = rc.bodega?.sales_tax_rate ?? cfg.salesTax;
+    cfg.onlineTax = cfg.salesTax;
+    cfg.perLb = rc.logistica?.shipping_per_lb_usd ?? cfg.perLb;
+    cfg.insurance = rc.logistica?.insurance_rate ?? cfg.insurance;
+    cfg.duty = rc.logistica?.duty_rate ?? cfg.duty;
+    cfg.vat = rc.logistica?.vat_rate ?? cfg.vat;
+    cfg.exento = (rc.logistica?.customs_mode === "exento");
+    cfg.packaging = rc.venta_colombia?.packaging_cost_cop ?? cfg.packaging;
+    cfg.sellerPct = rc.venta_colombia?.seller_commission_pct ?? cfg.sellerPct;
+    cfg.sellerFixed = rc.venta_colombia?.seller_commission_fixed_cop ?? cfg.sellerFixed;
+    cfg.nationalShip = rc.venta_colombia?.national_shipping_cop ?? cfg.nationalShip;
+    cfg.defaultDiscCO = rc.venta_colombia?.default_discount_under_official_co ?? cfg.defaultDiscCO;
+    cfg.minDiscountUS = rc.filtros?.min_discount_pct ?? cfg.minDiscountUS;
+    cfg.minProfitCop = rc.filtros?.min_profit_cop ?? cfg.minProfitCop;
+
+    S.botBrands = Array.isArray(rc.marcas) && rc.marcas.length ? rc.marcas : ["Nike","Jordan","Adidas"];
+    S.botMenSizes = Array.isArray(rc.filtros?.tallas_hombre_us) && rc.filtros.tallas_hombre_us.length ? rc.filtros.tallas_hombre_us : ["8.5","9"];
+    S.botWomenSizes = Array.isArray(rc.filtros?.tallas_mujer_us) && rc.filtros.tallas_mujer_us.length ? rc.filtros.tallas_mujer_us : ["6.5","7"];
+    S.botAdultsOnly = rc.filtros?.solo_adultos !== false;
+    S.botRequireStock = rc.filtros?.exigir_talla_en_stock !== false;
+    S.botUsername = rc.discord?.username || "Caza Ofertas Tenis";
+    S.botMaxAlerts = rc.discord?.max_alertas_por_corrida ?? 15;
+
+    S.apiScans = scansRes.scans || [];
+    S.apiPkg = pkgRes;
+    S.apiRadar = radarRes;
+    S.visionStatus = visRes;
+    S.discordStatus = discRes;
+    S.apiConnected = true;
+    S.online = true;
+  }catch(e){
+    S.apiConnected = false;
+    S.notice = {ok:false, text:`Modo local: ${e.message}`};
+  }
+  render();
 }
-function sendToTeam(){
-  const f=S.flow;
-  S.queue.unshift({id:Date.now(), sample:f.sample, brand:f.brand||"Sin marca", category:f.category, size:f.size, price:f.price,
-    store:f.store, profit:f.result?.s[1].profit??null, margin:f.result?.s[1].margin??null, answer:null});
-  save(); f.sent=true;
+
+function compressImageFile(file){
+  return new Promise((resolve, reject)=>{
+    const reader = new FileReader();
+    reader.onerror = ()=>reject(new Error("No se pudo leer la imagen."));
+    reader.onload = ()=>{
+      const img = new Image();
+      img.onerror = ()=>reject(new Error("Archivo de imagen inválido."));
+      img.onload = ()=>{
+        const maxSide = 1280;
+        let w = img.width, h = img.height;
+        if(w > maxSide || h > maxSide){
+          if(w >= h){ h = Math.round(h * maxSide / w); w = maxSide; }
+          else { w = Math.round(w * maxSide / h); h = maxSide; }
+        }
+        const canvas = document.createElement("canvas");
+        canvas.width = w; canvas.height = h;
+        canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+        resolve(canvas.toDataURL("image/jpeg", 0.80));
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
 }
-function bought(){
-  const f=S.flow;
-  addOrder({source:"tienda", brand:f.brand||"Sin marca", category:f.category, size:f.size, store:f.store, price:f.price,
-    profit:f.result?f.result.s[1].profit:0});
-  S.flow=null; S.tab="inicio";
+
+async function detectBarcodeFromDataUrl(dataUrl){
+  if(!("BarcodeDetector" in window)) return null;
+  try{
+    const detector = new BarcodeDetector({formats:["upc_a","upc_e","ean_13","ean_8","code_128"]});
+    const img = new Image();
+    img.src = dataUrl;
+    await img.decode();
+    const res = await detector.detect(img);
+    return res.length ? res[0].rawValue : null;
+  }catch(_){ return null; }
 }
-function boughtFromReview(id){
+
+function needsLiveCamera(){
+  return S.role==="mama" && S.tab==="escanear" && (S.draft.step===1 || S.draft.step===2);
+}
+
+function stopCamera(){
+  if(S.camStream){
+    try{ S.camStream.getTracks().forEach(t=>t.stop()); }catch(_){}
+    S.camStream = null;
+  }
+  S.camStarting = false;
+}
+
+async function startCamera(){
+  if(S.camStream || S.camStarting || !needsLiveCamera()) return;
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){
+    S.camError = "Tu navegador no permite cámara en vivo. Puedes subir la foto desde galería / PC.";
+    render();
+    return;
+  }
+  S.camStarting = true;
+  S.camError = null;
+  try{
+    let stream = null;
+    try{
+      stream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: { ideal: "environment" }, width: { ideal: 1280 }, height: { ideal: 720 } },
+        audio: false
+      });
+    }catch(_){
+      stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+    }
+    if(!needsLiveCamera()){
+      stream.getTracks().forEach(t=>t.stop());
+      return;
+    }
+    S.camStream = stream;
+    S.camError = null;
+  }catch(e){
+    S.camError = e.name==="NotAllowedError"
+      ? "Permiso de cámara bloqueado. Actívalo o sube la foto desde galería / PC."
+      : "No se detectó cámara activa. Sube la foto desde galería / PC.";
+  }finally{
+    S.camStarting = false;
+    render();
+  }
+}
+
+function attachCameraStream(){
+  const video = document.getElementById("camVideo");
+  if(!video) return;
+  if(S.camStream){
+    if(video.srcObject !== S.camStream) video.srcObject = S.camStream;
+    video.play().catch(()=>{});
+  }else if(!S.camError && !S.camStarting){
+    startCamera();
+  }
+}
+
+async function applyCapturedPhoto(kind, dataUrl){
+  const d = S.draft;
+  if(kind==="tag"){ d.tagImg = dataUrl; d.tagUrl = null; }
+  else { d.garmentImg = dataUrl; d.garmentUrl = null; }
+
+  d.analyzed = false;
+  d.sent = false;
+  d.sentScanId = null;
+  d.evaluation = null;
+  d.verdict = null;
+  d.editingPrice = false;
+  S.notice = null;
+
+  detectBarcodeFromDataUrl(dataUrl).then(code=>{
+    if(!code) return;
+    const clean = code.replace(/\D/g, "");
+    if(clean.length===12 && clean.startsWith("400")) d.ross_internal_code = clean;
+    else { d.barcode = code; d.manufacturer_upc = code; }
+  });
+
+  if(kind==="tag"){
+    d.step = 2;
+  }else{
+    d.step = 3;
+    stopCamera();
+  }
+  render();
+}
+
+async function captureCameraFrame(){
+  const video = document.getElementById("camVideo");
+  if(!video || !video.videoWidth || !video.videoHeight) return;
+  const maxSide = 1280;
+  let w = video.videoWidth, h = video.videoHeight;
+  if(w > maxSide || h > maxSide){
+    if(w >= h){ h = Math.round(h * maxSide / w); w = maxSide; }
+    else { w = Math.round(w * maxSide / h); h = maxSide; }
+  }
+  const canvas = document.createElement("canvas");
+  canvas.width = w; canvas.height = h;
+  canvas.getContext("2d").drawImage(video, 0, 0, w, h);
+  const dataUrl = canvas.toDataURL("image/jpeg", 0.80);
+  await applyCapturedPhoto(S.draft.step===1 ? "tag" : "garment", dataUrl);
+}
+
+async function handlePhotoSelected(kind, file){
+  if(!file) return;
+  try{
+    const dataUrl = await compressImageFile(file);
+    await applyCapturedPhoto(kind, dataUrl);
+  }catch(e){
+    S.notice = {ok:false, text:e.message};
+    render();
+  }
+}
+
+function computeDraftVerdict(d){
+  const price = parseFloat(d.ross_price_usd);
+  if(!price || price<=0){
+    d.evaluation = null;
+    d.verdict = null;
+    d.editingPrice = true;
+    return null;
+  }
+  const catName = d.category || "camiseta";
+  const spec = CAT.categorias[catName] || {peso_lb:1};
+  const officialCO = (d.official_co && Number(d.official_co)>0)
+    ? Number(d.official_co)
+    : (CAT.precios[d.brand]?.[catName] || null);
+  if(officialCO){
+    if(!d.official_co) d.official_co = officialCO;
+    const ev = evaluate({ price, weight:spec.peso_lb, dims:spec.caja_in||null, officialCO, discCO:cfg.defaultDiscCO });
+    d.evaluation = ev;
+    d.verdict = ev.verdict;
+  }else{
+    d.evaluation = null;
+    d.verdict = "PENSARLO";
+  }
+  return d.verdict;
+}
+
+async function analyzeDraft(){
+  const d = S.draft;
+  stopCamera();
+  d.step = 3;
+  d.analyzing = true;
+  d.sent = false;
+  d.sentScanId = null;
+  d.editingPrice = false;
+  S.notice = null;
+  render();
+  try{
+    if(S.apiConnected){
+      const ocrLines = d.ocrText ? d.ocrText.split("\n").map(x=>x.trim()).filter(Boolean) : [];
+      const res = await api("POST", "/scans/analyze", {
+        tag_image_b64: d.tagImg,
+        garment_image_b64: d.garmentImg,
+        ocr_lines: ocrLines,
+        barcode: d.barcode || d.ross_internal_code || null,
+        trm: cfg.trm,
+        live_market: true
+      });
+      const ext = res.extracted || {};
+      d.tagUrl = res.photo_urls?.foto_etiqueta_url || d.tagUrl;
+      d.garmentUrl = res.photo_urls?.foto_prenda_url || d.garmentUrl;
+      d.ross_price_usd = ext.ross_price_usd ?? "";
+      d.compare_at_usd = ext.compare_at_usd ?? "";
+      d.is_clearance = !!ext.is_clearance;
+      d.ross_internal_code = ext.ross_internal_code || d.ross_internal_code;
+      d.manufacturer_upc = ext.manufacturer_upc || "";
+      d.style_code = ext.style_code || d.style_code;
+      d.brand = ext.brand || d.brand;
+      d.exact_model = ext.exact_model || "";
+      d.category = ext.category || d.category;
+      d.size = ext.size || "";
+      d.analysis_mode = ext.analysis_mode || "ross_parser_fallback";
+      d.visionError = ext.vision_error || null;
+      d.needsModelConfirmation = !!ext.needs_model_confirmation;
+      d.candidates = res.candidates || [];
+      d.selectedCand = 0;
+      d.citations = res.citations || [];
+      d.ocrDetected = res.ocr_lines_detected || {tag:[], garment:[]};
+      d.links = res.reference_links || null;
+      d.official_co = res.market_reference?.official_price_cop || d.candidates?.[0]?.official_price_co_cop || "";
+      d.analyzed = true;
+      if(res.evaluation?.verdict){
+        d.evaluation = res.evaluation;
+        d.verdict = res.evaluation.verdict;
+      }else{
+        computeDraftVerdict(d);
+      }
+      if(!(parseFloat(d.ross_price_usd)>0)) d.editingPrice = true;
+    }else{
+      if(!d.ross_price_usd) d.ross_price_usd = 39.99;
+      if(!d.exact_model) d.exact_model = "Modelo pendiente";
+      d.analyzed = true;
+      computeDraftVerdict(d);
+    }
+
+    if((d.verdict==="COMPRAR" || d.verdict==="PENSARLO") && parseFloat(d.ross_price_usd)>0){
+      await submitRossScan({ auto: true });
+    }
+  }catch(e){
+    S.notice = {ok:false, text:e.message};
+  }finally{
+    d.analyzing = false;
+    render();
+  }
+}
+
+async function submitRossScan(opts={}){
+  const d = S.draft;
+  const price = parseFloat(d.ross_price_usd);
+  if(!price || price<=0){
+    if(!opts.auto){ S.notice={ok:false, text:"Ingresa primero el precio de la etiqueta Ross."}; render(); }
+    return;
+  }
+  d.sending = true;
+  try{
+    if(S.apiConnected){
+      const res = await api("POST", "/scans", {
+        tienda: "Ross",
+        marca: d.brand || null,
+        categoria: d.category || "camiseta",
+        modelo: d.exact_model || CAT_NAMES[d.category] || d.category,
+        talla: d.size || null,
+        upc: d.manufacturer_upc || null,
+        ross_sku: d.ross_internal_code || null,
+        style_code: d.style_code || null,
+        is_clearance: !!d.is_clearance,
+        precio_usd: price,
+        compare_at_usd: d.compare_at_usd ? parseFloat(d.compare_at_usd) : null,
+        trm: cfg.trm,
+        official_price_cop: d.official_co ? parseFloat(d.official_co) : null,
+        live_market: false,
+        foto_etiqueta_url: d.tagUrl,
+        foto_prenda_url: d.garmentUrl,
+        google_shopping_url: d.links?.google_shopping_url || null,
+        google_images_url: d.links?.google_images_url || null,
+        mercadolibre_url: d.links?.mercadolibre_url || null,
+        analysis_mode: d.analysis_mode,
+        candidates: d.candidates || [],
+        ocr_lines: d.ocrDetected || {tag:[], garment:[]}
+      });
+      d.sent = true;
+      d.sentScanId = res.scan?.id || null;
+      if(!opts.auto) await syncAll();
+      else {
+        const scansRes = await api("GET", "/scans");
+        S.apiScans = scansRes.scans || [];
+      }
+      return;
+    }
+    const localId = Date.now();
+    S.queue.unshift({
+      id:localId, tienda:"Ross", marca:d.brand||"Sin marca", categoria:d.category, modelo:d.exact_model,
+      talla:d.size, precio_usd:price, compare_at_usd:d.compare_at_usd||null, is_clearance:d.is_clearance,
+      ross_sku:d.ross_internal_code, upc:d.manufacturer_upc, style_code:d.style_code,
+      foto_etiqueta_url:d.tagImg, foto_prenda_url:d.garmentImg,
+      candidates:d.candidates||[], ocr_lines:d.ocrDetected||{tag:[], garment:[]},
+      officialCO:d.official_co?parseFloat(d.official_co):(CAT.precios[d.brand]?.[d.category]||null),
+      discCO:cfg.defaultDiscCO, answer:null
+    });
+    d.sent = true; d.sentScanId = localId; save();
+  }catch(e){
+    S.notice = {ok:false, text:e.message};
+  }finally{
+    d.sending = false;
+    if(!opts.auto) render();
+  }
+}
+
+async function applyPriceFix(){
+  const d = S.draft;
+  const newPrice = parseFloat(document.getElementById("priceFixInput")?.value);
+  if(!newPrice || newPrice<=0){
+    S.notice = {ok:false, text:"Escribe un precio válido en dólares (ej. 34.99)."};
+    render();
+    return;
+  }
+  d.ross_price_usd = newPrice;
+  d.editingPrice = false;
+  S.notice = null;
+  try{
+    if(d.sentScanId && S.apiConnected){
+      const res = await api("PATCH", `/scans/${d.sentScanId}/price`, { precio_usd: newPrice });
+      d.evaluation = res.evaluation || d.evaluation;
+      d.verdict = res.scan?.veredicto || d.verdict;
+      const scansRes = await api("GET", "/scans");
+      S.apiScans = scansRes.scans || [];
+    }else if(d.sentScanId && !S.apiConnected){
+      computeDraftVerdict(d);
+      const q = S.queue.find(x=>String(x.id)===String(d.sentScanId));
+      if(q){ q.precio_usd = newPrice; save(); }
+    }else{
+      computeDraftVerdict(d);
+      if((d.verdict==="COMPRAR" || d.verdict==="PENSARLO") && !d.sent){
+        await submitRossScan({ auto: true });
+      }
+    }
+  }catch(e){
+    S.notice = {ok:false, text:e.message};
+  }
+  render();
+}
+
+const openOrders=()=>S.apiConnected && S.apiPkg
+  ? (S.apiPkg.orders||[]).filter(x=>x.estado==="comprado"||x.estado==="en_casillero")
+  : S.pkg.filter(x=>x.status==="comprado"||x.status==="en_casillero");
+const pkgTotal=()=>S.apiConnected && S.apiPkg
+  ? S.apiPkg.package_status.total_usd
+  : openOrders().reduce((a,x)=>a+x.price,0);
+
+async function boughtFromReview(id){
+  if(S.apiConnected){
+    const s=S.apiScans.find(x=>String(x.id)===String(id));
+    if(!s) return;
+    await api("POST", "/orders", {
+      origen:"tienda", escaneo_id:s.id, tienda:"Ross", marca:s.marca||"Marca",
+      modelo:s.modelo||s.categoria, categoria:s.categoria||"camiseta", talla:s.talla||null,
+      sku:s.style_code||s.upc||null,
+      precio_usd:s.precio_usd, envio_eeuu_usd:0,
+      precio_oficial_co_cop:s.precio_oficial_co_cop, precio_venta_objetivo_cop:s.precio_venta_aprobado_cop, trm:cfg.trm
+    });
+    S.notice={ok:true, text:"Prenda de Ross agregada al paquete de Anna, TX."};
+    await syncAll(); return;
+  }
   const q=S.queue.find(x=>x.id==id); if(!q||q.bought) return;
-  addOrder({source:"tienda", brand:q.brand, category:q.category, size:q.size, store:q.store, price:q.price, profit:q.profit||0});
-  q.bought=true; save();
+  S.pkg.push({id:Date.now()+Math.random(), status:"comprado", source:"tienda", brand:q.marca, model:q.modelo, category:q.categoria, size:q.talla, store:"Ross", price:q.precio_usd, profit:q.approvedProfit||0});
+  q.bought=true; save(); render();
 }
 
-// ================= Pantallas =================
-function steps(n){ return `<div class="step">${[1,2,3].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div>`; }
-function tagHTML(s){ const pi=s.lines.findIndex(x=>/^\$/.test(x)); return `<div class="tag ${s.blur?"blur":""}">${s.lines.map((l,i)=>i===pi?`<b>${l}</b>`:l).join("<br>")}<div class="bars"></div></div>`; }
-function samplesHTML(){ return `<div class="samples"><span class="small muted" style="align-self:center;flex-shrink:0">Ejemplo:</span>${SAMPLES.map((x,i)=>`<button class="chip ${i===S.sample?"sel":""}" data-sample="${i}">${x.label}</button>`).join("")}</div>`; }
-
-// Precio máximo de etiqueta (US$) al que todavía sale COMPRAR.
-function maxBuy(b,k){
-  const c=CAT.categorias[k]; let lo=0,hi=300;
-  for(let i=0;i<30;i++){ const m=(lo+hi)/2;
-    evaluate({price:m,weight:c.peso_lb,dims:c.caja_in||null,sale:CAT.precios[b][k],comparables:CAT.n}).verdict==="COMPRAR"?lo=m:hi=m; }
-  return Math.floor(lo);
-}
-const SHORT={"Fear of God Essentials":"Essentials","Tommy Hilfiger":"Tommy","Ralph Lauren":"Polo Ralph Lauren"};
-function guide(){
-  return Object.keys(CAT.precios).map(b=>{
-    const items=Object.keys(CAT.precios[b]).map(k=>({k,max:maxBuy(b,k)})).filter(x=>x.max>=10).sort((a,z)=>z.max-a.max);
-    return {b,items,best:items[0]?.max||0};
-  }).filter(x=>x.items.length).sort((a,z)=>z.best-a.best);
-}
+function noticeHTML(){ return S.notice?`<div class="banner ${S.notice.ok?"ok":""}">${esc(S.notice.text)}</div>`:""; }
 
 const mama={
-  guia(){
-    const g=guide();
-    return `<h1>Qué buscar</h1>
-      <p class="muted" style="margin-top:-6px">Compra si la etiqueta dice <b>menos</b> de este precio. Igual toma las fotos: la app confirma.</p>
-      <div class="card" style="padding:6px 16px">${g.map(x=>`
-        <div class="row" style="align-items:flex-start;flex-direction:column;gap:6px">
-          <b style="font-size:18px">${SHORT[x.b]||x.b}</b>
-          <div style="display:flex;flex-wrap:wrap;gap:6px">${x.items.slice(0,3).map(i=>`
-            <span class="chip" style="cursor:default;display:inline-flex;align-items:center;gap:5px;font-size:14px">
-              <span style="width:18px;height:18px;display:inline-flex">${svg(i.k)}</span>${CAT_NAMES[i.k]} <b>hasta $${i.max}</b></span>`).join("")}</div>
-        </div>`).join("")}</div>
-      <h2>Consejos</h2>
-      <div class="card small">
-        <div class="row"><span>🧥 Chaquetas, buzos y jeans: lo que más deja.</span></div>
-        <div class="row"><span>👟 Tenis: solo si están muy baratos; la caja sube el envío.</span></div>
-        <div class="row"><span>👕 Camisetas sencillas: casi nunca valen la pena.</span></div>
-        <div class="row"><span>🏷️ Si la marca no está aquí, toma las fotos: el equipo decide.</span></div>
-      </div>
-      <p class="small muted">Precios en Colombia estimados; se actualizan cuando haya señal.</p>`;
-  },
   inicio(){
-    const t=pkgTotal(), answered=S.queue.filter(q=>q.answer).slice(0,3);
+    const t=pkgTotal();
+    const answered = S.apiConnected
+      ? S.apiScans.filter(s=>s.estado_aprobacion!=="pendiente").slice(0,4).map(s=>({
+          id:s.id, brand:s.marca||"Sin marca", model:s.modelo||s.categoria, price:s.precio_usd,
+          answer:s.veredicto, sale:s.precio_venta_aprobado_cop,
+          bought:(S.apiPkg?.orders||[]).some(o=>o.escaneo_id===s.id)
+        }))
+      : S.queue.filter(q=>q.answer).slice(0,4).map(q=>({
+          id:q.id, brand:q.marca, model:q.modelo||q.categoria, price:q.precio_usd,
+          answer:q.answer, sale:q.approvedSale, bought:q.bought
+        }));
+    const pendCount = S.apiConnected
+      ? S.apiScans.filter(s=>s.estado_aprobacion==="pendiente").length
+      : S.queue.filter(q=>!q.answer).length;
     return `
-      <h1>Hola 👋</h1>
-      <button class="btn huge" data-act="scan">${svg("camara")}Escanear prenda</button>
-      <p class="muted small" style="text-align:center;margin:10px 0 0">Una foto del precio y una de la prenda. Funciona sin internet.</p>
-      <button class="btn ghost" data-tab="guia">⭐ Qué marcas buscar</button>
-      ${answered.length?`<h2>El equipo respondió</h2><div class="card">${answered.map(q=>`
-        <div class="row"><span>${q.brand} · ${CAT_NAMES[q.category]||"Prenda"}<br><span class="small muted">${usd(q.price)} · ${q.store}</span></span>
-        <span style="text-align:right"><span class="pill ${q.answer==="COMPRAR"?"verde":"rojo"}">${q.answer}</span>
-        ${q.answer==="COMPRAR"?(q.bought?`<br><span class="small muted">✓ comprada</span>`:`<br><button class="chip" style="margin-top:4px" data-buyq="${q.id}">La compré</button>`):""}</span></div>`).join("")}</div>`:""}
-      ${S.queue.some(q=>!q.answer)?`<p class="small muted">⏳ ${S.queue.filter(q=>!q.answer).length} prenda(s) esperando respuesta del equipo${S.online?"":" (se envían al tener señal)"}.</p>`:""}
+      ${noticeHTML()}
+      <h1>Ross Dress for Less</h1>
+      <button class="btn huge" data-tab="escanear">${svg("camara")}Escanear prenda</button>
+      <p class="muted small" style="text-align:center;margin:8px 0 0">Toma foto a la etiqueta de Ross y a la prenda. Te decimos al instante si conviene comprar.</p>
+      ${answered.length?`<h2>Respuestas del equipo</h2><div class="card">${answered.map(q=>`
+        <div class="row"><span><b>${esc(q.brand)}</b> · ${esc(q.model)}<br><span class="small muted">${usd(q.price)} en Ross${q.sale?` · Venta CO ${cop(q.sale)}`:""}</span></span>
+        <span style="text-align:right"><span class="pill ${q.answer==="COMPRAR"?"verde":"rojo"}">${esc(q.answer)}</span>
+        ${q.answer==="COMPRAR"?(q.bought?`<br><span class="small muted">✓ en caja</span>`:`<br><button class="chip" style="margin-top:4px" data-buyq="${esc(q.id)}">La compré</button>`):""}</span></div>`).join("")}</div>`:""}
+      ${pendCount?`<p class="small muted">⏳ ${pendCount} prenda(s) esperando aprobación en equipo.</p>`:""}
       <div class="spacer"></div>
-      <h2>Paquete de hoy</h2>
+      <h2>Paquete Anna, TX → CO</h2>
       ${pkgCard(t)}`;
   },
   escanear(){
-    const f=S.flow||{step:"tag"};
-    if(f.step==="tag") return `
-      ${steps(1)}<h1 style="margin-bottom:10px">1. Foto del precio</h1>
-      <div class="cam"><div class="hint">Pon la etiqueta dentro del cuadro</div><div class="frame"></div>${tagHTML(SAMPLES[S.sample])}
-        <button class="shutter" data-act="shootTag" aria-label="Tomar foto"></button></div>
-      ${samplesHTML()}`;
-    if(f.step==="tagread"){
-      if(f.price==null) return `
-        ${steps(1)}<h1>No se ve el precio</h1>
-        <div class="read"><div class="check bad">!</div><div>Acércate un poco más y que no haya brillo.</div></div>
-        <div class="spacer"></div>
-        <button class="btn" data-act="retryTag">Tomar otra foto</button>
-        <h2>O escríbelo</h2>
-        <div class="card"><div class="field"><span>Precio en dólares</span><input type="number" step="0.01" placeholder="12.99" data-flow="price"></div>
-        <div class="field"><span>Marca</span><select data-flow="brand"><option value="">No sé</option>${Object.keys(CAT.precios).map(b=>`<option>${b}</option>`).join("")}</select></div></div>
-        <button class="btn ghost" data-act="manualOk">Seguir</button>`;
+    const d=S.draft;
+    const step=d.step||1;
+    const stepper=`<div class="stepper">
+      <div class="step-dot ${step===1?"on":(d.tagImg?"done":"")}">1. Etiqueta</div>
+      <div class="step-dot ${step===2?"on":(d.garmentImg?"done":"")}">2. Prenda</div>
+      <div class="step-dot ${step===3?"on":""}">3. Resultado</div>
+    </div>`;
+
+    if(step===1 || step===2){
+      const isTag = step===1;
+      const guideClass = isTag ? "tag-guide" : "garment-guide";
+      const hintText = isTag
+        ? "Centra la etiqueta de precios de Ross dentro del marco"
+        : "Enfoca el zapato completo o la prenda (y su marca si se ve)";
       return `
-        ${steps(1)}<h1>Listo ✓</h1>
-        <div class="read"><div class="check">✓</div><div><b>${usd(f.price)}</b><br><span class="muted">${f.brand||"Marca no reconocida"}${f.size?" · talla "+f.size:""}</span></div></div>
-        ${f.compareAt?`<p class="small muted" style="margin:8px 4px">Antes ${usd(f.compareAt)} (−${pct(1-f.price/f.compareAt)})</p>`:""}
-        <div class="spacer"></div>
-        <button class="btn" data-act="toGarment">2. Foto de la prenda →</button>
-        <button class="link" data-act="edit">¿Algo está mal? Corregir</button>
-        ${S.editing?editCard(f):""}`;
-    }
-    if(f.step==="garment") return `
-      ${steps(2)}<h1 style="margin-bottom:10px">2. Foto de la prenda</h1>
-      <div class="cam"><div class="hint">Toda la prenda en la foto</div><div class="frame"></div>
-        <div class="garment">${svg(SAMPLES[f.sample].guess)}</div>
-        <button class="shutter" data-act="shootGarment" aria-label="Tomar foto"></button></div>`;
-    if(f.step==="category"){
-      const options=["camiseta","polo","jean","sudadera","chaqueta","tenis","pantaloneta","pantalon"];
-      return `
-        ${steps(3)}<h1>¿Es ${f.category?("un"+(["camiseta","chaqueta","pantaloneta"].includes(f.category)?"a ":" ")+CAT_NAMES[f.category].toLowerCase()):"…"}?</h1>
-        <p class="muted" style="margin-top:-6px">Si no, toca la correcta.</p>
-        <div class="cats">${options.map(k=>`<button class="cat ${f.category===k?"sel":""}" data-cat="${k}">${svg(k)}${CAT_NAMES[k]}</button>`).join("")}</div>
-        <div class="spacer"></div>
-        <button class="btn" data-act="decide">Ver resultado</button>`;
-    }
-    if(f.step==="result"){
-      const r=f.result;
-      if(!r) return `
-        <div class="verdict gris" style="margin-top:8px"><div class="big">PREGUNTAR</div>
-          <p>No tenemos precio de referencia para ${f.brand||"esta marca"}${f.category?" ("+CAT_NAMES[f.category].toLowerCase()+")":""}.</p>
-          <div class="who">${f.sent?"✓ Enviado al equipo. Te avisan.":""}</div></div>
-        <div class="spacer"></div>
-        ${f.sent?"":`<button class="btn" data-act="send">Enviar al equipo</button>`}
-        <button class="btn ghost" data-act="scan">Escanear otra</button>`;
-      const p=r.s[1].profit;
-      return `
-        <div class="verdict ${r.color}" style="margin-top:8px">
-          <div class="big">${r.verdict}</div>
-          <div class="profit">${p>=0?"Ganancia ":"Pérdida "}${cop(Math.abs(p))}</div>
-          <p>${r.why}</p>
-          ${r.verdict==="PENSARLO"?`<div class="who">${f.sent?"✓ Enviado al equipo. Te avisan.":"Se lo mandamos al equipo."}</div>`:""}
+        ${noticeHTML()}
+        ${stepper}
+        <h1>${isTag?"1. Foto a la etiqueta de Ross":"2. Foto al zapato o prenda"}</h1>
+        ${!isTag && d.tagImg?`<div class="step-thumb-bar">
+          <div style="display:flex;align-items:center;gap:10px">
+            <img src="${d.tagImg}" alt="Etiqueta Ross">
+            <span><b>✓ Etiqueta lista</b><br><span class="small muted">Foto 1 guardada</span></span>
+          </div>
+          <button class="chip" data-act="gotoStep1">Cambiar</button>
+        </div>`:""}
+        <div class="cam-box">
+          ${S.camError
+            ? `<div class="cam-fallback">
+                ${svg("camara",'style="width:42px;height:42px;opacity:.85"')}
+                <span class="small">${esc(S.camError)}</span>
+                <label class="btn" for="fileStep" style="margin-top:4px;max-width:250px">Elegir foto desde galería / PC</label>
+              </div>`
+            : `<video id="camVideo" autoplay playsinline muted></video>
+               <div class="cam-guide"><div class="cam-frame ${guideClass}"></div><div class="cam-hint">${hintText}</div></div>`}
         </div>
-        ${pkgTotal()+f.price>=cfg.limit*cfg.warnRatio?`<p class="small" style="color:var(--yellow);text-align:center">⚠️ Con esta, el paquete llega a ${usd(pkgTotal()+f.price)} de US$${cfg.limit}.</p>`:""}
-        <div class="spacer"></div>
-        ${r.verdict==="PENSARLO"&&!f.sent?`<button class="btn" data-act="send">Mandar al equipo</button>`:""}
-        ${r.verdict==="COMPRAR"?`<button class="btn green" data-act="bought">La compré ✓</button>`:""}
-        <button class="btn ghost" data-act="scan">Escanear otra</button>`;
+        ${!S.camError?`<div class="shutter-wrap">
+          <button class="shutter-btn" data-act="shutter" aria-label="Tomar foto"></button>
+          <span class="small muted">Toca el botón para tomar foto</span>
+        </div>`:""}
+        <div class="sub-links">
+          <label class="link-inline" for="fileStep">Subir foto desde galería / PC</label>
+          ${!isTag?`<button class="link-inline" data-act="skipGarment">Saltar (solo etiqueta)</button>`:""}
+        </div>
+        <input id="fileStep" type="file" accept="image/*" style="display:none">
+      `;
     }
+
+    if(d.analyzing){
+      return `
+        ${stepper}
+        <h1>Analizando prenda</h1>
+        <div class="card analyzing-card">
+          <div class="spinner"></div>
+          <b>Analizando etiqueta y modelo...</b>
+          <span class="small muted">Esto tarda unos segundos. Estamos leyendo precios e identificando la prenda.</span>
+        </div>
+      `;
+    }
+
+    if(!d.analyzed){
+      return `
+        ${noticeHTML()}
+        ${stepper}
+        <h1>¿Listo para analizar?</h1>
+        <div class="photo-grid">
+          <button class="photo-slot ${d.tagImg?"filled":""}" data-act="gotoStep1" type="button" style="color:inherit">
+            ${d.tagImg?`<img src="${d.tagImg}" alt="Etiqueta Ross">`:`${svg("camara")}<b>1. Etiqueta Ross</b><span class="small muted">Toca para tomar</span>`}
+          </button>
+          <button class="photo-slot ${d.garmentImg?"filled":""}" data-act="gotoStep2" type="button" style="color:inherit">
+            ${d.garmentImg?`<img src="${d.garmentImg}" alt="Prenda o zapato">`:`${svg("tenis")}<b>2. Prenda / Zapato</b><span class="small muted">Toca para tomar</span>`}
+          </button>
+        </div>
+        <p class="small muted" style="text-align:center;margin:8px 0 4px">Toca cualquiera de las dos fotos si quieres repetirla.</p>
+        <button class="btn" data-act="analyze">Analizar</button>
+      `;
+    }
+
+    const priceNum = parseFloat(d.ross_price_usd);
+    const hasPrice = !isNaN(priceNum) && priceNum>0;
+    let heroClass = "gris", heroTitle = "⚠️ No pudimos leer el precio", heroSub = "Corrige el precio abajo o repite la foto de la etiqueta.";
+    if(hasPrice){
+      if(d.verdict==="COMPRAR"){
+        heroClass = "verde"; heroTitle = "✅ COMPRAR";
+        heroSub = "¡Buena oportunidad! Vale la pena llevarlo.";
+      }else if(d.verdict==="PENSARLO"){
+        heroClass = "amarillo"; heroTitle = "⚠️ PENSARLO";
+        heroSub = "Margen justo o falta validar. Espera confirmación del equipo.";
+      }else{
+        heroClass = "rojo"; heroTitle = "❌ NO COMPRAR";
+        heroSub = "Muy caro para revender en Colombia. Mejor déjalo.";
+      }
+    }
+
+    const modelTitle = [d.brand, d.exact_model || CAT_NAMES[d.category] || d.category].filter(Boolean).join(" · ");
+    const subMeta = [CAT_NAMES[d.category] || d.category, d.size ? `Talla ${d.size}` : ""].filter(Boolean).join(" · ");
+    const compNum = parseFloat(d.compare_at_usd);
+
+    return `
+      ${noticeHTML()}
+      ${stepper}
+      <div class="verdict-hero ${heroClass}">
+        <b>${heroTitle}</b>
+        <span>${heroSub}</span>
+      </div>
+
+      <div class="card">
+        <div class="small muted">Modelo detectado</div>
+        <div class="result-model">${esc(modelTitle || "Prenda Ross")}</div>
+        ${subMeta?`<div class="small muted" style="margin:2px 0 10px">${esc(subMeta)}</div>`:""}
+        <div class="price-row">
+          <span class="muted">Precio etiqueta Ross</span>
+          <span style="display:flex;align-items:center;gap:6px">
+            ${d.is_clearance?`<span class="pill rojo">REBAJA ROJA</span>`:""}
+            <b class="price-big">${hasPrice?usd(priceNum):"Sin leer"}</b>
+          </span>
+        </div>
+        ${!isNaN(compNum) && compNum>0?`<div class="price-row">
+          <span class="muted">Compare At (original)</span>
+          <b style="text-decoration:line-through" class="muted">${usd(compNum)}</b>
+        </div>`:""}
+      </div>
+
+      ${d.sent?`<div class="banner ok" style="margin-top:10px">✓ Enviado al equipo para aprobación.</div>`
+        :(hasPrice && d.verdict==="NO COMPRAR"
+          ? `<p class="small muted" style="text-align:center;margin:10px 0 2px">No se envió para no llenar la bandeja del equipo.</p>
+             <button class="btn ghost" data-act="sendRoss" ${d.sending?"disabled":""}>${d.sending?"Enviando...":"Enviar igual al equipo"}</button>`
+          :(hasPrice
+            ? `<button class="btn green" data-act="sendRoss" ${d.sending?"disabled":""}>${d.sending?"Enviando...":"Enviar al equipo para aprobación"}</button>`
+            : ""))}
+
+      ${d.editingPrice?`<div class="card" style="margin-top:10px">
+        <div class="field"><span>Precio Ross US$</span><input id="priceFixInput" type="number" step="0.01" placeholder="Ej. 34.99" value="${esc(d.ross_price_usd)}"></div>
+        <button class="btn" data-act="applyPriceFix">Recalcular</button>
+      </div>`:""}
+
+      <button class="btn" data-act="resetDraft">Escanear otra prenda</button>
+      <div class="sub-links">
+        <button class="link-inline" data-act="retakeAll">Repetir fotos</button>
+        <button class="link-inline" data-act="togglePriceFix">${d.editingPrice?"Cerrar corrección":"¿Precio mal? Corregir"}</button>
+      </div>
+    `;
   },
-  paquete(){ return `<h1>Paquete</h1>${pkgCard(pkgTotal())}<h2>Prendas</h2>${pkgList()}`; },
+  paquete(){ return `<h1>Paquete Anna, TX</h1>${pkgCard(pkgTotal())}<h2>Prendas</h2>${pkgList()}`; },
 };
 
-function editCard(f){
-  return `<div class="card" style="margin-top:6px">
-    <div class="field"><span>Precio US$</span><input type="number" step="0.01" data-flow="price" value="${f.price??""}"></div>
-    <div class="field"><span>Marca</span><select data-flow="brand"><option value="">No sé</option>${Object.keys(CAT.precios).map(b=>`<option ${b===f.brand?"selected":""}>${b}</option>`).join("")}</select></div>
-    <div class="field"><span>Talla</span><input data-flow="size" value="${f.size??""}"></div></div>`;
-}
 function pkgCard(t){
   const lvl=t>=cfg.limit?"red":t>=cfg.limit*cfg.warnRatio?"yellow":"green";
-  const msg={green:`Quedan ${usd(cfg.limit-t)} antes de US$${cfg.limit}.`, yellow:`Cerca de US$${cfg.limit}. Pregunta al equipo antes de seguir.`, red:`Pasó de US$${cfg.limit}. Pregunta al equipo.`}[lvl];
-  const open=openOrders(), online=open.filter(x=>x.source==="online").length;
-  return `<div class="card"><div class="row"><span>Próximo paquete · ${open.length} prenda(s)</span><b>${usd(t)} / US$${cfg.limit}</b></div>
+  const msg={green:`Cupo disponible: ${usd(cfg.limit-t)} antes de US$${cfg.limit}.`, yellow:`Cerca de US$${cfg.limit}. Validar con admins.`, red:`Superó US$${cfg.limit} en bodega Anna, TX.`}[lvl];
+  const open=openOrders(), online=open.filter(x=>(x.origen||x.source)==="online").length;
+  return `<div class="card"><div class="row"><span>Bodega Anna, TX (75409) · ${open.length} und.</span><b>${usd(t)} / US$${cfg.limit}</b></div>
     <div class="bar"><i style="width:${Math.min(100,t/cfg.limit*100)}%;background:var(--${lvl})"></i></div>
-    <p class="small" style="margin:0;color:var(--${lvl==="green"?"muted":lvl})">${msg}${online?` Incluye ${online} compra(s) online del equipo.`:""}</p></div>`;
+    <p class="small" style="margin:0;color:var(--${lvl==="green"?"muted":lvl})">${msg}${online?` (${online} comprada(s) vía Bot Discord)`:""}</p></div>`;
 }
-const srcPill=x=>`<span class="pill ${x.source==="online"?"amarillo":"gris"}" style="font-weight:600">${x.source==="online"?"🌐 "+x.store:"🏬 "+x.store}</span>`;
+const srcPill=x=>`<span class="pill ${(x.origen||x.source)==="online"?"amarillo":"gris"}">${(x.origen||x.source)==="online"?"🤖 "+esc(x.tienda||x.store):"🏬 Ross"}</span>`;
 function pkgList(){
   const open=openOrders();
-  if(!open.length) return `<p class="muted">Aún no hay prendas.</p>`;
-  return `<div class="card">${open.map(x=>`<div class="row"><span class="mini"><span class="thumb">${svg(x.category)}</span><span>${x.brand}<br><span class="small muted">${CAT_NAMES[x.category]||""} ${x.size||""} · ${usd(x.price)}</span></span></span>
-    <span style="text-align:right">${srcPill(x)}${x.source==="tienda"||S.role==="equipo"?`<br><button class="chip" style="margin-top:4px" data-del="${x.id}">Quitar</button>`:""}</span></div>`).join("")}</div>
-    <p class="small ${S.online?"":"muted"}" style="color:${S.online?"var(--green)":""}">${S.online?"✓ Sincronizado con el equipo":"● Guardado en el teléfono. Se sincroniza con señal."}</p>`;
+  if(!open.length) return `<p class="muted">Aún no hay prendas en la caja.</p>`;
+  return `<div class="card">${open.map(x=>`<div class="row"><span class="mini"><span class="thumb">${svg(x.categoria||x.category)}</span><span>${esc(x.marca||x.brand)} ${esc(x.modelo||x.model||"")}<br><span class="small muted">${esc(CAT_NAMES[x.categoria||x.category]||"")} ${esc(x.talla||x.size||"")} · ${usd(x.precio_usd??x.price)}</span></span></span>
+    <span style="text-align:right">${srcPill(x)}${S.role==="equipo"?`<br><button class="chip" style="margin-top:4px" data-del="${esc(x.id)}">Quitar</button>`:""}</span></div>`).join("")}</div>`;
 }
 
-// ================= Equipo =================
-// Forma de fixtures/serpapi_ejemplo.json, ya clasificado por backend/radar (negocio 2).
-const RADAR=[
-  {id:"a1", title:"Air Jordan 1 Low Men's Shoes", store:"nike.com", official:true, price:55, old:115, brand:"Jordan", category:"tenis",
-   signals:["Precio original de la marca US$115","Precio más bajo en 30 días"]},
-  {id:"a2", title:"adidas Essentials Fleece Hoodie", store:"adidas.com", official:true, price:20, old:65, brand:"Adidas", category:"sudadera",
-   signals:["Precio original de la marca US$65"]},
-  {id:"a3", title:"Nike Air Force 1 '07 Men's Shoes", store:"nike.com", official:true, price:59.97, old:115, brand:"Nike", category:"tenis",
-   signals:["Precio original de la marca US$115","Este mes estuvo más barato (US$54)"]},
-  {id:"a4", title:"Nike Sportswear Club T-Shirt", store:"Macy's", official:false, price:12.97, old:30, brand:"Nike", category:"camiseta", signals:[]},
-];
-function evalOnline(o){
-  const c=CAT.categorias[o.category], usShip=o.official?(o.price>=cfg.freeShipFrom?0:cfg.onlineShip):8;
-  const r=evaluate({price:o.price,weight:c.peso_lb,dims:c.caja_in||null,sale:CAT.precios[o.brand][o.category],comparables:CAT.n,usShip,taxRate:cfg.onlineTax});
-  return {...r, usShip, units:Math.max(1,Math.floor(cfg.limit/(o.price*(1+cfg.onlineTax))))};
+function evalCandidate(q){
+  const catName = q.categoria || "camiseta";
+  const c=CAT.categorias[catName]||{peso_lb:1};
+  const off=q.precio_oficial_co_cop || q.officialCO || CAT.precios[q.marca]?.[catName] || 300000;
+  const disc=q.descuento_vs_oficial ?? q.discCO ?? cfg.defaultDiscCO;
+  const it={price:q.precio_usd, weight:q.weight_lb??c.peso_lb, dims:q.dims_in??c.caja_in??null, officialCO:off, discCO:disc};
+  return {ev:evaluate(it), band:priceBand(it)};
 }
+
 const equipo={
-  ofertas(){
-    const icon={verde:"🟢",amarillo:"🟡",rojo:"🔴"}, bar={verde:"#16a34a",amarillo:"#eab308",rojo:"#dc2626"};
-    const rows=RADAR.map(o=>({o,r:evalOnline(o)}));
-    return `<h1>Ofertas online</h1>
-      <p class="small muted" style="margin-top:-6px">Radar de nike.com y adidas.com (cada 6 h) → canal de Discord. Solo descuentos ≥40 % sobre el precio original de la marca.</p>
-      <div class="dc"><div class="chan"># caza-ofertas</div>${rows.map(({o,r})=>{
-        if(!o.official) return `<div class="dim small" style="padding:4px 2px">⛔ ${o.title} · ${o.store}: revendedor, no se publica.</div>`;
-        const posted=r.color!=="rojo", done=S.pkg.some(x=>x.offerId===o.id);
-        return `<div class="${posted?"":"dim"}">
-        <div class="who"><b>Caza Ofertas</b><span class="bot">APP</span><span>hoy 9:00</span></div>
-        <div class="embed" style="border-color:${bar[r.color]}">
-          <div class="t">${icon[r.color]} ${r.verdict} · ${o.title}</div>
-          <div class="g">
-            <div class="full"><span>Precio</span>${usd(o.price)} (antes ${usd(o.old)}, −${pct(1-o.price/o.old)}) · ${r.usShip?`+ US$${r.usShip} envío (gratis si el pedido suma US$${cfg.freeShipFrom})`:"envío gratis"}</div>
-            <div class="full"><span>¿Descuento real?</span>${o.signals.join(" · ")}</div>
-            <div><span>Ganancia por unidad</span>${cop(r.s[1].profit)} (${pct(r.s[1].margin)})</div>
-            <div><span>Cantidad</span>Hasta ${r.units} por paquete</div>
-            <div><span>Costo puesto</span>${cop(r.cost)}</div>
-            <div><span>Ref. Colombia</span>${cop(CAT.precios[o.brand][o.category])}</div>
-          </div>
-          <div class="foot">Revisa tallas en la web · envía a la dirección del casillero${posted?"":" · no se publica"}</div>
-        </div>
-        ${posted?(done?`<p class="small" style="color:#4ade80;margin:6px 0 0">✓ Registrada en Casillero</p>`
-          :`<button class="chip" style="margin-top:6px;background:#5865f2;color:#fff;border:0" data-buyo="${o.id}">Lo compré → Casillero</button>`):""}
-        </div>`;}).join("")}</div>`;
-  },
   revisar(){
-    const pend=S.queue.filter(q=>!q.answer), done=S.queue.filter(q=>q.answer);
-    return `<h1>Revisar tienda</h1>
-      <p class="small muted" style="margin-top:-6px">Lo amarillo que escaneó la mamá en Ross/Burlington.</p>
-      ${pend.length?pend.map(q=>{const s=SAMPLES[q.sample];return `<div class="card" style="margin-bottom:10px">
-        <div class="mini"><span class="thumb tagthumb">${s.lines.slice(1,4).join("<br>")}</span><span class="thumb">${svg(q.category)}</span>
-          <span><b>${q.brand}</b> · ${CAT_NAMES[q.category]||"?"} ${q.size||""}<br><span class="small muted">${usd(q.price)} en ${q.store}</span></span></div>
-        <p class="small" style="margin:10px 0">${q.profit==null?"Sin precio de referencia en Colombia.":`Ganancia estimada ${cop(q.profit)} (${pct(q.margin)}).`}</p>
-        <div class="two"><button class="btn green" data-answer="${q.id}" data-v="COMPRAR">Comprar</button><button class="btn red" data-answer="${q.id}" data-v="NO COMPRAR">No</button></div></div>`}).join("")
-        :`<p class="muted">Nada pendiente. Cuando la mamá escanee algo en amarillo, aparece aquí.</p>`}
-      ${done.length?`<h2>Respondidas</h2><div class="card">${done.map(q=>`<div class="row"><span>${q.brand} · ${usd(q.price)}</span><span class="pill ${q.answer==="COMPRAR"?"verde":"rojo"}">${q.answer}</span></div>`).join("")}</div>`:""}`;
+    const list = S.apiConnected ? S.apiScans : S.queue;
+    const pend = S.apiConnected ? list.filter(q=>q.estado_aprobacion==="pendiente") : list.filter(q=>!q.answer);
+    const done = S.apiConnected ? list.filter(q=>q.estado_aprobacion!=="pendiente") : list.filter(q=>q.answer);
+    return `
+      ${noticeHTML()}
+      <h1>Aprobación · Ross</h1>
+      <p class="small muted" style="margin-top:-6px">Verifica las 2 fotos reales, confirma en Google Shopping/Lens y ajusta tu margen competitivo.</p>
+      ${pend.length?pend.map(q=>{
+        const brand=q.marca||"Sin marca", catName=q.categoria||"camiseta", model=q.modelo||CAT_NAMES[catName]||catName;
+        const price=q.precio_usd, {ev,band}=evalCandidate(q), b=ev.s[1];
+        const discPct=Math.round(((q.descuento_vs_oficial??q.discCO??cfg.defaultDiscCO))*100);
+        const shopUrl=q.google_shopping_url||`https://www.google.com/search?tbm=shop&gl=co&hl=es&q=${encodeURIComponent(brand+" "+model)}`;
+        const mlUrl=q.mercadolibre_url||`https://listado.mercadolibre.com.co/${encodeURIComponent((brand+" "+model).toLowerCase().replace(/\s+/g,"-"))}`;
+        const imgUrl=q.google_images_url||`https://www.google.com/search?tbm=isch&gl=co&hl=es&q=${encodeURIComponent(brand+" "+model)}`;
+        return `<div class="card" style="margin-bottom:12px">
+          ${(q.foto_etiqueta_url||q.foto_prenda_url)?`<div class="thumbs-row">
+            ${q.foto_etiqueta_url?`<img class="real-thumb" src="${esc(q.foto_etiqueta_url)}" data-zoom="${esc(q.foto_etiqueta_url)}" alt="Etiqueta Ross">`:""}
+            ${q.foto_prenda_url?`<img class="real-thumb" src="${esc(q.foto_prenda_url)}" data-zoom="${esc(q.foto_prenda_url)}" alt="Prenda Ross">`:""}
+          </div>`:""}
+          <div class="row" style="padding-top:0">
+            <span><b>${esc(brand)} · ${esc(model)}</b> ${esc(q.talla||"")}<br>
+              <span class="small muted">Ross: ${usd(price)}${q.compare_at_usd?` (Compare ${usd(q.compare_at_usd)})`:""}${q.style_code||q.upc?` · SKU ${esc(q.style_code||q.upc)}`:""}</span>
+              ${q.ross_sku?`<br><span class="small muted">Código Ross: <code>${esc(q.ross_sku)}</code></span>`:""}
+            </span>
+            ${q.is_clearance?`<span class="pill rojo">REBAJA ROJA</span>`:""}
+          </div>
+          <div class="ref-links">
+            <a class="chip" href="${esc(shopUrl)}" target="_blank" rel="noopener">🔍 Shopping CO</a>
+            <a class="chip" href="${esc(mlUrl)}" target="_blank" rel="noopener">🟡 MercadoLibre</a>
+            <a class="chip" href="${esc(imgUrl)}" target="_blank" rel="noopener">📸 Imágenes</a>
+            <a class="chip" href="https://lens.google.com/" target="_blank" rel="noopener">🪄 Google Lens</a>
+          </div>
+          ${Array.isArray(q.candidates) && q.candidates.length?`<details style="margin:6px 0">
+            <summary class="small muted" style="cursor:pointer">Top candidatos IA (${q.candidates.length})</summary>
+            <div style="margin-top:6px">
+              ${q.candidates.map((c,ci)=>`<div class="cand-card" style="cursor:default">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+                  <b>${ci===0?"⭐ ":""}${esc(c.brand||"")} · ${esc(c.exact_model||"")}</b>
+                  ${c.confidence!=null?`<span class="pill ${c.confidence>=0.8?"verde":"amarillo"}">${pct(c.confidence)}</span>`:""}
+                </div>
+                <div class="small muted">${esc(CAT_NAMES[c.category]||c.category||"")}${c.style_code?` · SKU ${esc(c.style_code)}`:""}${c.official_price_co_cop?` · Oficial CO ${cop(c.official_price_co_cop)}`:""}</div>
+                ${c.reason?`<div class="small" style="margin-top:3px">${esc(c.reason)}</div>`:""}
+                ${c.official_price_co_cop?`<button class="chip" style="margin-top:6px" data-usecand="${esc(c.official_price_co_cop)}" data-scanid="${esc(q.id)}">Usar precio CO (${cop(c.official_price_co_cop)})</button>`:""}
+              </div>`).join("")}
+            </div>
+          </details>`:""}
+          ${(q.ocr_lines?.tag?.length || q.ocr_lines?.garment?.length)?`<details style="margin:6px 0">
+            <summary class="small muted" style="cursor:pointer">Texto OCR leído de las fotos</summary>
+            <div class="ocr-box"><b>Foto 1 (Etiqueta):</b>\n${esc((q.ocr_lines.tag||[]).join("\n")||"(sin texto)")}\n\n<b>Foto 2 (Prenda):</b>\n${esc((q.ocr_lines.garment||[]).join("\n")||"(sin texto)")}</div>
+          </details>`:""}
+          <div class="band-box">
+            <div class="row" style="padding:3px 0"><span class="small muted">Puesto en Anna, TX (con tax 8.25%)</span><b>${usd(ev.b.annaTX)} (${cop(ev.annaTXCop)})</b></div>
+            <div class="row" style="padding:3px 0"><span class="small muted">Final Colombia (+embalaje ${cop(cfg.packaging)})</span><b>${cop(ev.cost)}</b></div>
+            <div class="field" style="padding:4px 0"><span class="small muted">Tienda Oficial CO (techo)</span><input type="number" step="1000" value="${Math.round(band.official)}" data-qoff="${esc(q.id)}" style="width:110px"></div>
+            <div class="row" style="padding:3px 0"><span class="small muted">Precio Piso Rentable</span><b>${cop(band.minViable)}</b></div>
+            <div style="margin-top:8px">
+              <div style="display:flex;justify-content:space-between;font-size:12.5px"><span>Descuento bajo oficial CO:</span><b>−${discPct}% → ${cop(ev.sale)}</b></div>
+              <input type="range" min="5" max="45" step="1" value="${discPct}" data-qdisc="${esc(q.id)}" style="width:100%">
+            </div>
+            <div class="band-metrics">
+              <div><span class="small muted">Ganancia Vendedor</span><br><b>${cop(b.comm)}</b></div>
+              <div><span class="small muted">Ganancia Libre Negocio</span><br><b style="color:var(--${b.profit>=0?"green":"red"})">${cop(b.profit)} (${pct(b.margin)})</b></div>
+            </div>
+          </div>
+          <div class="two">
+            <button class="btn green" data-answer="${esc(q.id)}" data-v="COMPRAR">Aprobar Compra</button>
+            <button class="btn red" data-answer="${esc(q.id)}" data-v="NO COMPRAR">Rechazar</button>
+          </div></div>`;
+      }).join("") : `<p class="muted">No hay prendas de Ross pendientes de aprobar.</p>`}
+      ${done.length?`<h2>Historial</h2><div class="card">${done.map(q=>`
+        <div class="row"><span>${esc(q.marca||"Marca")} · ${usd(q.precio_usd)}<br><span class="small muted">Venta ${cop(q.precio_venta_aprobado_cop??q.approvedSale??0)} · Libre ${cop(q.ganancia_neta_cop??q.approvedProfit??0)}</span></span>
+        <span class="pill ${(q.veredicto||q.answer)==="COMPRAR"?"verde":"rojo"}">${esc(q.veredicto||q.answer)}</span></div>`).join("")}</div>`:""}`;
   },
   casillero(){
-    const groups=STATUS.map(st=>({st,items:S.pkg.filter(x=>x.status===st)})).filter(g=>g.items.length);
-    const sold=S.pkg.filter(x=>x.status==="vendido"), profit=S.pkg.reduce((a,x)=>a+(x.profit||0),0);
-    const bySrc=src=>S.pkg.filter(x=>x.source===src).reduce((a,x)=>a+(x.profit||0),0);
-    return `<h1>Casillero</h1>
+    const orders = S.apiConnected && S.apiPkg ? S.apiPkg.orders : S.pkg;
+    const groups=STATUS.map(st=>({st,items:orders.filter(x=>(x.estado||x.status)===st)})).filter(g=>g.items.length);
+    const sold=orders.filter(x=>(x.estado||x.status)==="vendido");
+    const profit=orders.reduce((a,x)=>a+(x.ganancia_estimada_cop??x.profit??0),0);
+    return `
+      ${noticeHTML()}
+      <h1>Bodega Anna, TX</h1>
       ${pkgCard(pkgTotal())}
-      ${openOrders().length?`<button class="btn" data-act="ship">Enviar paquete a Colombia</button>`:""}
-      <div class="scen" style="margin-top:14px"><div><span class="small muted">Tienda</span><b>${cop(bySrc("tienda"))}</b></div>
-        <div><span class="small muted">Online</span><b>${cop(bySrc("online"))}</b></div><div><span class="small muted">Vendidas</span><b>${sold.length}</b></div></div>
-      <p class="small muted" style="text-align:center;margin:6px 0 0">Ganancia estimada total ${cop(profit)}</p>
+      <button class="btn ghost" data-act="toggleOnlineForm">${S.addingOnline?"Cerrar formulario":"+ Registrar tenis comprado en Discord"}</button>
+      ${S.addingOnline?`<div class="card" style="margin-top:8px">
+        <div class="field"><span>Marca</span><select id="onBrand"><option>Nike</option><option>Jordan</option><option>Adidas</option></select></div>
+        <div class="field"><span>Modelo / SKU</span><input id="onModel" placeholder="Vaporfly 3"></div>
+        <div class="field"><span>Precio US$</span><input id="onPrice" type="number" step="0.01" value="95"></div>
+        <div class="field"><span>Venta CO (COP)</span><input id="onSale" type="number" value="999920"></div>
+        <button class="btn" data-act="saveOnline">Sumar al paquete Anna, TX</button>
+      </div>`:""}
+      ${openOrders().length?`<button class="btn" data-act="ship">Despachar caja de Anna, TX a Colombia</button>`:""}
+      <div class="scen" style="margin-top:12px">
+        <div><span class="small muted">Abiertas</span><b>${openOrders().length}</b></div>
+        <div><span class="small muted">Vendidas</span><b>${sold.length}</b></div>
+        <div><span class="small muted">Utilidad Est.</span><b>${cop(profit)}</b></div>
+      </div>
       ${groups.length?groups.map(g=>`<h2>${STATUS_NAME[g.st]} · ${g.items.length}</h2><div class="card">${g.items.map(x=>`
-        <div class="row"><span class="mini"><span class="thumb">${svg(x.category)}</span><span>${x.brand}<br><span class="small muted">${usd(x.price)} · ${cop(x.profit||0)}</span></span></span>
-        <span style="text-align:right">${srcPill(x)}${g.st!=="vendido"?`<br><button class="chip" style="margin-top:4px" data-adv="${x.id}">→ ${STATUS_NAME[STATUS[STATUS.indexOf(g.st)+1]]}</button>`:""}</span></div>`).join("")}</div>`).join("")
-      :`<p class="muted">Aún no hay compras. Llegan de la mamá (tienda) y de las ofertas online.</p>`}`;
+        <div class="row"><span class="mini"><span class="thumb">${svg(x.categoria||x.category)}</span><span>${esc(x.marca||x.brand)} ${esc(x.modelo||x.model||"")}<br><span class="small muted">${usd(x.precio_usd??x.price)} · Libre ${cop(x.ganancia_estimada_cop??x.profit??0)}</span></span></span>
+        <span style="text-align:right">${srcPill(x)}${g.st!=="vendido"?`<br><button class="chip" style="margin-top:4px" data-adv="${esc(x.id)}" data-st="${esc(g.st)}">→ ${STATUS_NAME[STATUS[STATUS.indexOf(g.st)+1]]}</button>`:""}</span></div>`).join("")}</div>`).join("")
+      :`<p class="muted" style="margin-top:12px">Aún no hay compras registradas.</p>`}`;
   },
   ajustes(){
     const sec=(title,rows)=>`<h2>${title}</h2><div class="card">${rows.map(([l,k,p])=>`<div class="field"><span>${l}</span><span><input type="number" step="any" data-cfg="${k}" data-pct="${p}" value="${p?+(cfg[k]*100).toFixed(2):cfg[k]}">${p?"%":""}</span></div>`).join("")}</div>`;
-    return `<h1>Ajustes</h1>
-      <p class="small" style="color:var(--yellow)">Valores provisionales. Arancel, IVA y el límite de US$200 deben confirmarse con un agente aduanero o contador.</p>
-      ${sec("Tienda física (Ross/Burlington)",[["Sales tax de la tienda","salesTax",1]])}
-      ${sec("Online (nike.com/adidas.com)",[["Sales tax (dirección casillero)","onlineTax",1],["Envío a casillero US$","onlineShip",0],["Envío gratis desde US$","freeShipFrom",0]])}
-      ${sec("Casillero y aduana",[["Casillero US$/lb","perLb",0],["Seguro","insurance",1],["Arancel","duty",1],["IVA","vat",1]])}
+    return `
+      ${noticeHTML()}
+      <h1>Ajustes</h1>
+      ${sec("Bodega Anna, TX (75409) y Aduana",[["Sales tax TX","salesTax",1],["Flete Anna TX → CO (US$/lb)","perLb",0],["Seguro","insurance",1],["Arancel","duty",1],["IVA","vat",1]])}
       <div class="card" style="margin-top:8px"><div class="field"><span>Aduana exenta (confirmado)</span><input type="checkbox" data-cfg="exento" ${cfg.exento?"checked":""} style="width:auto"></div></div>
-      ${sec("Venta en Colombia",[["Comisión plataforma","platform",1],["Pasarela","gateway",1],["Retenciones","withholding",1],["Reserva devolución","reserve",1],["Envío nacional COP","nationalShip",0]])}
-      ${sec("Decisión",[["TRM del día","trm",0],["Colchón TRM","fxBuffer",1],["Verde desde","greenMin",1],["Amarillo desde","yellowMin",1]])}
-      <button class="btn ghost" data-act="reset">Restaurar valores</button>`;
+      ${sec("Etapa 1: Venta directa y Vendedor",[["Embalaje por prenda COP","packaging",0],["Comisión vendedor %","sellerPct",1],["Comisión fija vendedor COP","sellerFixed",0],["Envío nacional COP","nationalShip",0],["Descuento base vs Oficial CO","defaultDiscCO",1]])}
+      ${sec("Bot Discord (Tenis 100% rentables)",[["Descuento mínimo EE. UU.","minDiscountUS",1],["Ganancia libre mínima COP","minProfitCop",0],["TRM del día","trm",0]])}
+      ${S.apiConnected?`<button class="btn" data-act="saveRadarCfg">Guardar configuración del Bot Discord</button>`:""}
+      <button class="btn ghost" data-act="reset">Restaurar valores</button>
+      <h2>Inteligencia Artificial (Gemini Vision + Google Search)</h2>
+      <div class="card">
+        <div class="row"><span>OCR Local (Offline)</span><b style="color:var(--${S.visionStatus.local_ocr_available?"green":"red"})">${S.visionStatus.local_ocr_available?"✓ Activo":"No instalado"}</b></div>
+        <div class="row"><span>Gemini Vision (${esc(S.visionStatus.model)})</span><b style="color:var(--${S.visionStatus.gemini_configured?"green":"yellow"})">${S.visionStatus.gemini_configured?"✓ Configurada":"Pendiente Key"}</b></div>
+        <div class="field"><span>GEMINI_API_KEY</span><input id="geminiKeyInput" type="password" placeholder="AIza..."></div>
+        <p class="small muted" style="margin:6px 0 0">Obtén tu clave gratuita en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>. Se guarda solo localmente en <code>.env</code>.</p>
+        ${S.apiConnected?`<div class="two" style="margin-top:10px">
+          <button class="btn" data-act="saveGeminiKey">Guardar clave</button>
+          <button class="btn ghost" data-act="testGeminiKey" style="margin-top:0">Probar conexión</button>
+        </div>`:""}
+      </div>`;
   },
 };
 
-// ================= Render =================
-const TABS={
-  mama:[["inicio","Inicio",'<path d="M4 11l8-7 8 7v9H4z"/>'],["guia","Guía",'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'],["escanear","Escanear",ICON.camara],["paquete","Paquete",'<path d="M4 8l8-4 8 4v8l-8 4-8-4z M4 8l8 4 8-4 M12 12v8"/>']],
-  equipo:[["ofertas","Online",'<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.5 2.5 2.5 13.5 0 16M12 4c-2.5 2.5-2.5 13.5 0 16"/>'],["revisar","Tienda",'<path d="M5 12l4 4 10-10"/>'],["casillero","Casillero",'<path d="M4 8l8-4 8 4v8l-8 4-8-4z M4 8l8 4 8-4 M12 12v8"/>'],["ajustes","Ajustes",'<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>']],
+const discordPreview={
+  bot(){
+    if(!(S.apiConnected && S.apiRadar)){
+      return `<h1>Bot Discord (Tenis)</h1><p class="muted">Conéctate por HTTP (<code>uvicorn app.main:app</code>) para configurar el bot y ver las alertas en vivo.</p>`;
+    }
+    const rent=S.apiRadar.rentables||[], filt=S.apiRadar.filtrados||[], sources=S.apiRadar.sources||[];
+    const discOk=!!S.discordStatus?.discord_configured;
+    const recent=S.discordStatus?.recent_alerts||[];
+    const allBrands=["Nike","Jordan","Adidas"];
+    const menOpts=[["8","39"],["8.5","40"],["9","40.5"],["9.5","41"],["10","42"]];
+    const womenOpts=[["6","35"],["6.5","36"],["7","36.5"],["7.5","37"],["8","37.5"]];
+
+    return `
+      ${noticeHTML()}
+      <h1>Bot Discord (Tenis)</h1>
+
+      <h2>1. Conexión Discord (Webhook)</h2>
+      <div class="card">
+        <div class="row" style="padding-top:0">
+          <span>Estado del canal</span>
+          <b style="color:var(--${discOk?"green":"yellow"})">${discOk?"✓ Webhook listo":"Pendiente Webhook"}</b>
+        </div>
+        <div class="field">
+          <span>Webhook URL</span>
+          <input id="discordWebhookInput" type="password" placeholder="https://discord.com/api/webhooks/...">
+        </div>
+        <div class="two" style="margin-top:8px">
+          <button class="btn" data-act="saveDiscordWebhook" style="margin-top:0">Guardar Webhook</button>
+          <button class="btn ghost" data-act="testDiscordWebhook" style="margin-top:0">Probar en Discord</button>
+        </div>
+      </div>
+
+      <h2>2. Filtros 100% rentables</h2>
+      <div class="card">
+        <div class="field"><span>Nombre del bot</span><input id="botUsernameInput" value="${esc(S.botUsername)}"></div>
+        <div class="field"><span>Desc. mín. EE. UU. %</span><input id="botMinDiscInput" type="number" step="1" min="5" max="90" value="${Math.round((cfg.minDiscountUS||0.20)*100)}"></div>
+        <div class="field"><span>Ganancia mín. libre COP</span><input id="botMinProfitInput" type="number" step="10000" min="0" value="${Math.round(cfg.minProfitCop||50000)}"></div>
+        <div class="field"><span>Máx. alertas por corrida</span><input id="botMaxAlertsInput" type="number" min="1" max="50" value="${esc(S.botMaxAlerts)}"></div>
+        <div style="padding:8px 0 2px;border-top:1px solid var(--line);margin-top:4px">
+          <div class="small muted" style="margin-bottom:5px">Tallas Hombre comerciales (US / CO)</div>
+          <div style="display:flex;gap:5px;flex-wrap:wrap">
+            ${menOpts.map(([us,co])=>`<button class="chip ${S.botMenSizes.includes(us)?"sel":""}" data-mensize="${us}">US ${us} (${co})</button>`).join("")}
+          </div>
+          <div class="small muted" style="margin:8px 0 5px">Tallas Mujer comerciales (US / CO)</div>
+          <div style="display:flex;gap:5px;flex-wrap:wrap">
+            ${womenOpts.map(([us,co])=>`<button class="chip ${S.botWomenSizes.includes(us)?"sel":""}" data-womensize="${us}">US ${us} (${co})</button>`).join("")}
+          </div>
+        </div>
+        <div class="small muted" style="margin:6px 0 4px">🚫 Solo tenis cerrados adulto (0% niños/sandalias) · Stock real en vivo</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;padding:6px 0 4px">
+          ${allBrands.map(b=>`<button class="chip ${S.botBrands.includes(b)?"sel":""}" data-botbrand="${b}">${b}</button>`).join("")}
+        </div>
+        <button class="btn ghost" data-act="saveBotCfg" style="margin-top:6px">Guardar config del Bot</button>
+      </div>
+
+      <h2>3. Ejecutar Radar</h2>
+      <button class="btn green" data-act="runRadarLive" ${S.radarRunning?"disabled":""}>${S.radarRunning?"Escaneando tiendas en vivo...":"🚀 Escanear tiendas y enviar a Discord"}</button>
+      <button class="btn ghost" data-act="refreshLiveRadar" ${S.radarRunning?"disabled":""}>${S.radarLive?"Ver fixture de prueba":"🔍 Previsualizar en vivo (sin enviar)"}</button>
+
+      ${S.lastRunReport?`<div class="banner ok" style="margin-top:10px">
+        ✓ Corrida lista: <b>${S.lastRunReport.reviewed_count}</b> tenis revisados · <b>${S.lastRunReport.profitable_count}</b> 100% rentables · <b>${S.lastRunReport.sent_count}</b> enviado(s) a Discord${S.lastRunReport.skipped_duplicate_count?` (${S.lastRunReport.skipped_duplicate_count} ya alertados antes)`:""}.
+      </div>`:""}
+
+      ${sources.length?`<div class="card" style="margin-top:8px">
+        <div class="small muted" style="margin-bottom:4px">Estado de fuentes (${S.radarLive?"en vivo":"fixture"})</div>
+        ${sources.map(src=>`<div class="row" style="padding:4px 0"><span class="small">${src.ok?"✓":"⚠️"} ${esc(src.source)}</span><b class="small">${src.offers_found} tenis</b></div>`).join("")}
+      </div>`:""}
+
+      <h2>Vista previa · # caza-ofertas-tenis</h2>
+      <div class="dc"><div class="chan"># caza-ofertas-tenis · Filtro ≥ ${pct(S.apiRadar.min_discount_pct)} OFF y ≥ ${cop(S.apiRadar.min_profit_cop)} libres</div>
+        ${rent.length?rent.map(r=>{const a=r.alert; return `<div>
+          <div class="who"><b>${esc(a.username)}</b><span class="bot">APP</span><span>${S.radarLive?"en vivo":"demo"}</span></div>
+          <div class="embed" style="border-color:#16a34a">
+            <div class="t">${a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener">🟢 100% RENTABLE · ${esc(a.title)} ↗</a>`:`🟢 100% RENTABLE · ${esc(a.title)}`}</div>
+            <div class="g">
+              <div><span>🏷️ Modelo y Tienda</span>${esc(a.brand)} · ${esc(a.store)} · SKU: <code>${esc(a.sku)}</code></div>
+              <div><span>👟 Tallas en stock</span>${esc(a.sizes || "Adulto")}</div>
+              <div><span>💸 Oferta EE. UU.</span>${esc(a.price.replace(/\*\*/g,""))}</div>
+              <div><span>📦 Puesto en casa Anna, TX</span>${esc(a.anna_tx.replace(/\*\*/g,""))}</div>
+              <div><span>✈️ Precio final Colombia</span>${esc(a.colombia_cost.replace(/\*\*/g,""))}</div>
+              <div><span>🇨🇴 Competencia Colombia</span>${esc(a.co_competition.replace(/\*\*/g,""))}</div>
+              <div><span>💰 Ganancia libre + Vendedor</span>${esc(a.profit.replace(/\*\*/g,""))}</div>
+            </div>
+            <div class="shot">
+              ${a.image?`<img src="${esc(a.image)}" alt="${esc(a.title)}">`:svg("tenis",'style="width:40px;height:40px;color:#4ade80;flex-shrink:0"')}
+              <span>${a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener">Ver tenis en tienda oficial ↗</a>`:esc(a.store)}<br><span style="color:#949ba4;font-size:11px">${esc(a.units)}</span></span>
+            </div>
+            <div class="foot">${esc(a.trm)} · Bodega Anna, TX 75409</div>
+          </div>
+        </div>`;}).join("") : `<div class="dim small">No hay ofertas que superen los filtros en esta muestra.</div>`}
+        ${filt.length?`<details style="margin-top:4px">
+          <summary class="dim small" style="cursor:pointer">🚫 ${filt.length} tenis filtrados por no cumplir rentabilidad</summary>
+          ${filt.slice(0,12).map(f=>`<div class="dim small" style="padding:3px 2px">• ${esc(f.title)} (${usd(f.price_usd)}) → ${esc(f.reason)}</div>`).join("")}
+        </details>`:""}
+      </div>
+
+      ${recent.length?`<h2>Alertas ya enviadas (deduplicadas 7 días)</h2>
+        <div class="card">
+          ${recent.slice(0,8).map(al=>`<div class="row"><span class="small"><code>${esc(al.key)}</code></span><b>${usd(al.price_usd)}</b></div>`).join("")}
+          <button class="btn ghost" data-act="clearRadarAlerts" style="margin-top:8px">Limpiar historial para reenviar</button>
+        </div>`:""}
+    `;
+  }
 };
+
+const TABS={
+  mama:[["inicio","Inicio",'<path d="M4 11l8-7 8 7v9H4z"/>'],["escanear","Ross",ICON.camara],["paquete","Anna TX",'<path d="M4 8l8-4 8 4v8l-8 4-8-4z M4 8l8 4 8-4 M12 12v8"/>']],
+  equipo:[["revisar","Aprobación",'<path d="M5 12l4 4 10-10"/>'],["casillero","Anna TX",'<path d="M4 8l8-4 8 4v8l-8 4-8-4z M4 8l8 4 8-4 M12 12v8"/>'],["ajustes","Ajustes",'<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>']],
+  discord:[["bot","Discord",'<circle cx="12" cy="12" r="8"/><path d="M8 10h8M8 14h5"/>']],
+};
+
 function render(){
-  const screens=S.role==="mama"?mama:equipo;
+  const screens=S.role==="mama"?mama:(S.role==="equipo"?equipo:discordPreview);
   if(!screens[S.tab]) S.tab=TABS[S.role][0][0];
-  if(S.role==="mama"&&S.tab==="escanear"&&!S.flow) S.flow={step:"tag"};
+  if(!needsLiveCamera()) stopCamera();
   document.getElementById("screen").innerHTML=screens[S.tab]();
-  const pend=S.queue.filter(q=>!q.answer).length;
+  const pend = S.apiConnected ? S.apiScans.filter(q=>q.estado_aprobacion==="pendiente").length : S.queue.filter(q=>!q.answer).length;
   document.getElementById("tabs").innerHTML=TABS[S.role].map(([k,l,p])=>`<button class="${S.tab===k?"on":""}" data-tab="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>${l}${k==="revisar"&&pend?`<span class="badge">${pend}</span>`:""}</button>`).join("");
-  const n=document.getElementById("net"); n.textContent=S.online?"Con señal":"Sin señal"; n.className="net"+(S.online?" on":"");
-  document.getElementById("role").innerHTML=[["mama","Mamá · tienda"],["equipo","Equipo · online + casillero"]].map(([k,l])=>`<button class="${S.role===k?"on":""}" data-role="${k}">${l}</button>`).join("");
+  const n=document.getElementById("net");
+  n.textContent=S.apiConnected?"API Conectada":(S.online?"Con señal":"Modo Local");
+  n.className="net"+(S.apiConnected||S.online?" on":"");
+  document.getElementById("role").innerHTML=[
+    ["mama","1. App Compradora (100% Ross)"],
+    ["equipo","2. App Admins (Aprobación + Anna TX)"],
+    ["discord","3. Bot Discord (Caza Ofertas Tenis)"]
+  ].map(([k,l])=>`<button class="${S.role===k?"on":""}" data-role="${k}">${l}</button>`).join("");
   document.getElementById("roleText").textContent=S.role==="mama"
-    ? "Lo que ve la mamá: un botón, dos fotos, un color. Sin tallas ni fórmulas."
-    : "Lo que ven ustedes: ofertas online para comprar, lo amarillo de la tienda para decidir, y el casillero con ambos negocios.";
+    ? "Vista de la compradora en Ross: asistente guiado de 3 pasos con cámara en vivo y resultado simple (COMPRAR / PENSARLO / NO COMPRAR)."
+    : S.role==="equipo"
+      ? "Vista de los 2 admins: ven las 2 fotos reales, candidatos IA, OCR, links Shopping/Lens y ajustan el precio bajo tienda oficial CO."
+      : "Canal separado en Discord: solo alerta tenis cerrados Nike/Adidas/Jordan rentables (≥ $50k COP libres) en CO 40 / CO 36.";
+  document.getElementById("visionBadge").innerHTML =
+    `<div>${S.visionStatus.local_ocr_available?`<span style="color:var(--green)">✓ OCR Local activo</span>`:`<span style="color:var(--red)">✗ OCR Local no disponible</span>`} · `
+    + (S.visionStatus.gemini_configured
+      ? `<span style="color:var(--green)">✓ Gemini Vision (${esc(S.visionStatus.model)})</span>`
+      : `<span>⚠️ Gemini Vision sin clave</span>`)
+    + ` · `
+    + (S.discordStatus?.discord_configured
+      ? `<span style="color:var(--green)">✓ Bot Discord listo</span>`
+      : `<span>⚠️ Discord sin Webhook</span>`) + `</div>`;
+  document.getElementById("modalMount").innerHTML = S.modalPhoto
+    ? `<div class="modal" data-act="closeModal"><img src="${esc(S.modalPhoto)}" alt="Foto ampliada"><div class="actions"><a class="chip" href="${esc(S.modalPhoto)}" download>Descargar foto para Lens</a><button class="chip" data-act="closeModal">Cerrar</button></div></div>`
+    : "";
+  if(needsLiveCamera() && !S.draft.analyzing){
+    attachCameraStream();
+  }
 }
 
-document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-tab],[data-sample],[data-act],[data-del],[data-cat],[data-role],[data-answer],[data-buyq],[data-buyo],[data-adv],#net"); if(!t) return;
-  if(t.id==="net") S.online=!S.online;
-  else if(t.dataset.role){ S.role=t.dataset.role; S.tab=TABS[S.role][0][0]; }
-  else if(t.dataset.tab) S.tab=t.dataset.tab;
-  else if(t.dataset.sample) S.sample=+t.dataset.sample;
-  else if(t.dataset.del){ S.pkg=S.pkg.filter(x=>String(x.id)!==t.dataset.del); save(); }
-  else if(t.dataset.buyq) boughtFromReview(t.dataset.buyq);
-  else if(t.dataset.buyo){ const o=RADAR.find(x=>x.id===t.dataset.buyo), r=evalOnline(o);
-    addOrder({source:"online", offerId:o.id, brand:o.brand, category:o.category, store:o.store, price:o.price, profit:r.s[1].profit}); }
-  else if(t.dataset.adv){ const x=S.pkg.find(y=>String(y.id)===t.dataset.adv); x.status=STATUS[Math.min(STATUS.length-1,STATUS.indexOf(x.status)+1)]; save(); }
-  else if(t.dataset.cat){ S.flow.category=t.dataset.cat; }
-  else if(t.dataset.answer){ const q=S.queue.find(x=>x.id==t.dataset.answer); q.answer=t.dataset.v; save(); }
-  else { const a=t.dataset.act;
-    if(a==="scan") startScan();
-    if(a==="shootTag") shootTag();
-    if(a==="retryTag") S.flow={step:"tag"};
-    if(a==="manualOk"&&S.flow.price>0) S.flow.step="tagread";
-    if(a==="edit") S.editing=!S.editing;
-    if(a==="toGarment"){ S.flow.step="garment"; S.editing=false; }
-    if(a==="shootGarment") shootGarment();
-    if(a==="decide"&&S.flow.category) decide();
-    if(a==="send") sendToTeam();
-    if(a==="bought") bought();
-    if(a==="reset") cfg={...DEFAULT_CFG};
-    if(a==="ship"){ openOrders().forEach(x=>x.status="enviado"); save(); }
+document.addEventListener("click", async e=>{
+  const t=e.target.closest("[data-tab],[data-rsample],[data-usecand],[data-botbrand],[data-mensize],[data-womensize],[data-act],[data-del],[data-role],[data-answer],[data-buyq],[data-adv],[data-zoom],#net"); if(!t) return;
+  if(t.id==="net"){ if(IS_HTTP) await syncAll(); else { S.online=!S.online; render(); } return; }
+  if(t.dataset.zoom){ S.modalPhoto=t.dataset.zoom; render(); return; }
+  if(t.dataset.mensize){
+    const sz = t.dataset.mensize;
+    if(S.botMenSizes.includes(sz)){ if(S.botMenSizes.length>1) S.botMenSizes = S.botMenSizes.filter(x=>x!==sz); }
+    else S.botMenSizes = [...S.botMenSizes, sz];
+    render(); return;
+  }
+  if(t.dataset.womensize){
+    const sz = t.dataset.womensize;
+    if(S.botWomenSizes.includes(sz)){ if(S.botWomenSizes.length>1) S.botWomenSizes = S.botWomenSizes.filter(x=>x!==sz); }
+    else S.botWomenSizes = [...S.botWomenSizes, sz];
+    render(); return;
+  }
+  if(t.dataset.botbrand){
+    const b = t.dataset.botbrand;
+    if(S.botBrands.includes(b)){
+      if(S.botBrands.length>1) S.botBrands = S.botBrands.filter(x=>x!==b);
+    }else{
+      S.botBrands = [...S.botBrands, b];
+    }
+    render(); return;
+  }
+  if(t.dataset.usecand!==undefined){
+    const list = S.apiConnected ? S.apiScans : S.queue;
+    const q=list.find(x=>String(x.id)===String(t.dataset.scanid));
+    if(q){
+      const val = Math.round(Number(t.dataset.usecand));
+      if(S.apiConnected) q.precio_oficial_co_cop = val;
+      else { q.officialCO = val; save(); }
+      render();
+    }
+    return;
+  }
+  if(t.dataset.role){ stopCamera(); S.role=t.dataset.role; S.tab=TABS[S.role][0][0]; render(); return; }
+  if(t.dataset.tab){
+    S.tab=t.dataset.tab;
+    if(S.tab==="escanear"){
+      S.camError=null;
+      if(S.draft.analyzed || S.draft.sent){ S.draft=emptyDraft(); S.notice=null; }
+    }else{
+      stopCamera();
+    }
+    render(); return;
+  }
+  if(t.dataset.rsample){
+    const s=ROSS_SAMPLES[+t.dataset.rsample];
+    S.draft=emptyDraft();
+    S.draft.ocrText=s.lines.join("\n");
+    S.draft.barcode=s.barcode;
+    await analyzeDraft(); return;
+  }
+  if(t.dataset.del){
+    if(S.apiConnected){ await api("DELETE", `/orders/${t.dataset.del}`); await syncAll(); return; }
+    S.pkg=S.pkg.filter(x=>String(x.id)!==t.dataset.del); save(); render(); return;
+  }
+  if(t.dataset.buyq){ await boughtFromReview(t.dataset.buyq); return; }
+  if(t.dataset.adv){
+    const nextStatus = STATUS[Math.min(STATUS.length-1, STATUS.indexOf(t.dataset.st)+1)];
+    if(S.apiConnected){ await api("PATCH", `/orders/${t.dataset.adv}/status`, {estado: nextStatus}); await syncAll(); return; }
+    const x=S.pkg.find(y=>String(y.id)===t.dataset.adv); x.status=nextStatus; save(); render(); return;
+  }
+  if(t.dataset.answer){
+    if(S.apiConnected){
+      const s=S.apiScans.find(x=>String(x.id)===String(t.dataset.answer));
+      await api("POST", `/scans/${s.id}/review`, {
+        decision: t.dataset.v,
+        official_price_cop: s.precio_oficial_co_cop || 300000,
+        discount_vs_official: s.descuento_vs_oficial ?? cfg.defaultDiscCO
+      });
+      S.notice={ok:true, text:`Decisión ${t.dataset.v} guardada.`};
+      await syncAll(); return;
+    }
+    const q=S.queue.find(x=>x.id==t.dataset.answer), {ev}=evalCandidate(q);
+    q.answer=t.dataset.v; q.approvedSale=ev.sale; q.approvedProfit=ev.s[1].profit; save(); render(); return;
+  }
+  const a=t.dataset.act;
+  if(a==="closeModal"){ S.modalPhoto=null; render(); return; }
+  if(a==="shutter"){ await captureCameraFrame(); return; }
+  if(a==="gotoStep1"){ S.draft.step=1; S.draft.analyzed=false; S.camError=null; S.notice=null; render(); return; }
+  if(a==="gotoStep2"){ S.draft.step=2; S.draft.analyzed=false; S.camError=null; S.notice=null; render(); return; }
+  if(a==="skipGarment"){ S.draft.garmentImg=null; S.draft.garmentUrl=null; S.draft.step=3; stopCamera(); render(); return; }
+  if(a==="analyze"){ await analyzeDraft(); return; }
+  if(a==="sendRoss"){ await submitRossScan(); return; }
+  if(a==="togglePriceFix"){ S.draft.editingPrice=!S.draft.editingPrice; render(); return; }
+  if(a==="applyPriceFix"){ await applyPriceFix(); return; }
+  if(a==="retakeAll" || a==="resetDraft"){ S.draft=emptyDraft(); S.camError=null; S.notice=null; render(); return; }
+  if(a==="toggleOnlineForm") S.addingOnline=!S.addingOnline;
+  if(a==="saveOnline"){
+    const brand=document.getElementById("onBrand").value, model=document.getElementById("onModel").value||"Tenis Discord";
+    const price=parseFloat(document.getElementById("onPrice").value)||50, sale=parseFloat(document.getElementById("onSale").value)||500000;
+    const usShip=price>=cfg.freeShipFrom?0:cfg.onlineShip;
+    if(S.apiConnected){
+      await api("POST", "/orders", {
+        origen:"online", tienda:brand==="Adidas"?"adidas.com":"nike.com", marca:brand, modelo:model,
+        categoria:"tenis", precio_usd:price, envio_eeuu_usd:usShip, precio_venta_objetivo_cop:sale, trm:cfg.trm
+      });
+      S.addingOnline=false; S.notice={ok:true, text:"Tenis de Discord agregado a Anna, TX."};
+      await syncAll(); return;
+    }
+    const ev=evaluate({price, weight:2, dims:[14,10,5], sale, usShip, taxRate:cfg.onlineTax});
+    S.pkg.push({id:Date.now()+Math.random(), status:"comprado", source:"online", brand, model, category:"tenis", store:brand==="Adidas"?"adidas.com":"nike.com", price, profit:ev.s[1].profit});
+    S.addingOnline=false; save();
+  }
+  if(a==="saveRadarCfg" && S.apiConnected){
+    await api("PUT", "/config/radar", {
+      sales_tax_rate: cfg.salesTax, shipping_per_lb_usd: cfg.perLb, insurance_rate: cfg.insurance,
+      duty_rate: cfg.duty, vat_rate: cfg.vat, customs_mode: cfg.exento?"exento":"impuestos",
+      packaging_cost_cop: cfg.packaging, seller_commission_pct: cfg.sellerPct,
+      seller_commission_fixed_cop: cfg.sellerFixed, national_shipping_cop: cfg.nationalShip,
+      default_discount_under_official_co: cfg.defaultDiscCO, min_discount_pct: cfg.minDiscountUS,
+      min_profit_cop: cfg.minProfitCop
+    });
+    S.notice={ok:true, text:"Configuración del Bot Discord guardada en radar_config.json."};
+    await syncAll(); return;
+  }
+  if(a==="saveGeminiKey" && S.apiConnected){
+    const k=(document.getElementById("geminiKeyInput")?.value||"").trim();
+    if(!k){ S.notice={ok:false, text:"Pega tu GEMINI_API_KEY primero."}; render(); return; }
+    try{
+      await api("PUT", "/config/gemini-key", {api_key: k});
+      S.notice={ok:true, text:"GEMINI_API_KEY guardada en .env y activada."};
+      await syncAll();
+    }catch(err){ S.notice={ok:false, text:err.message}; render(); }
+    return;
+  }
+  if(a==="testGeminiKey" && S.apiConnected){
+    const k=(document.getElementById("geminiKeyInput")?.value||"").trim();
+    try{
+      const r = await api("POST", "/config/gemini-test", k?{api_key: k}:{});
+      S.notice={ok:!!r.ok, text:r.message};
+    }catch(err){ S.notice={ok:false, text:err.message}; }
+    render(); return;
+  }
+  if(a==="saveDiscordWebhook" && S.apiConnected){
+    const u=(document.getElementById("discordWebhookInput")?.value||"").trim();
+    if(!u){ S.notice={ok:false, text:"Pega primero tu Webhook URL de Discord."}; render(); return; }
+    try{
+      await api("PUT", "/config/discord-webhook", {webhook_url: u});
+      S.notice={ok:true, text:"DISCORD_WEBHOOK_URL guardado en .env y activado."};
+      await syncAll();
+    }catch(err){ S.notice={ok:false, text:err.message}; render(); }
+    return;
+  }
+  if(a==="testDiscordWebhook" && S.apiConnected){
+    const u=(document.getElementById("discordWebhookInput")?.value||"").trim();
+    try{
+      const r = await api("POST", "/config/discord-test", u?{webhook_url: u}:{});
+      S.notice={ok:!!r.ok, text:r.message};
+    }catch(err){ S.notice={ok:false, text:err.message}; }
+    render(); return;
+  }
+  if(a==="saveBotCfg" && S.apiConnected){
+    const uname=(document.getElementById("botUsernameInput")?.value||"Caza Ofertas Tenis").trim();
+    const minD=Math.max(5, Math.min(90, parseFloat(document.getElementById("botMinDiscInput")?.value||"20")))/100;
+    const minP=Math.max(0, parseFloat(document.getElementById("botMinProfitInput")?.value||"50000"));
+    const maxA=Math.max(1, Math.min(50, parseInt(document.getElementById("botMaxAlertsInput")?.value||"15", 10)));
+    try{
+      await api("PUT", "/config/radar", {
+        username: uname,
+        min_discount_pct: minD,
+        min_profit_cop: minP,
+        max_alertas_por_corrida: maxA,
+        marcas: S.botBrands,
+        solo_adultos: true,
+        exigir_talla_en_stock: true,
+        tallas_hombre_us: S.botMenSizes,
+        tallas_mujer_us: S.botWomenSizes
+      });
+      S.notice={ok:true, text:"Filtros del Bot Discord actualizados."};
+      await syncAll();
+    }catch(err){ S.notice={ok:false, text:err.message}; render(); }
+    return;
+  }
+  if(a==="runRadarLive" && S.apiConnected){
+    S.radarRunning = true; S.notice = null; render();
+    try{
+      const r = await api("POST", "/radar/run", {
+        trm: cfg.trm, live: true, live_market: true, dry_run: false
+      });
+      S.lastRunReport = r;
+      S.radarLive = true;
+      S.notice = {
+        ok: true,
+        text: `Radar ejecutado: ${r.reviewed_count} revisados · ${r.profitable_count} rentables · ${r.sent_count} enviado(s) a Discord.`
+      };
+      await syncAll();
+    }catch(err){
+      S.notice = {ok:false, text:err.message};
+      S.radarRunning = false;
+      render();
+      return;
+    }
+    S.radarRunning = false;
+    render();
+    return;
+  }
+  if(a==="clearRadarAlerts" && S.apiConnected){
+    try{
+      const r = await api("DELETE", "/radar/alerts");
+      S.lastRunReport = null;
+      S.notice = {ok:true, text:`Historial limpiado (${r.cleared} alerta(s) borradas).`};
+      await syncAll();
+    }catch(err){ S.notice={ok:false, text:err.message}; render(); }
+    return;
+  }
+  if(a==="refreshLiveRadar" && S.apiConnected){ S.radarLive = !S.radarLive; await syncAll(); return; }
+  if(a==="reset") cfg={...DEFAULT_CFG};
+  if(a==="ship"){
+    if(S.apiConnected){ await api("POST", "/packages/current/ship"); S.notice={ok:true, text:"Caja despachada. Nuevo paquete abierto en Anna, TX."}; await syncAll(); return; }
+    openOrders().forEach(x=>x.status="enviado"); save();
   }
   render();
 });
-document.addEventListener("change",e=>{
+
+document.addEventListener("input",e=>{
   const t=e.target;
-  if(t.dataset.flow){ const k=t.dataset.flow; S.flow[k]= k==="price" ? (parseFloat(t.value)||null) : (t.value||null); if(k!=="price") render(); }
+  if(t.dataset.qdisc){
+    const list = S.apiConnected ? S.apiScans : S.queue;
+    const q=list.find(x=>String(x.id)===String(t.dataset.qdisc));
+    if(q){ const v=parseFloat(t.value)/100; if(S.apiConnected) q.descuento_vs_oficial=v; else { q.discCO=v; save(); } render(); }
+  }
+});
+document.addEventListener("change",async e=>{
+  const t=e.target;
+  if(t.id==="fileStep" && t.files?.[0]){
+    const file = t.files[0];
+    t.value = "";
+    await handlePhotoSelected(S.draft.step===1 ? "tag" : "garment", file);
+    return;
+  }
+  if(t.id==="fileTag" && t.files?.[0]){ await handlePhotoSelected("tag", t.files[0]); return; }
+  if(t.id==="fileGarment" && t.files?.[0]){ await handlePhotoSelected("garment", t.files[0]); return; }
+  if(t.dataset.d){
+    const k=t.dataset.d;
+    S.draft[k] = t.type==="checkbox" ? t.checked : t.value;
+    if(k==="category") render();
+    return;
+  }
+  if(t.dataset.qoff){
+    const list = S.apiConnected ? S.apiScans : S.queue;
+    const q=list.find(x=>String(x.id)===String(t.dataset.qoff));
+    if(q){ const v=parseFloat(t.value)||0; if(S.apiConnected) q.precio_oficial_co_cop=v; else { q.officialCO=v; save(); } render(); }
+  }
   if(t.dataset.cfg){ const k=t.dataset.cfg; cfg[k]= k==="exento"?t.checked:(t.dataset.pct==="1"?parseFloat(t.value)/100:parseFloat(t.value)); render(); }
 });
 
-render();
+if(IS_HTTP) syncAll(); else render();
 </script>
 </body>
 </html>

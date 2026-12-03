@@ -1,8 +1,11 @@
 {
-  "_nota": "Tiendas oficiales que vigila el radar (negocio 2). Envío dentro de EE. UU. hasta el casillero: VERIFICAR en cada web; cambian seguido.",
+  "_nota": "Tiendas oficiales que vigila el radar hacia la bodega en Anna, TX (75409). Envío dentro de EE. UU.: VERIFICAR en cada web.",
   "tiendas": {
-    "nike":   {"nombre": "nike.com",   "alias": ["nike", "nike.com", "jordan"],                "envio_usd": 7.0, "gratis_desde_usd": 50},
-    "adidas": {"nombre": "adidas.com", "alias": ["adidas", "adidas.com", "adidas us"],          "envio_usd": 7.0, "gratis_desde_usd": 50}
+    "nike":   {"nombre": "nike.com",   "alias": ["nike", "nike.com", "jordan"],       "envio_usd": 7.0,  "gratis_desde_usd": 50},
+    "adidas": {"nombre": "adidas.com", "alias": ["adidas", "adidas.com", "adidas us"], "envio_usd": 7.0,  "gratis_desde_usd": 50},
+    "dtlr":   {"nombre": "dtlr.com",   "alias": ["dtlr", "dtlr.com"],                  "envio_usd": 10.0, "gratis_desde_usd": 75},
+    "6pm":    {"nombre": "6pm.com",    "alias": ["6pm", "6pm.com"],                    "envio_usd": 4.95, "gratis_desde_usd": 50}
   },
-  "sales_tax_casillero": 0.07
+  "sales_tax_casillero": 0.0825,
+  "ciudad_casillero": "Anna, TX 75409"
 }

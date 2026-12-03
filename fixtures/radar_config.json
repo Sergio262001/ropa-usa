@@ -1,0 +1,50 @@
+{
+  "_nota": "Configuración editable del Caza Ofertas de Tenis → Bot de Discord (sin tocar código Python).",
+  "bodega": {
+    "ciudad": "Anna, TX",
+    "codigo_postal": "75409",
+    "sales_tax_rate": 0.0825
+  },
+  "marcas": ["Nike", "Jordan", "Adidas"],
+  "categorias": ["tenis"],
+  "filtros": {
+    "min_discount_pct": 0.20,
+    "min_profit_cop": 50000,
+    "solo_tiendas_oficiales": true,
+    "incluir_amarillos": false,
+    "solo_adultos": true,
+    "excluir_sandalias": true,
+    "exigir_talla_en_stock": true,
+    "tallas_hombre_us": ["8.5", "9"],
+    "tallas_mujer_us": ["6.5", "7"]
+  },
+  "venta_colombia": {
+    "default_discount_under_official_co": 0.20,
+    "packaging_cost_cop": 5000,
+    "seller_commission_pct": 0.05,
+    "seller_commission_fixed_cop": 0,
+    "national_shipping_cop": 12000,
+    "use_marketplace_fees": false
+  },
+  "logistica": {
+    "shipping_per_lb_usd": 6.0,
+    "volumetric_divisor": 166.0,
+    "insurance_rate": 0.02,
+    "fx_buffer": 0.015,
+    "customs_mode": "exento",
+    "duty_rate": 0.15,
+    "vat_rate": 0.19,
+    "package_limit_usd": 200.0
+  },
+  "scraper": {
+    "request_delay_sec": 2.0,
+    "timeout_sec": 15,
+    "max_pages_per_store": 3,
+    "consultar_precio_colombia_en_vivo": true
+  },
+  "discord": {
+    "username": "Caza Ofertas Tenis",
+    "rate_limit_sleep_sec": 1.5,
+    "max_alertas_por_corrida": 15
+  }
+}

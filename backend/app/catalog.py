@@ -1,4 +1,4 @@
-"""Catálogo de referencia Colombia (fixtures/catalogo_co.json) y detección de categoría."""
+"""Catálogo de referencia Colombia (fixtures/catalogo_co.json) y detección de marca/categoría/modelo."""
 import json
 import os
 from typing import Optional, Tuple
@@ -7,8 +7,11 @@ _PATH = os.path.join(os.path.dirname(__file__), "..", "..", "fixtures", "catalog
 
 # Palabras (en minúscula) que delatan la categoría en un título en inglés.
 CATEGORY_WORDS = [
-    ("tenis", ["shoe", "sneaker", "trainer", "runner", "running", "air force", "air max", "dunk", "samba",
-               "gazelle", "superstar", "ultraboost", "campus", "cortez", "pegasus", "jordan 1", "slide"]),
+    ("tenis", ["shoe", "sneaker", "trainer", "runner", "running", "basketball", "air force", "air max", "dunk",
+               "samba", "gazelle", "spezial", "superstar", "ultraboost", "campus", "cortez", "pegasus", "vomero",
+               "vaporfly", "metcon", "blazer", "killshot", "court vision", "revolution", "forum", "stan smith",
+               "adizero", "supernova", "duramo", "grand court", "jordan 1", "jordan 3", "jordan 4", "jordan 11",
+               "spizike", "max aura", "slide", "cleat"]),
     ("sudadera", ["hoodie", "sweatshirt", "fleece", "crew neck", "crewneck"]),
     ("chaqueta", ["jacket", "windbreaker", "parka", "puffer", "anorak"]),
     ("pantaloneta", ["shorts", "short "]),
@@ -34,17 +37,38 @@ def detect_category(title: str) -> Optional[str]:
 
 def detect_brand(title: str, cat: dict) -> Optional[str]:
     t = title.lower()
+    t_compact = t.replace(" ", "")
     # Jordan antes que Nike: "Nike Air Jordan" vale como Jordan.
     for b in sorted(cat["precios"], key=lambda b: (b != "Jordan", -len(b))):
-        if b.lower() in t:
+        bl = b.lower()
+        if bl in t or bl.replace(" ", "") in t_compact:
             return b
+    for alias, real in cat.get("alias", {}).items():
+        al = alias.lower()
+        if al in t or al.replace(" ", "") in t_compact:
+            return real
     return None
 
 
-def reference(cat: dict, brand: str, category: str) -> Optional[Tuple[float, int, float, Optional[list]]]:
+def detect_official_model_price(cat: dict, brand: str, title: str) -> Optional[Tuple[str, float]]:
+    """Busca si el título corresponde a un modelo oficial conocido en Colombia."""
+    models = cat.get("modelos_oficiales_co", {}).get(brand, {})
+    if not models or not title:
+        return None
+    t = title.lower()
+    for model_key in sorted(models.keys(), key=len, reverse=True):
+        if model_key in t:
+            return model_key, float(models[model_key])
+    return None
+
+
+def reference(cat: dict, brand: str, category: str, title: str = "") -> Optional[Tuple[float, int, float, Optional[list]]]:
     """(precio_cop, n, peso_lb, caja_in) o None si no hay referencia."""
-    price = cat["precios"].get(brand, {}).get(category)
+    c = cat.get("categorias", {}).get(category)
+    if not c:
+        return None
+    model_match = detect_official_model_price(cat, brand, title) if title else None
+    price = model_match[1] if model_match else cat["precios"].get(brand, {}).get(category)
     if not price:
         return None
-    c = cat["categorias"][category]
-    return price, cat.get("n_por_defecto", 3), c["peso_lb"], c.get("caja_in")
+    return float(price), cat.get("n_por_defecto", 3), c["peso_lb"], c.get("caja_in")

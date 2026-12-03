@@ -6,7 +6,8 @@
     {"nombre": "pocos comparables", "item": {"price_usd": 10, "weight_lb": 1, "trm": 4000, "sale_price_cop": 400000, "comparables": 1}, "veredicto": "PENSARLO"},
     {"nombre": "caja de zapatos pesa por volumen", "item": {"price_usd": 25, "weight_lb": 2, "trm": 4000, "sale_price_cop": 300000, "comparables": 6, "dims_in": [14, 10, 5]}, "veredicto": "NO COMPRAR", "peso_facturable": 4.22},
     {"nombre": "desglose exacto", "config": {"sales_tax_rate": 0.10, "shipping_per_lb_usd": 5, "insurance_rate": 0, "duty_rate": 0.10}, "item": {"price_usd": 20, "weight_lb": 1, "trm": 4000, "sale_price_cop": 200000, "comparables": 5}, "costo_usd": 34.73},
-    {"nombre": "compra online con envío al casillero", "config": {"sales_tax_rate": 0.10, "shipping_per_lb_usd": 5, "insurance_rate": 0, "duty_rate": 0.10}, "item": {"price_usd": 20, "weight_lb": 1, "trm": 4000, "sale_price_cop": 200000, "comparables": 5, "us_shipping_usd": 7}, "costo_usd": 43.89},
-    {"nombre": "exento confirmado", "config": {"customs_mode": "exento"}, "item": {"price_usd": 20, "weight_lb": 1, "trm": 4000, "sale_price_cop": 200000, "comparables": 5}, "costo_usd": 27.8}
+    {"nombre": "compra online con envío a Anna TX", "config": {"sales_tax_rate": 0.10, "shipping_per_lb_usd": 5, "insurance_rate": 0, "duty_rate": 0.10}, "item": {"price_usd": 20, "weight_lb": 1, "trm": 4000, "sale_price_cop": 200000, "comparables": 5, "us_shipping_usd": 7}, "costo_usd": 43.89},
+    {"nombre": "exento confirmado", "config": {"customs_mode": "exento", "sales_tax_rate": 0.07}, "item": {"price_usd": 20, "weight_lb": 1, "trm": 4000, "sale_price_cop": 200000, "comparables": 5}, "costo_usd": 27.8},
+    {"nombre": "tenis Anna TX con descuento bajo oficial", "config": {"sales_tax_rate": 0.0825}, "item": {"price_usd": 45, "weight_lb": 2, "trm": 4000, "sale_price_cop": 0, "official_price_cop": 850000, "discount_vs_official": 0.20, "comparables": 5, "dims_in": [14, 10, 5]}, "veredicto": "COMPRAR", "peso_facturable": 4.22}
   ]
 }
